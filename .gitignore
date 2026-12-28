@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+
+# Local Claude Code config and skills — not part of the site
+.claude/

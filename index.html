@@ -3,13 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
   <title>Kota Matsuda — Lead Product Designer</title>
-  <meta name="description" content="Lead Product Designer with 13+ years experience humanizing digital experiences across energy, fintech, automotive and beyond." />
+  <meta name="description" content="Lead Product Designer with 18+ years’ experience humanising digital experiences across energy, fintech, automotive and beyond." />
+  <link rel="canonical" href="https://matsuda-kota.site/" />
+  <meta property="og:url" content="https://matsuda-kota.site/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Kota Matsuda — Lead Product Designer" />
+  <meta property="og:description" content="Product design across energy, fintech, automotive and government. Based in Melbourne." />
+  <meta property="og:image" content="https://matsuda-kota.site/images/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Kota Matsuda, Lead Product Designer" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg?v=4" />
+  <link rel="stylesheet" href="css/style.css?v=11" />
   <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
@@ -18,14 +29,14 @@
 
   <!-- NAV -->
   <nav class="nav" id="nav">
-    <a href="#" class="nav__logo">KM</a>
+    <a href="#" class="nav__logo" aria-label="Kota Matsuda — back to top"><svg viewBox="0 0 34 17" aria-hidden="true" focusable="false"><path d="M6.69588 0H0.119884L6.04788 6.792L-0.000118256 16.512H6.26388L9.69588 10.464L12.5759 12.816V16.512H17.8799V0H12.5759V7.056L6.69588 0Z"/><path d="M28.52 16.512V10.56C28.52 9.824 28.544 9.072 28.592 8.304C28.656 7.52 28.72 6.864 28.784 6.336C28.848 5.808 28.888 5.472 28.904 5.328H28.808L25.76 16.512H21.608L18.536 5.352H18.44C18.456 5.496 18.496 5.832 18.56 6.36C18.64 6.872 18.712 7.52 18.776 8.304C18.84 9.072 18.872 9.824 18.872 10.56V16.512H14V0H21.488L23.984 9.528H24.08L26.552 0H33.776V16.512H28.52Z"/></svg></a>
     <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
       <span></span><span></span><span></span>
     </button>
     <ul class="nav__links" id="navLinks">
+      <li><a href="#projects">Projects</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
       <li><a href="#awards">Awards</a></li>
       <li><a href="#contact" class="nav__cta">Get in Touch</a></li>
     </ul>
@@ -35,19 +46,226 @@
 
   <!-- HERO -->
   <section class="hero" id="home">
-    <div class="hero__content">
-      <p class="hero__eyebrow reveal">Melbourne, Australia</p>
-      <h1 class="hero__name reveal">Kota<br/>Matsuda</h1>
-      <p class="hero__title reveal">Lead Product Designer</p>
-      <p class="hero__tagline reveal">Humanizing digital experiences —<br/>balancing customer value with business goals.</p>
-      <div class="hero__ctas reveal">
-        <a href="#projects" class="btn btn--primary">View Work</a>
-        <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+    <div class="hero__inner">
+      <div class="hero__content">
+        <p class="hero__eyebrow hero-in"><span class="dot" aria-hidden="true"></span> Open to new roles · Melbourne, AU</p>
+        <h1 class="hero__name hero-in">Kota<br/><span class="hero__name-hl">Matsuda</span></h1>
+        <p class="hero__title hero-in">Lead Product Designer <span class="nowrap">· AI-enabled</span></p>
+        <p class="hero__tagline hero-in">Humanising digital experiences — balancing customer value with business goals.</p>
+        <div class="hero__ctas hero-in">
+          <a href="#projects" class="btn btn--primary">View Work ↓</a>
+          <a href="#contact" class="btn btn--ghost">Get in Touch</a>
+        </div>
       </div>
+      <aside class="hero__card hero-in" aria-label="At a glance">
+        <div class="hero__card-head">
+          <span>KM.profile</span>
+          <span class="hero__card-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+        <dl class="hero__stats">
+          <div class="hero__stat hero__stat--a"><dt>18+</dt><dd>Years designing</dd></div>
+          <div class="hero__stat hero__stat--b"><dt>20+</dt><dd>Industry awards</dd></div>
+          <div class="hero__stat hero__stat--c"><dt>140k+</dt><dd>Customers on Electrify Now</dd></div>
+          <div class="hero__stat hero__stat--d"><dt>350k</dt><dd>Customer responses in 3 weeks at Xero</dd></div>
+        </dl>
+        <p class="hero__card-foot">Cannes Lions · Webby · One Show · SXSW</p>
+      </aside>
+      <button type="button" class="hero__sticker" id="hiSticker" aria-pressed="false" aria-label="Say hi to Kota">
+        <span class="hero__sticker-text" aria-hidden="true">Hi! ✦</span>
+        <img class="hero__sticker-avatar" src="images/avatar.svg" alt="" width="18" height="22" />
+      </button>
     </div>
-    <div class="hero__scroll">
-      <span>Scroll</span>
-      <div class="hero__scroll-line"></div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" role="group" aria-label="Companies I've worked with">
+    <button type="button" class="marquee__toggle" id="marqueeToggle" aria-label="Pause company list animation"><span aria-hidden="true"></span></button>
+    <div class="marquee__track">
+      <ul class="marquee__list">
+        <li>Service Victoria</li><li>AGL Energy</li><li>Xero</li><li>carsales</li><li>Leo Burnett</li><li>Honda</li><li>George Patterson Y&amp;R</li><li>M&amp;C Saatchi</li>
+      </ul>
+      <ul class="marquee__list" aria-hidden="true">
+        <li>Service Victoria</li><li>AGL Energy</li><li>Xero</li><li>carsales</li><li>Leo Burnett</li><li>Honda</li><li>George Patterson Y&amp;R</li><li>M&amp;C Saatchi</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <span class="section__label reveal">Projects</span>
+      <h2 class="section__heading reveal">Selected <span class="nowrap"><span class="hl">works</span>.</span></h2>
+      <div class="projects__grid">
+
+        <a href="#project/electrify-now" class="project-card reveal" data-project="electrify-now" tabindex="0">
+          <div class="project-card__img">
+            <img src="images/electrify-now/cover.jpg" alt="Electrify Now product selection screen on a phone, surrounded by labels for bill savings, rebates, payback period and trusted installers" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tag">Design / Research / Optimisation</div>
+            <div class="project-card__company">AGL Energy</div>
+            <h3 class="project-card__title">Electrify Now</h3>
+            <p class="project-card__desc">Led design and CX for AGL's home electrification calculator, taking a successful pilot to a productionised tool used by 140,000+ customers.</p>
+            <p class="project-card__outcome">140,000+ customers · 132% better lead conversion than other channels</p>
+            <span class="project-card__link">View Project ↗</span>
+          </div>
+        </a>
+
+        <a href="#project/agl-business-portal" class="project-card reveal" data-project="agl-business-portal" tabindex="0">
+          <div class="project-card__img">
+            <img src="images/agl-business-portal/cover.jpg" alt="AGL for Business cover with tablet showing portal dashboard of Telstra sites, balances and site statuses" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tag">UX Research &amp; Design</div>
+            <div class="project-card__company">AGL Energy</div>
+            <h3 class="project-card__title">Business Portal</h3>
+            <p class="project-card__desc">Research and design for AGL's business customer portal, working alongside a researcher and optimising the experience for SME and enterprise energy customers.</p>
+            <p class="project-card__outcome">Pilot MVP launched January 2021, grounded in 15,000+ customer enquiries</p>
+            <span class="project-card__link">View Project ↗</span>
+          </div>
+        </a>
+
+        <a href="#project/xero-design-sprint" class="project-card reveal" data-project="xero-design-sprint" tabindex="0">
+          <div class="project-card__img">
+            <img src="images/xero-design-sprint/cover.jpg" alt="Cover slide: Forming Xero's Small Business Profile case study, Part 1 – Capturing Role in Business design sprint" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tag">Design Sprint</div>
+            <div class="project-card__company">Xero</div>
+            <h3 class="project-card__title">Uplifting Role Data Quality</h3>
+            <p class="project-card__desc">A focused design sprint to improve the quality and completeness of role data in the Small Business Profile — driving better personalisation at scale.</p>
+            <p class="project-card__outcome">~350,000 role responses in under 3 weeks — Xero’s most successful Intercom campaign</p>
+            <span class="project-card__link">View Project ↗</span>
+          </div>
+        </a>
+
+        <a href="#project/agl-voice" class="project-card reveal" data-project="agl-voice" tabindex="0">
+          <div class="project-card__img">
+            <img src="images/agl-voice/01.jpg" alt="AGL Voice Skill cover showing half Amazon Echo, half Google Home with Alexa and Assistant logos" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tag">Voice UI / VUI</div>
+            <div class="project-card__company">AGL Energy</div>
+            <h3 class="project-card__title">Voice Assistant</h3>
+            <p class="project-card__desc">Sole designer of the voice experience for AGL's Amazon Alexa and Google Assistant skills — one of the first utility voice products in Australia.</p>
+            <p class="project-card__outcome">Launched on Alexa and Google Assistant — one of Australia’s first utility voice products</p>
+            <span class="project-card__link">View Project ↗</span>
+          </div>
+        </a>
+
+      </div>
+      <div class="projects__grid projects__grid--more" id="moreWork" hidden>
+
+        <a href="#project/agl-peak-energy" class="project-card reveal" data-project="agl-peak-energy" tabindex="0">
+          <div class="project-card__img">
+            <img src="images/agl-peak-energy/01.jpg" alt="Peak Energy Rewards cover with AGL logo and flat illustration of a city skyline in blues and teal" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tag">Product Design</div>
+            <div class="project-card__company">AGL Energy</div>
+            <h3 class="project-card__title">Peak Energy Rewards</h3>
+            <p class="project-card__desc">Demand response program design enabling customers to earn rewards by reducing energy usage during peak periods — a first for AGL.</p>
+            <p class="project-card__outcome">1,980 participants · 500+ concurrent users · $14k saved in a single event</p>
+            <span class="project-card__link">View Project ↗</span>
+          </div>
+        </a>
+
+        <a href="#project/agl-solar" class="project-card reveal" data-project="agl-solar" tabindex="0">
+          <div class="project-card__img">
+            <img src="images/agl-solar/01.jpg" alt="Energy Usage Monitoring cover with phone and laptop showing solar and electricity usage dashboards" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tag">UX / Native App</div>
+            <div class="project-card__company">AGL Energy</div>
+            <h3 class="project-card__title">Solar Energy Usage Monitoring</h3>
+            <p class="project-card__desc">Redesign of the solar usage feature within My Account and the native app, helping customers understand and act on their solar data.</p>
+            <span class="project-card__link">View Project ↗</span>
+          </div>
+        </a>
+
+        <a href="#project/honda" class="project-card reveal" data-project="honda" tabindex="0">
+          <div class="project-card__img">
+            <img src="images/honda/01.png" alt="Honda logo cover slide introducing the Honda Australia website redesign case study" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tag">Web Redesign</div>
+            <div class="project-card__company">Leo Burnett / Honda</div>
+            <h3 class="project-card__title">Honda Australia Website</h3>
+            <p class="project-card__desc">Full UX redesign of Honda.com.au, creating a responsive and engaging experience for one of Australia's leading automotive brands.</p>
+            <span class="project-card__link">View Project ↗</span>
+          </div>
+        </a>
+
+        <a href="#project/carsales-payment-gateway" class="project-card reveal" data-project="carsales-payment-gateway" tabindex="0">
+          <div class="project-card__img">
+            <img src="images/carsales-payment-gateway/01.jpg" alt="Hero banner for carsales One Membership Part 2, Payment Platform, with a white hatchback under aurora skies" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tag">UX / Payment Flow</div>
+            <div class="project-card__company">carsales.com.au</div>
+            <h3 class="project-card__title">One Membership — Payment Gateway</h3>
+            <p class="project-card__desc">UX design for carsales' unified membership and payment gateway, streamlining the subscription experience across the platform.</p>
+            <span class="project-card__link">View Project ↗</span>
+          </div>
+        </a>
+
+        <a href="#project/carsales-manage-ads" class="project-card reveal" data-project="carsales-manage-ads" tabindex="0">
+          <div class="project-card__img">
+            <img src="images/carsales-manage-ads/01.jpg" alt="Hero banner for carsales One Membership Part 1, Manage Ad, with a sports car's tail lights on a rainy city street" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tag">UX Overhaul</div>
+            <div class="project-card__company">carsales.com.au</div>
+            <h3 class="project-card__title">One Membership — Manage Ads</h3>
+            <p class="project-card__desc">A full UX overhaul of the ad management experience, reducing friction for dealers and private sellers managing their listings.</p>
+            <span class="project-card__link">View Project ↗</span>
+          </div>
+        </a>
+
+        <a href="#project/redbook" class="project-card reveal" data-project="redbook" tabindex="0">
+          <div class="project-card__img">
+            <img src="images/redbook/01.jpg" alt="RedBook Mechanic Inspections cover: iPad app for mobile car inspections surrounded by mechanic's tools" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tag">Mobile App / UX</div>
+            <div class="project-card__company">RedBook</div>
+            <h3 class="project-card__title">Mechanic Inspection Application</h3>
+            <p class="project-card__desc">Mobile app UX design for mechanic inspections, helping users capture, document and share vehicle condition reports on the go.</p>
+            <span class="project-card__link">View Project ↗</span>
+          </div>
+        </a>
+
+        <a href="#project/great-barrier-reef" class="project-card reveal" data-project="great-barrier-reef" tabindex="0">
+          <div class="project-card__img">
+            <img src="images/great-barrier-reef/cover.jpg" alt="Great Barrier Reef Foundation website concept: long-scroll pages with coral and marine life photography on tablet and phone" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tag">Website Concept</div>
+            <div class="project-card__company">Great Barrier Reef Foundation</div>
+            <h3 class="project-card__title">Website Concept</h3>
+            <p class="project-card__desc">A website concept for the Great Barrier Reef Foundation, designed to raise awareness and inspire action through immersive visual storytelling.</p>
+            <span class="project-card__link">View Project ↗</span>
+          </div>
+        </a>
+
+        <a href="#project/after5" class="project-card reveal" data-project="after5" tabindex="0">
+          <div class="project-card__img">
+            <img src="images/after5/01.jpg" alt="After5 title slide on black: concept for partnering with like-minded folks, a design exploration" loading="lazy" />
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__tag">Concept / Product</div>
+            <div class="project-card__company">Personal Project</div>
+            <h3 class="project-card__title">After5 — Creative Partner Platform</h3>
+            <p class="project-card__desc">A concept platform connecting creative professionals for side projects and collaboration outside of their day jobs.</p>
+            <span class="project-card__link">View Project ↗</span>
+          </div>
+        </a>
+
+      </div>
+      <div class="projects__more reveal">
+        <button type="button" class="btn btn--ghost" id="moreWorkToggle" aria-expanded="false" aria-controls="moreWork">More work (8)</button>
+        <a href="https://www.behance.net/kmatsuda" target="_blank" rel="noopener" class="btn btn--ghost">View all on Behance ↗</a>
+      </div>
     </div>
   </section>
 
@@ -57,12 +275,13 @@
       <div class="about__grid">
         <div class="about__text">
           <span class="section__label reveal">About</span>
-          <h2 class="section__heading reveal">Designing with purpose<br/>since 2008.</h2>
-          <p class="about__bio reveal">With over 13 years in tech and digital design, I bring a diverse skill set that spans advertising, product, and experience design. I started in high-profile agencies — concepting, pitching, art directing — then made a deliberate shift toward human-centred product work that aligns closer with my values: solving complicated problems, elegantly.</p>
-          <p class="about__bio reveal">I balance customer needs with business objectives across every project, from voice interfaces and design systems to solar platforms and compliance flows.</p>
+          <h2 class="section__heading reveal">Designing with <span class="hl">purpose</span><br/>since 2008.</h2>
+          <p class="about__bio reveal">With over 18 years in tech and digital design, I bring a diverse skill set that spans advertising, product, and experience design. I started in high-profile agencies — concepting, pitching, art directing — then made a deliberate shift toward human-centred product work that aligns closer with my values: solving complicated problems, elegantly.</p>
+          <p class="about__bio reveal">I balance customer needs with business objectives across every project, from voice interfaces and design systems to solar platforms and compliance flows. AI is part of how I work, across research synthesis, prototyping and documentation.</p>
           <div class="about__skills reveal">
             <div class="skill-tag">Design Leadership</div>
             <div class="skill-tag">Product Strategy</div>
+            <div class="skill-tag">AI-enabled Design</div>
             <div class="skill-tag">UX Research</div>
             <div class="skill-tag">Prototyping</div>
             <div class="skill-tag">Design Systems</div>
@@ -73,7 +292,7 @@
         </div>
         <div class="about__meta">
           <div class="about__stat reveal">
-            <span class="stat__number">13+</span>
+            <span class="stat__number">18+</span>
             <span class="stat__label">Years Experience</span>
           </div>
           <div class="about__stat reveal">
@@ -111,7 +330,7 @@
   <section class="section experience" id="experience">
     <div class="container">
       <span class="section__label reveal">Experience</span>
-      <h2 class="section__heading reveal">Where I've worked.</h2>
+      <h2 class="section__heading reveal">Where I've <span class="nowrap"><span class="hl">worked</span>.</span></h2>
       <div class="timeline">
 
         <div class="timeline__item reveal">
@@ -126,7 +345,13 @@
                 <div class="timeline__role">Senior Product Designer</div>
               </div>
             </div>
-            <p class="timeline__desc">Leading design for the reusable capabilities tribe, I enhanced the mobile application while managing high-pressure priorities driven by regulatory and ministerial requirements. I advocated for and helped establish AI-assisted design workflows within the team, introducing practical patterns for using AI tools across research synthesis, prototyping, and documentation, and used AI-powered prototyping to rapidly test and validate concepts, shortening the iteration loop between initial idea and stakeholder-ready design. I delivered design across a broad portfolio spanning platform strategy (Accounts as a Service), communications strategy, and service reviews (Registration Rebate, BDM certificates), balancing concurrent, high-priority initiatives with competing regulatory deadlines.</p>
+            <ul class="timeline__desc timeline__list">
+              <li>Lead design for the reusable capabilities tribe, enhancing the mobile app while managing priorities driven by regulatory and ministerial requirements.</li>
+              <li>Helped establish AI-assisted design workflows across research synthesis, prototyping and documentation, shortening the loop from first idea to stakeholder-ready design.</li>
+              <li>Shaped the broader account vision (Accounts as a Service) and helped ship three key initiatives behind it: Shortcuts, MFA and passkeys, and Ripple design system endorsement and build.</li>
+              <li>Helped deliver Registration Rebate in under a month, working closely with stakeholders across the business. It reached over 3 million applicants in that month.</li>
+              <li>Also contributed to communications strategy and the BDM certificates service review.</li>
+            </ul>
           </div>
         </div>
 
@@ -142,7 +367,7 @@
                 <div class="timeline__role">Experience Design Lead (IC)</div>
               </div>
             </div>
-            <p class="timeline__desc">Re-engaged as a contractor to lead the strategic direction and future vision for AGL's customer portal, My Account. Facilitates and collaborates with adjacent channels to form a cohesive long-term strategy. Also led the home electrification journey as lead designer for Electrify Now™.</p>
+            <p class="timeline__desc">Re-engaged as a contractor to lead the strategic direction and future vision for AGL's customer portal, My Account. Collaborated with adjacent channels to form a cohesive long-term strategy. Also led the home electrification journey as lead designer for Electrify Now™.</p>
           </div>
         </div>
 
@@ -246,182 +471,20 @@
     </div>
   </section>
 
-  <!-- PROJECTS -->
-  <section class="section projects" id="projects">
-    <div class="container">
-      <span class="section__label reveal">Projects</span>
-      <h2 class="section__heading reveal">Selected work.</h2>
-      <div class="projects__grid">
-
-        <a href="https://www.behance.net/kmatsuda" class="project-card reveal" data-project="electrify-now" tabindex="0">
-          <div class="project-card__img">
-            <img src="images/electrify-now/01.jpg" alt="Electrify Now by AGL cover slide with a phone mockup of the product selection screen listing solar panels, home battery, induction cooktop and electric vehicle" loading="lazy" />
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tag">Design / Research / Optimisation</div>
-            <div class="project-card__company">AGL Energy</div>
-            <h3 class="project-card__title">Electrify Now</h3>
-            <p class="project-card__desc">Led design and CX for AGL's home electrification calculator, taking a successful pilot to a productionised tool used by 140,000+ customers.</p>
-            <span class="project-card__link">View Project ↗</span>
-          </div>
-        </a>
-
-        <a href="https://www.behance.net/gallery/114298127/AGL-Business-Portal-UX-Research-Design" class="project-card reveal" data-project="agl-business-portal" tabindex="0">
-          <div class="project-card__img">
-            <img src="images/agl-business-portal/01.jpg" alt="AGL for Business cover with tablet showing portal dashboard of Telstra sites, balances and site statuses" loading="lazy" />
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tag">UX Research &amp; Design</div>
-            <div class="project-card__company">AGL Energy</div>
-            <h3 class="project-card__title">Business Portal</h3>
-            <p class="project-card__desc">End-to-end UX research and design for AGL's business customer portal, optimising the experience for SME and enterprise energy customers.</p>
-            <span class="project-card__link">View Project ↗</span>
-          </div>
-        </a>
-
-        <a href="https://www.behance.net/gallery/90085389/AGL-Energy-Solar-Energy-Usage-Monitoring-UX" class="project-card reveal" data-project="agl-solar" tabindex="0">
-          <div class="project-card__img">
-            <img src="images/agl-solar/01.jpg" alt="Energy Usage Monitoring cover with phone and laptop showing solar and electricity usage dashboards" loading="lazy" />
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tag">UX / Native App</div>
-            <div class="project-card__company">AGL Energy</div>
-            <h3 class="project-card__title">Solar Energy Usage Monitoring</h3>
-            <p class="project-card__desc">Redesign of the solar usage feature within My Account and the native app, helping customers understand and act on their solar data.</p>
-            <span class="project-card__link">View Project ↗</span>
-          </div>
-        </a>
-
-        <a href="https://www.behance.net/gallery/79878165/AGL-Peak-Energy-Rewards-Demand-Response-Program" class="project-card reveal" data-project="agl-peak-energy" tabindex="0">
-          <div class="project-card__img">
-            <img src="images/agl-peak-energy/01.jpg" alt="Peak Energy Rewards cover with AGL logo and flat illustration of a city skyline in blues and teal" loading="lazy" />
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tag">Product Design</div>
-            <div class="project-card__company">AGL Energy</div>
-            <h3 class="project-card__title">Peak Energy Rewards</h3>
-            <p class="project-card__desc">Demand response program design enabling customers to earn rewards by reducing energy usage during peak periods — a first for AGL.</p>
-            <span class="project-card__link">View Project ↗</span>
-          </div>
-        </a>
-
-        <a href="https://www.behance.net/gallery/72553967/AGL-Voice-Assistant-Amazon-Alexa-Google-Assistant" class="project-card reveal" data-project="agl-voice" tabindex="0">
-          <div class="project-card__img">
-            <img src="images/agl-voice/01.jpg" alt="AGL Voice Skill cover showing half Amazon Echo, half Google Home with Alexa and Assistant logos" loading="lazy" />
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tag">Voice UI / VUI</div>
-            <div class="project-card__company">AGL Energy</div>
-            <h3 class="project-card__title">Voice Assistant</h3>
-            <p class="project-card__desc">Designed the voice experience for AGL's Amazon Alexa and Google Assistant skills — one of the first utility voice products in Australia.</p>
-            <span class="project-card__link">View Project ↗</span>
-          </div>
-        </a>
-
-        <a href="https://www.behance.net/gallery/168612637/Xero-Uplifting-Role-data-quality-Design-Sprint" class="project-card reveal" data-project="xero-design-sprint" tabindex="0">
-          <div class="project-card__img">
-            <img src="images/xero-design-sprint/01.jpg" alt="Cover slide: Forming Xero's Small Business Profile case study, Part 1 – Capturing Role in Business design sprint" loading="lazy" />
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tag">Design Sprint</div>
-            <div class="project-card__company">Xero</div>
-            <h3 class="project-card__title">Uplifting Role Data Quality</h3>
-            <p class="project-card__desc">A focused design sprint to improve the quality and completeness of role data in the Small Business Profile — driving better personalisation at scale.</p>
-            <span class="project-card__link">View Project ↗</span>
-          </div>
-        </a>
-
-        <a href="https://www.behance.net/gallery/22255995/Honda-Australia-Website-Re-Design" class="project-card reveal" data-project="honda" tabindex="0">
-          <div class="project-card__img">
-            <img src="images/honda/01.png" alt="Honda logo cover slide introducing the Honda Australia website redesign case study" loading="lazy" />
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tag">Web Redesign</div>
-            <div class="project-card__company">Leo Burnett / Honda</div>
-            <h3 class="project-card__title">Honda Australia Website</h3>
-            <p class="project-card__desc">Full UX redesign of Honda.com.au, creating a responsive and engaging experience for one of Australia's leading automotive brands.</p>
-            <span class="project-card__link">View Project ↗</span>
-          </div>
-        </a>
-
-        <a href="https://www.behance.net/gallery/67594139/One-Membership-Carsales-Payment-Gateway-UX-Design" class="project-card reveal" data-project="carsales-payment-gateway" tabindex="0">
-          <div class="project-card__img">
-            <img src="images/carsales-payment-gateway/01.jpg" alt="Hero banner for carsales One Membership Part 2, Payment Platform, with a white hatchback under aurora skies" loading="lazy" />
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tag">UX / Payment Flow</div>
-            <div class="project-card__company">carsales.com.au</div>
-            <h3 class="project-card__title">One Membership — Payment Gateway</h3>
-            <p class="project-card__desc">UX design for carsales' unified membership and payment gateway, streamlining the subscription experience across the platform.</p>
-            <span class="project-card__link">View Project ↗</span>
-          </div>
-        </a>
-
-        <a href="https://www.behance.net/gallery/58022077/One-Membership-Manage-Ads-UX-Design-overhaul" class="project-card reveal" data-project="carsales-manage-ads" tabindex="0">
-          <div class="project-card__img">
-            <img src="images/carsales-manage-ads/01.jpg" alt="Hero banner for carsales One Membership Part 1, Manage Ad, with a sports car's tail lights on a rainy city street" loading="lazy" />
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tag">UX Overhaul</div>
-            <div class="project-card__company">carsales.com.au</div>
-            <h3 class="project-card__title">One Membership — Manage Ads</h3>
-            <p class="project-card__desc">A full UX overhaul of the ad management experience, reducing friction for dealers and private sellers managing their listings.</p>
-            <span class="project-card__link">View Project ↗</span>
-          </div>
-        </a>
-
-        <a href="https://www.behance.net/gallery/57596069/RedBook-Mechanic-Inspection-Application" class="project-card reveal" data-project="redbook" tabindex="0">
-          <div class="project-card__img">
-            <img src="images/redbook/01.jpg" alt="RedBook Mechanic Inspections cover: iPad app for mobile car inspections surrounded by mechanic's tools" loading="lazy" />
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tag">Mobile App / UX</div>
-            <div class="project-card__company">RedBook</div>
-            <h3 class="project-card__title">Mechanic Inspection Application</h3>
-            <p class="project-card__desc">Mobile app UX design for mechanic inspections, helping users capture, document and share vehicle condition reports on the go.</p>
-            <span class="project-card__link">View Project ↗</span>
-          </div>
-        </a>
-
-        <a href="https://www.behance.net/gallery/54167209/Great-Barrier-Reef-Foundation-Website-Concept" class="project-card reveal" data-project="great-barrier-reef" tabindex="0">
-          <div class="project-card__img">
-            <img src="images/great-barrier-reef/01.jpg" alt="Great Barrier Reef Foundation website concept: long-scroll pages with coral and marine life photography on tablet and phone" loading="lazy" />
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tag">Website Concept</div>
-            <div class="project-card__company">Great Barrier Reef Foundation</div>
-            <h3 class="project-card__title">Website Concept</h3>
-            <p class="project-card__desc">A website concept for the Great Barrier Reef Foundation, designed to raise awareness and inspire action through immersive visual storytelling.</p>
-            <span class="project-card__link">View Project ↗</span>
-          </div>
-        </a>
-
-        <a href="https://www.behance.net/gallery/67593101/After5-Parter-with-creative-folks-Concept" class="project-card reveal" data-project="after5" tabindex="0">
-          <div class="project-card__img">
-            <img src="images/after5/01.jpg" alt="After5 title slide on black: concept for partnering with like-minded folks, a design exploration" loading="lazy" />
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__tag">Concept / Product</div>
-            <div class="project-card__company">Personal Project</div>
-            <h3 class="project-card__title">After5 — Creative Partner Platform</h3>
-            <p class="project-card__desc">A concept platform connecting creative professionals for side projects and collaboration outside of their day jobs.</p>
-            <span class="project-card__link">View Project ↗</span>
-          </div>
-        </a>
-
-      </div>
-      <div class="projects__more reveal">
-        <a href="https://www.behance.net/kmatsuda" target="_blank" rel="noopener" class="btn btn--ghost">View all on Behance ↗</a>
-      </div>
-    </div>
-  </section>
-
   <!-- AWARDS -->
   <section class="section awards" id="awards">
     <div class="container">
       <span class="section__label reveal">Recognition</span>
-      <h2 class="section__heading reveal">Awards &amp; achievements.</h2>
+      <h2 class="section__heading reveal">Awards &amp; <span class="nowrap"><span class="hl">achievements</span>.</span></h2>
+      <p class="awards__note reveal">A selection of 20+ awards. <a href="https://www.linkedin.com/in/kotamatsuda" target="_blank" rel="noopener">See the full list on LinkedIn ↗</a></p>
       <div class="awards__list">
+        <div class="award-item reveal">
+          <span class="award-item__year">2024</span>
+          <div class="award-item__body">
+            <span class="award-item__name">Australian Financial Review — Customer Champions</span>
+            <span class="award-item__project">Electrify Now</span>
+          </div>
+        </div>
         <div class="award-item reveal">
           <span class="award-item__year">2021</span>
           <div class="award-item__body">
@@ -501,14 +564,12 @@
     <div class="container">
       <div class="contact__inner">
         <span class="section__label reveal">Contact</span>
-        <h2 class="contact__heading reveal">Let's make something<br/>worth remembering.</h2>
-        <p class="contact__sub reveal">Open to senior product design roles, contract work, and mentoring opportunities.</p>
+        <h2 class="contact__heading reveal">Let's make something<br/>worth <span class="nowrap"><span class="hl">remembering</span>.</span></h2>
+        <p class="contact__sub reveal">Open to Lead and Senior product design roles, contract work, and mentoring opportunities.</p>
         <div class="contact__links reveal">
-          <a href="mailto:matsuda.kota@gmail.com">Email me</a>
-          <span class="contact__sep">·</span>
-          <a href="https://www.linkedin.com/in/kotamatsuda" target="_blank" rel="noopener">LinkedIn</a>
-          <span class="contact__sep">·</span>
-          <a href="https://www.behance.net/kmatsuda" target="_blank" rel="noopener">Behance</a>
+          <a href="mailto:matsuda.kota@gmail.com" class="btn btn--primary">Email me</a>
+          <a href="https://www.linkedin.com/in/kotamatsuda" target="_blank" rel="noopener" class="btn btn--blue">LinkedIn ↗</a>
+          <a href="https://www.behance.net/kmatsuda" target="_blank" rel="noopener" class="btn btn--ghost">Behance ↗</a>
         </div>
       </div>
     </div>
@@ -519,11 +580,11 @@
   <footer class="footer">
     <div class="container">
       <p>© 2026 Kota Matsuda</p>
+      <a href="#main" class="footer__top">Back to top ↑</a>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
-  <script src="js/lightbox.js"></script>
-  <script src="js/hero.js"></script>
+  <script src="js/main.js?v=4"></script>
+  <script src="js/lightbox.js?v=3"></script>
 </body>
 </html>

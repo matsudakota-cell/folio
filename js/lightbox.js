@@ -4,6 +4,20 @@
 const PROJECTS = [
   {
     id: 'electrify-now',
+    glance: {
+      role: 'Lead designer — design, research and CX strategy',
+      status: 'Shipped',
+      stats: [
+        { value: '140k+', label: 'customers using the tool' },
+        { value: '132%', label: 'better lead conversion than other channels' },
+        { value: 'AFR', label: 'Customer Champions award, 2024' },
+      ],
+    },
+    summary: {
+      problem: 'Customers had no accurate way to see what electrifying their home would save them. The mid-2024 pilot had to scale across two platforms, multiple design systems and multiple reporting lines.',
+      did: 'Took the pilot from MVP to production: designed the authenticated experience, aligned it to a centralised home-profile data model shared with Energy Insights and Energy Coach, and ran continuous usability research to optimise lead conversion.',
+      outcome: 'Over 140,000 customers have used the tool, the digital channel converts 132% better than other channels, and it won an AFR Customer Champions award in 2024.',
+    },
     alts: [
       "Electrify Now by AGL cover slide with a phone mockup of the product selection screen listing solar panels, home battery, induction cooktop and electric vehicle",
       "My process diagram: a double-diamond spanning Problem Discovery through Commercial Availability, with Solution Discovery, Concept Validation, Design & Development and Early Access Programme milestones",
@@ -20,7 +34,7 @@ const PROJECTS = [
     subtitle: 'Design / Research / Optimisation',
     company: 'AGL Energy',
     year: '2024 — 2025',
-    behance: 'https://www.behance.net/kmatsuda',
+    behance: null,
     tools: ['Figma', 'FigJam'],
     tags: ['Electrification', 'Calculator', 'Web', 'Mobile', 'Energy'],
     description: 'AGL launched Electrify Now as a pilot in mid-2024, helping customers understand accurate bill savings from electrifying their home based on their real energy data. I led the design, research and CX strategy to take the pilot from MVP to a productionised tool — aligning it with a centralised home-profile data model shared across Electrify Now, Energy Insights and Energy Coach, and continuously optimising the experience through usability testing. The digital channel now converts 132% better than other channels, with over 140,000 customers using the tool and an Australian Financial Review Customer Champions award in 2024.',
@@ -39,6 +53,19 @@ const PROJECTS = [
   },
   {
     id: 'agl-business-portal',
+    glance: {
+      role: 'Product designer, working alongside a researcher',
+      status: 'Pilot',
+      stats: [
+        { value: '15k+', label: 'customer enquiries analysed' },
+        { value: '4', label: 'business personas defined' },
+      ],
+    },
+    summary: {
+      problem: "AGL's business portal lagged behind the residential experience. SME and enterprise customers lacked clear visibility of their sites, billing and usage.",
+      did: 'Worked alongside a researcher on stakeholder interviews, site visits and analysis of 15,000+ customer enquiries; defined personas and design principles; designed the IA, dashboard, search and filter, and usage data visualisation, then handed over to the UI team on AGL\'s design system.',
+      outcome: 'Pilot MVP launched in January 2021.',
+    },
     videos: [
       { after: 7, id: 'aOxVQ08zkYA', title: 'AGL for Business portal prototype walkthrough' },
       { after: 11, id: 'X-yXN1NJaYg', title: 'AGL for Business final UI demo' },
@@ -64,7 +91,7 @@ const PROJECTS = [
     behance: 'https://www.behance.net/gallery/114298127/AGL-Business-Portal-UX-Research-Design',
     tools: ['Figma'],
     tags: ['B2B', 'Dashboard', 'Energy', 'Portal', 'Billing'],
-    description: 'End-to-end UX research and design for AGL\'s B2B business customer portal. The project focused on billing, dashboard, and energy management functionality for commercial customers — from SME to enterprise — giving them clear visibility over their energy usage and accounts.',
+    description: 'Research and design for AGL\'s B2B business customer portal. The project focused on billing, dashboard, and energy management functionality for commercial customers — from SME to enterprise — giving them clear visibility over their energy usage and accounts.',
     images: [
       'images/agl-business-portal/01.jpg',
       'images/agl-business-portal/02.png',
@@ -123,6 +150,13 @@ const PROJECTS = [
   },
   {
     id: 'agl-peak-energy',
+    glance: {
+      stats: [
+        { value: '1,980', label: 'participants from 3,500 respondents' },
+        { value: '500+', label: 'concurrent users during an event' },
+        { value: '$14k', label: 'saved during a single event' },
+      ],
+    },
     alts: [
       "Peak Energy Rewards cover with AGL logo and flat illustration of a city skyline in blues and teal",
       "Slide explaining demand response and pilot-year problems with reward motivation and energy behaviour",
@@ -154,6 +188,17 @@ const PROJECTS = [
   },
   {
     id: 'agl-voice',
+    glance: {
+      role: 'Sole designer — voice UI (VUI)',
+      status: 'Shipped',
+      measured: 'Launched on Amazon Alexa and Google Assistant — one of the first utility voice products in Australia.',
+      stats: [],
+    },
+    summary: {
+      problem: 'AGL wanted to drive digital adoption and enter the smart home space, moving beyond traditional billing communications.',
+      did: 'Designed conversation flows for payments, billing, usage and energy tips; wrote persona-based sample dialogs; tested utterances and privacy concerns with users; designed multimodal experiences for Google Assistant and Alexa Show; explored an AGL Kids concept.',
+      outcome: 'Launched on Alexa and Google Assistant as one of the first utility voice products in Australia.',
+    },
     alts: [
       "AGL Voice Skill cover showing half Amazon Echo, half Google Home with Alexa and Assistant logos",
       "Conversation flow diagram mapping voice intents like payments, billing, usage and energy-saving tips",
@@ -183,6 +228,20 @@ const PROJECTS = [
   },
   {
     id: 'xero-design-sprint',
+    glance: {
+      role: 'Lead Product Designer and sprint facilitator',
+      status: 'Shipped',
+      stats: [
+        { value: '~350k', label: 'role responses captured' },
+        { value: '<3 wks', label: 'from sprint to results' },
+        { value: '#1', label: 'most successful Intercom campaign at Xero' },
+      ],
+    },
+    summary: {
+      problem: "Customer data was fragmented, and Xero didn't reliably know a person's role in the business (e.g. subscriber vs owner), which limited personalisation.",
+      did: 'Facilitated a three-week remote design sprint with six participants from different pods — understand, define, sketch, decide, prototype, validate — with user interviews and journey mapping to answer where and how to ask customers their role.',
+      outcome: 'The dashboard landing was identified as the best place to ask. It returned ~350,000 structured role responses in under three weeks — Xero\'s most successful Intercom campaign.',
+    },
     videos: [
       { after: 10, id: '-5E6L5BNFFE', title: 'Xero design sprint prototype walkthrough' },
     ],
@@ -392,6 +451,7 @@ const PROJECTS = [
   },
   {
     id: 'great-barrier-reef',
+    glance: { status: 'Concept' },
     alts: [
       "Great Barrier Reef Foundation website concept: long-scroll pages with coral and marine life photography on tablet and phone"
     ],
@@ -409,6 +469,7 @@ const PROJECTS = [
   },
   {
     id: 'after5',
+    glance: { status: 'Concept' },
     alts: [
       "After5 title slide on black: concept for partnering with like-minded folks, a design exploration",
       "Problem slide quoting 'Everyone is talking about it. No one is getting it done' about unstarted side projects",
@@ -471,10 +532,27 @@ function buildLightbox() {
 
       <div class="lb__inner">
         <aside class="lb__info">
-          <button class="lb__close" aria-label="Close project">&#8592; Back</button>
+          <button class="lb__close" aria-label="Close project">&#10005; Close</button>
           <p class="lb__company"></p>
           <h2 class="lb__title"></h2>
           <p class="lb__subtitle"></p>
+          <section class="lb__glance" aria-label="At a glance">
+            <h3 class="lb__section-label">At a glance</h3>
+            <div class="lb__glance-row lb__glance-role">
+              <span class="lb__meta-label">My role</span>
+              <span class="lb__glance-value"></span>
+            </div>
+            <div class="lb__glance-row lb__glance-status">
+              <span class="lb__meta-label">Status</span>
+              <span class="lb__status"></span>
+            </div>
+            <dl class="lb__stats"></dl>
+            <div class="lb__measured">
+              <span class="lb__meta-label">How success was measured</span>
+              <p></p>
+            </div>
+          </section>
+          <dl class="lb__summary"></dl>
           <p class="lb__desc"></p>
           <div class="lb__meta">
             <div class="lb__meta-row">
@@ -500,9 +578,24 @@ function buildLightbox() {
 
   document.body.appendChild(lb);
 
+  const zoom = document.createElement('dialog');
+  zoom.className = 'lb-zoom';
+  zoom.id = 'lbZoom';
+  zoom.setAttribute('aria-label', 'Enlarged image');
+  zoom.innerHTML = `
+    <button type="button" class="lb__close lb-zoom__close">&#10005; Close image</button>
+    <div class="lb-zoom__scroll" tabindex="0" role="group" aria-label="Enlarged image, scroll to pan"><img alt="" /></div>
+  `;
+  document.body.appendChild(zoom);
+  zoom.querySelector('.lb-zoom__close').addEventListener('click', () => zoom.close());
+
   // Events
-  lb.querySelector('.lb__backdrop').addEventListener('click', closeLightbox);
-  lb.querySelector('.lb__close').addEventListener('click', closeLightbox);
+  lb.querySelector('.lb__images').addEventListener('click', e => {
+    const btn = e.target.closest('.lb__zoom-btn');
+    if (btn) openZoom(btn.querySelector('img'));
+  });
+  lb.querySelector('.lb__backdrop').addEventListener('click', () => closeLightbox());
+  lb.querySelector('.lb__close').addEventListener('click', () => closeLightbox());
   lb.querySelector('.lb__nav--prev').addEventListener('click', () => navigateProject(-1));
   lb.querySelector('.lb__nav--next').addEventListener('click', () => navigateProject(1));
 
@@ -513,6 +606,8 @@ function buildLightbox() {
     touchStartY = e.touches[0].clientY;
   }, { passive: true });
   gallery.addEventListener('touchend', e => {
+    // Panning a pinch-zoomed page is not a swipe
+    if (window.visualViewport && window.visualViewport.scale > 1.05) return;
     const dx = e.changedTouches[0].clientX - touchStartX;
     const dy = Math.abs(e.changedTouches[0].clientY - touchStartY);
     if (Math.abs(dx) > 50 && dy < 80) {
@@ -532,6 +627,10 @@ function openLightbox(projectId, pushState = true) {
   currentProjectIndex = idx;
   renderProject(idx);
 
+  // Deep links to non-featured projects: expand "More work" so focus can return to the card
+  const card = document.querySelector(`.project-card[data-project="${projectId}"]`);
+  if (card && card.closest('[hidden]') && typeof setMoreWork === 'function') setMoreWork(true);
+
   const lb = document.getElementById('lightbox');
   lb.removeAttribute('hidden');
   document.body.style.overflow = 'hidden';
@@ -543,31 +642,69 @@ function openLightbox(projectId, pushState = true) {
   }
 }
 
-function closeLightbox(popState = true) {
+let returnFocusOnPop = false;
+
+function focusActiveCard() {
+  const card = document.querySelector(`.project-card[data-project="${PROJECTS[currentProjectIndex].id}"]`);
+  if (card) card.focus();
+}
+
+function hideLightbox() {
+  const zoom = document.getElementById('lbZoom');
+  if (zoom.open) zoom.close();
   const lb = document.getElementById('lightbox');
   lb.setAttribute('hidden', '');
+  lb.querySelector('.lb__images').innerHTML = ''; // stops any playing video
   document.body.style.overflow = '';
-  // Return focus to the card that opened it
-  const activeCard = document.querySelector(`.project-card[data-project="${PROJECTS[currentProjectIndex].id}"]`);
-  if (activeCard) activeCard.focus();
+}
 
-  // Clean up the URL hash without adding another history entry
-  if (popState && location.hash.startsWith('#project/')) {
-    history.pushState(null, '', location.pathname + location.search);
+// Closing steps back over the entry openLightbox() pushed, so the browser's
+// Back button never lands on a project that was already closed.
+function closeLightbox() {
+  hideLightbox();
+  if (history.state && history.state.lightbox) {
+    returnFocusOnPop = true;
+    history.back();
+  } else {
+    // Arrived on a shared #project/ link: there is no entry of ours to go back to
+    history.replaceState(null, '', location.pathname + location.search);
+    focusActiveCard();
   }
 }
 
-// Back button support — intercept popstate and close lightbox instead
-window.addEventListener('popstate', (e) => {
+// Back / forward, and #project/ links pasted into the same tab
+window.addEventListener('popstate', () => {
   const lb = document.getElementById('lightbox');
-  if (lb && !lb.hasAttribute('hidden')) {
-    closeLightbox(false); // already popped, don't push again
+  if (!lb) return;
+  const match = location.hash.match(/^#project\/(.+)$/);
+  if (match && PROJECTS.some(p => p.id === match[1])) {
+    openLightbox(match[1], false);
+  } else if (!lb.hasAttribute('hidden')) {
+    hideLightbox();
+    focusActiveCard();
+  } else if (returnFocusOnPop) {
+    focusActiveCard();
   }
+  returnFocusOnPop = false;
 });
 
 function navigateProject(dir) {
   currentProjectIndex = (currentProjectIndex + dir + PROJECTS.length) % PROJECTS.length;
   renderProject(currentProjectIndex);
+  // Keep the address bar on the project being viewed, so it can be shared
+  history.replaceState(history.state, '', `#project/${PROJECTS[currentProjectIndex].id}`);
+}
+
+/* ============================================================
+   IMAGE ZOOM — native <dialog> handles focus trap, Escape and focus return
+   ============================================================ */
+function openZoom(img) {
+  const zoom = document.getElementById('lbZoom');
+  const target = zoom.querySelector('img');
+  target.src = img.src;
+  target.alt = img.alt;
+  zoom.showModal();
+  zoom.querySelector('.lb-zoom__scroll').scrollTo(0, 0);
 }
 
 /* ============================================================
@@ -580,10 +717,41 @@ function renderProject(idx) {
   lb.querySelector('.lb__company').textContent = p.company;
   lb.querySelector('.lb__title').textContent = p.title;
   lb.querySelector('.lb__subtitle').textContent = p.subtitle;
-  lb.querySelector('.lb__desc').textContent = p.description;
   lb.querySelector('.lb__meta-year').textContent = p.year;
   lb.querySelector('.lb__meta-tools').textContent = p.tools.join(', ');
-  lb.querySelector('.lb__behance').href = p.behance;
+  const behanceEl = lb.querySelector('.lb__behance');
+  behanceEl.hidden = !p.behance;
+  if (p.behance) behanceEl.href = p.behance;
+
+  // At a glance: role, status, outcome stats (or how success was measured)
+  const g = p.glance || {};
+  const stats = g.stats || [];
+  lb.querySelector('.lb__glance').hidden = !(g.role || g.status || stats.length || g.measured);
+  lb.querySelector('.lb__glance-role').hidden = !g.role;
+  lb.querySelector('.lb__glance-role .lb__glance-value').textContent = g.role || '';
+  lb.querySelector('.lb__glance-status').hidden = !g.status;
+  const statusEl = lb.querySelector('.lb__status');
+  statusEl.textContent = g.status || '';
+  statusEl.dataset.status = (g.status || '').toLowerCase();
+  const statsEl = lb.querySelector('.lb__stats');
+  statsEl.hidden = !stats.length;
+  statsEl.innerHTML = stats.map(st => `
+    <div class="lb__stat"><dt>${st.value}</dt><dd>${st.label}</dd></div>`).join('');
+  const measuredEl = lb.querySelector('.lb__measured');
+  measuredEl.hidden = !g.measured;
+  measuredEl.querySelector('p').textContent = g.measured || '';
+
+  // Skimmable text summary replaces the long description when available
+  const summaryEl = lb.querySelector('.lb__summary');
+  summaryEl.hidden = !p.summary;
+  summaryEl.innerHTML = p.summary ? [
+    ['Problem', p.summary.problem],
+    ['What I did', p.summary.did],
+    ['Outcome', p.summary.outcome],
+  ].map(([label, text]) => `<dt class="lb__meta-label">${label}</dt><dd>${text}</dd>`).join('') : '';
+  const descEl = lb.querySelector('.lb__desc');
+  descEl.hidden = !!p.summary;
+  descEl.textContent = p.description;
 
   // Tags
   const tagsEl = lb.querySelector('.lb__tags');
@@ -594,7 +762,10 @@ function renderProject(idx) {
   imagesEl.innerHTML = p.images.map((src, i) => {
     const img = `
     <div class="lb__img-wrap">
-      <img src="${src}" alt="${(p.alts && p.alts[i]) || `${p.title} — image ${i + 1}`}" loading="${i === 0 ? 'eager' : 'lazy'}" />
+      <button type="button" class="lb__zoom-btn" aria-haspopup="dialog">
+        <img src="${src}" alt="${(p.alts && p.alts[i]) || `${p.title} — image ${i + 1}`}" loading="${i === 0 ? 'eager' : 'lazy'}" />
+        <span class="lb__zoom-hint">Enlarge</span>
+      </button>
     </div>`;
     const vids = (p.videos || [])
       .filter(v => v.after === i + 1)
@@ -611,8 +782,10 @@ function renderProject(idx) {
   // Counter
   lb.querySelector('.lb__counter').textContent = `${idx + 1} / ${PROJECTS.length}`;
 
-  // Scroll gallery back to top
-  lb.querySelector('.lb__gallery').scrollTop = 0;
+  // Scroll back to top (the panes on desktop, the whole project on mobile)
+  ['.lb__gallery', '.lb__info', '.lb__inner'].forEach(sel => {
+    lb.querySelector(sel).scrollTo({ top: 0, behavior: 'instant' });
+  });
 
   // Update prev/next visibility
   lb.querySelector('.lb__nav--prev').style.opacity = PROJECTS.length > 1 ? '1' : '0';
@@ -625,13 +798,14 @@ function renderProject(idx) {
 document.addEventListener('keydown', e => {
   const lb = document.getElementById('lightbox');
   if (!lb || lb.hasAttribute('hidden')) return;
+  if (document.getElementById('lbZoom').open) return; // the zoom dialog handles its own keys
   if (e.key === 'Escape') closeLightbox();
   if (e.key === 'ArrowRight') navigateProject(1);
   if (e.key === 'ArrowLeft') navigateProject(-1);
 
   // Focus trap — keep Tab cycling within the dialog
   if (e.key === 'Tab') {
-    const focusables = lb.querySelectorAll('button, a[href]');
+    const focusables = [...lb.querySelectorAll('button, a[href]')].filter(el => !el.hidden);
     if (!focusables.length) return;
     const first = focusables[0];
     const last = focusables[focusables.length - 1];
@@ -651,12 +825,19 @@ document.addEventListener('keydown', e => {
 document.addEventListener('DOMContentLoaded', () => {
   buildLightbox();
 
-  document.querySelectorAll('.project-card').forEach(card => {
+  // Prev/next follows the on-page order (featured first)
+  const cards = [...document.querySelectorAll('.project-card')];
+  const order = cards.map(c => c.dataset.project);
+  PROJECTS.sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id));
+
+  cards.forEach(card => {
     const projectId = card.dataset.project;
     if (!projectId) return;
 
     // Make card open lightbox instead of navigating to Behance
     card.addEventListener('click', e => {
+      // Let modified clicks (open in new tab/window) follow the real #project/ link
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
       openLightbox(projectId);
     });
