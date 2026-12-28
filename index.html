@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light dark" />
-  <title>Kota Matsuda — Lead Product Designer</title>
+  <title>Kota Matsuda · Lead Product Designer</title>
   <meta name="description" content="Lead Product Designer with 18+ years’ experience humanising digital experiences across energy, fintech, automotive and beyond." />
   <link rel="canonical" href="https://matsuda-kota.site/" />
   <meta property="og:url" content="https://matsuda-kota.site/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Kota Matsuda — Lead Product Designer" />
+  <meta property="og:title" content="Kota Matsuda · Lead Product Designer" />
   <meta property="og:description" content="Product design across energy, fintech, automotive and government. Based in Melbourne." />
-  <meta property="og:image" content="https://matsuda-kota.site/images/og-cover.jpg?v=2" />
+  <meta property="og:image" content="https://matsuda-kota.site/images/og-cover.jpg?v=3" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Kota Matsuda, Lead Product Designer" />
@@ -19,8 +19,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg?v=4" />
-  <link rel="stylesheet" href="css/style.css?v=13" />
+  <link rel="stylesheet" href="css/style.css?v=18" />
   <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 </head>
 <body>
@@ -29,7 +30,7 @@
 
   <!-- NAV -->
   <nav class="nav" id="nav">
-    <a href="#" class="nav__logo" aria-label="Kota Matsuda — back to top"><svg viewBox="0 0 34 17" aria-hidden="true" focusable="false"><path d="M6.69588 0H0.119884L6.04788 6.792L-0.000118256 16.512H6.26388L9.69588 10.464L12.5759 12.816V16.512H17.8799V0H12.5759V7.056L6.69588 0Z"/><path d="M28.52 16.512V10.56C28.52 9.824 28.544 9.072 28.592 8.304C28.656 7.52 28.72 6.864 28.784 6.336C28.848 5.808 28.888 5.472 28.904 5.328H28.808L25.76 16.512H21.608L18.536 5.352H18.44C18.456 5.496 18.496 5.832 18.56 6.36C18.64 6.872 18.712 7.52 18.776 8.304C18.84 9.072 18.872 9.824 18.872 10.56V16.512H14V0H21.488L23.984 9.528H24.08L26.552 0H33.776V16.512H28.52Z"/></svg></a>
+    <a href="#" class="nav__logo" aria-label="Kota Matsuda, back to top"><svg viewBox="0 0 34 17" aria-hidden="true" focusable="false"><path d="M6.69588 0H0.119884L6.04788 6.792L-0.000118256 16.512H6.26388L9.69588 10.464L12.5759 12.816V16.512H17.8799V0H12.5759V7.056L6.69588 0Z"/><path d="M28.52 16.512V10.56C28.52 9.824 28.544 9.072 28.592 8.304C28.656 7.52 28.72 6.864 28.784 6.336C28.848 5.808 28.888 5.472 28.904 5.328H28.808L25.76 16.512H21.608L18.536 5.352H18.44C18.456 5.496 18.496 5.832 18.56 6.36C18.64 6.872 18.712 7.52 18.776 8.304C18.84 9.072 18.872 9.824 18.872 10.56V16.512H14V0H21.488L23.984 9.528H24.08L26.552 0H33.776V16.512H28.52Z"/></svg></a>
     <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
       <span></span><span></span><span></span>
     </button>
@@ -51,28 +52,47 @@
         <p class="hero__eyebrow hero-in"><span class="dot" aria-hidden="true"></span> Open to new roles · Melbourne, AU</p>
         <h1 class="hero__name hero-in">Kota<br/><span class="hero__name-hl">Matsuda</span></h1>
         <p class="hero__title hero-in">Lead Product Designer · <span class="nowrap">Mentor · AI-enabled</span></p>
-        <p class="hero__tagline hero-in">Humanising digital experiences — balancing customer value with business goals.</p>
+        <p class="hero__tagline hero-in">Humanising digital experiences, balancing customer value with business goals.</p>
         <div class="hero__ctas hero-in">
           <a href="#projects" class="btn btn--primary">View Work ↓</a>
           <a href="#contact" class="btn btn--ghost">Get in Touch</a>
         </div>
       </div>
-      <aside class="hero__card hero-in" aria-label="At a glance">
+      <div class="hero__stage hero-in">
+      <aside class="hero__card" id="profileCard" aria-label="At a glance">
         <div class="hero__card-head">
           <span>KM.profile</span>
-          <span class="hero__card-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="hero__card-dots">
+            <button type="button" data-win="close" aria-label="Close profile window"><i></i></button>
+            <button type="button" data-win="minimise" aria-label="Minimise profile window" aria-expanded="true" aria-controls="profileBody"><i></i></button>
+            <button type="button" data-win="wobble" aria-label="Wobble profile window"><i></i></button>
+          </span>
         </div>
+        <div class="hero__card-body" id="profileBody"><div>
         <dl class="hero__stats">
           <div class="hero__stat hero__stat--a"><dt>18+</dt><dd>Years designing</dd></div>
           <div class="hero__stat hero__stat--b"><dt>20+</dt><dd>Industry awards</dd></div>
-          <div class="hero__stat hero__stat--c"><dt>8+</dt><dd>Sectors designed for</dd></div>
+          <div class="hero__stat hero__stat--c"><dt>10+</dt><dd>Sectors designed for</dd></div>
           <div class="hero__stat hero__stat--d"><dt>5+</dt><dd>Years in design leadership</dd></div>
         </dl>
         <p class="hero__card-foot">Cannes Lions · Webby · One Show · SXSW</p>
+        </div></div>
       </aside>
-      <button type="button" class="hero__sticker" id="hiSticker" aria-pressed="false" aria-label="Say hi to Kota">
+      <div class="oops" id="oops" aria-hidden="true">
+        <div class="oops__dog">
+          <span class="oops__bubble">Oops!</span>
+          <img class="oops__busy" src="images/dog-busy.svg" alt="" width="38" height="31" />
+          <img class="oops__shocked" src="images/dog-shocked.svg" alt="" width="38" height="31" />
+          <img class="oops__poop" src="images/dog-poop.svg" alt="" width="9" height="8" />
+        </div>
+      </div>
+      <p class="visually-hidden" id="oopsStatus" role="status"></p>
+      </div>
+      <span class="hero__sticker-say" id="hiSay" role="status"></span>
+      <button type="button" class="hero__sticker" id="hiSticker" aria-label="Say hi to Kota">
         <span class="hero__sticker-text" aria-hidden="true">Hi! ✦</span>
         <img class="hero__sticker-avatar" src="images/avatar.svg" alt="" width="18" height="22" />
+        <img class="hero__sticker-dog" src="images/dog-hair.svg" alt="" width="24" height="22" />
       </button>
     </div>
   </section>
@@ -105,8 +125,8 @@
             <div class="project-card__tag">Design / Research / Optimisation</div>
             <div class="project-card__company">AGL Energy</div>
             <h3 class="project-card__title">Electrify Now</h3>
-            <p class="project-card__desc">Led design and CX for AGL's home electrification calculator, taking a successful pilot to a productionised tool used by 140,000+ customers.</p>
-            <p class="project-card__outcome">140,000+ customers · 132% better lead conversion than other channels</p>
+            <p class="project-card__desc">Led design and CX for AGL's home electrification calculator, taking a successful pilot to a productionised tool used by 140,000+ people.</p>
+            <p class="project-card__outcome">140,000+ people · 132% better lead conversion than the public version</p>
             <span class="project-card__link">View Project ↗</span>
           </div>
         </a>
@@ -133,8 +153,8 @@
             <div class="project-card__tag">Design Sprint</div>
             <div class="project-card__company">Xero</div>
             <h3 class="project-card__title">Uplifting Role Data Quality</h3>
-            <p class="project-card__desc">A focused design sprint to improve the quality and completeness of role data in the Small Business Profile — driving better personalisation at scale.</p>
-            <p class="project-card__outcome">~350,000 role responses in under 3 weeks — Xero’s most successful Intercom campaign</p>
+            <p class="project-card__desc">A three-week sprint to work out where and how to ask customers their role in the business.</p>
+            <p class="project-card__outcome">~350,000 role responses in under 3 weeks · Xero’s most successful Intercom campaign</p>
             <span class="project-card__link">View Project ↗</span>
           </div>
         </a>
@@ -147,8 +167,8 @@
             <div class="project-card__tag">Voice UI / VUI</div>
             <div class="project-card__company">AGL Energy</div>
             <h3 class="project-card__title">Voice Assistant</h3>
-            <p class="project-card__desc">Sole designer of the voice experience for AGL's Amazon Alexa and Google Assistant skills — one of the first utility voice products in Australia.</p>
-            <p class="project-card__outcome">Launched on Alexa and Google Assistant — one of Australia’s first utility voice products</p>
+            <p class="project-card__desc">Sole designer of the voice experience for AGL's Amazon Alexa and Google Assistant skills, from conversation flows to testing with users.</p>
+            <p class="project-card__outcome">Launched on Alexa and Google Assistant · One of Australia’s first utility voice products</p>
             <span class="project-card__link">View Project ↗</span>
           </div>
         </a>
@@ -164,7 +184,7 @@
             <div class="project-card__tag">Product Design</div>
             <div class="project-card__company">AGL Energy</div>
             <h3 class="project-card__title">Peak Energy Rewards</h3>
-            <p class="project-card__desc">Demand response program design enabling customers to earn rewards by reducing energy usage during peak periods — a first for AGL.</p>
+            <p class="project-card__desc">Demand response program design enabling customers to earn rewards by reducing energy usage during peak periods. It was a first for AGL.</p>
             <p class="project-card__outcome">1,980 participants · 500+ concurrent users · $14k saved in a single event</p>
             <span class="project-card__link">View Project ↗</span>
           </div>
@@ -191,7 +211,7 @@
             <div class="project-card__tag">Web Redesign</div>
             <div class="project-card__company">Leo Burnett / Honda</div>
             <h3 class="project-card__title">Honda Australia Website</h3>
-            <p class="project-card__desc">Full UX redesign of Honda.com.au, creating a responsive and engaging experience for one of Australia's leading automotive brands.</p>
+            <p class="project-card__desc">UX redesign of Honda.com.au as it moved to a new Adobe platform.</p>
             <span class="project-card__link">View Project ↗</span>
           </div>
         </a>
@@ -203,8 +223,8 @@
           <div class="project-card__body">
             <div class="project-card__tag">UX / Payment Flow</div>
             <div class="project-card__company">carsales.com.au</div>
-            <h3 class="project-card__title">One Membership — Payment Gateway</h3>
-            <p class="project-card__desc">UX design for carsales' unified membership and payment gateway, streamlining the subscription experience across the platform.</p>
+            <h3 class="project-card__title">One Membership: Payment Gateway</h3>
+            <p class="project-card__desc">A secure way for people to pay when buying and selling cars privately.</p>
             <span class="project-card__link">View Project ↗</span>
           </div>
         </a>
@@ -216,7 +236,7 @@
           <div class="project-card__body">
             <div class="project-card__tag">UX Overhaul</div>
             <div class="project-card__company">carsales.com.au</div>
-            <h3 class="project-card__title">One Membership — Manage Ads</h3>
+            <h3 class="project-card__title">One Membership: Manage Ads</h3>
             <p class="project-card__desc">A full UX overhaul of the ad management experience, reducing friction for dealers and private sellers managing their listings.</p>
             <span class="project-card__link">View Project ↗</span>
           </div>
@@ -243,7 +263,7 @@
             <div class="project-card__tag">Website Concept</div>
             <div class="project-card__company">Great Barrier Reef Foundation</div>
             <h3 class="project-card__title">Website Concept</h3>
-            <p class="project-card__desc">A website concept for the Great Barrier Reef Foundation, designed to raise awareness and inspire action through immersive visual storytelling.</p>
+            <p class="project-card__desc">A pro bono concept built around the Foundation's new logo, with icons for the reef's many lifeforms.</p>
             <span class="project-card__link">View Project ↗</span>
           </div>
         </a>
@@ -255,7 +275,7 @@
           <div class="project-card__body">
             <div class="project-card__tag">Concept / Product</div>
             <div class="project-card__company">Personal Project</div>
-            <h3 class="project-card__title">After5 — Creative Partner Platform</h3>
+            <h3 class="project-card__title">After5: Creative Partner Platform</h3>
             <p class="project-card__desc">A concept platform connecting creative professionals for side projects and collaboration outside of their day jobs.</p>
             <span class="project-card__link">View Project ↗</span>
           </div>
@@ -276,8 +296,8 @@
         <div class="about__text">
           <span class="section__label reveal">About</span>
           <h2 class="section__heading reveal">Designing with <span class="hl">purpose</span><br/>since 2008.</h2>
-          <p class="about__bio reveal">With over 18 years in tech and digital design, I bring a diverse skill set that spans advertising, product, and experience design. I started in high-profile agencies — concepting, pitching, art directing — then made a deliberate shift toward human-centred product work that aligns closer with my values: solving complicated problems, elegantly.</p>
-          <p class="about__bio reveal">I balance customer needs with business objectives across every project, from voice interfaces and design systems to solar platforms and compliance flows. AI is part of how I work, across research synthesis, prototyping and documentation.</p>
+          <p class="about__bio reveal">With over 18 years in tech and digital design, I bring a diverse skill set that spans advertising, product, and experience design. I started in high-profile agencies (concepting, pitching, art directing), then made a deliberate shift toward human-centred product work that aligns closer with my values: solving complicated problems, elegantly.</p>
+          <p class="about__bio reveal">I balance customer needs with business objectives across every project, from voice interfaces and design systems to solar platforms and compliance flows. I use AI to get through the groundwork faster, then rely on what I've learned over the years to decide what's worth using.</p>
           <div class="about__skills reveal">
             <div class="skill-tag">Design Leadership</div>
             <div class="skill-tag">Product Strategy</div>
@@ -303,7 +323,7 @@
           <div class="about__certs reveal">
             <p class="about__certs-label">Education</p>
             <ul>
-              <li>Bachelor of Digital Media Design<br/><span class="about__certs-sub">Raffles Design Institute, 2007</span></li>
+              <li>Bachelor of Interactive Media Design<br/><span class="about__certs-sub">Raffles Design Institute, 2007</span></li>
             </ul>
           </div>
           <div class="about__certs reveal">
@@ -317,7 +337,7 @@
             <p class="about__certs-label">Certifications</p>
             <ul>
               <li>WCAG Web Accessibility</li>
-              <li>Inclusive Design — Vision Australia</li>
+              <li>Inclusive Design, Vision Australia</li>
               <li>LEGO® Serious Play® Facilitator</li>
             </ul>
           </div>
@@ -335,7 +355,7 @@
 
         <div class="timeline__item reveal">
           <div class="timeline__meta">
-            <span class="timeline__date">Jul 2025 — Present</span>
+            <span class="timeline__date">Jul 2025 – Present</span>
           </div>
           <div class="timeline__body">
             <div class="timeline__header">
@@ -349,7 +369,7 @@
               <li>Lead design for the reusable capabilities tribe, enhancing the mobile app while managing priorities driven by regulatory and ministerial requirements.</li>
               <li>Helped establish AI-assisted design workflows across research synthesis, prototyping and documentation, shortening the loop from first idea to stakeholder-ready design.</li>
               <li>Shaped the broader account vision (Accounts as a Service) and helped ship three key initiatives behind it: Shortcuts, MFA and passkeys, and Ripple design system endorsement and build.</li>
-              <li>Helped deliver Registration Rebate in under a month, working closely with stakeholders across the business. It reached over 3 million applicants in that month.</li>
+              <li>Helped deliver Registration Rebate in under a month, working closely with stakeholders across the business. It received over 3 million applications in that month.</li>
               <li>Also contributed to communications strategy and the BDM certificates service review.</li>
             </ul>
           </div>
@@ -357,7 +377,7 @@
 
         <div class="timeline__item reveal">
           <div class="timeline__meta">
-            <span class="timeline__date">2023 — 2025</span>
+            <span class="timeline__date">2023–2025</span>
           </div>
           <div class="timeline__body">
             <div class="timeline__header">
@@ -373,7 +393,7 @@
 
         <div class="timeline__item reveal">
           <div class="timeline__meta">
-            <span class="timeline__date">2021 — 2023</span>
+            <span class="timeline__date">2021–2023</span>
           </div>
           <div class="timeline__body">
             <div class="timeline__header">
@@ -389,7 +409,7 @@
 
         <div class="timeline__item reveal">
           <div class="timeline__meta">
-            <span class="timeline__date">2018 — 2021</span>
+            <span class="timeline__date">2018–2021</span>
           </div>
           <div class="timeline__body">
             <div class="timeline__header">
@@ -405,7 +425,7 @@
 
         <div class="timeline__item reveal">
           <div class="timeline__meta">
-            <span class="timeline__date">2015 — 2018</span>
+            <span class="timeline__date">2015–2018</span>
           </div>
           <div class="timeline__body">
             <div class="timeline__header">
@@ -415,13 +435,13 @@
                 <div class="timeline__role">Senior UX Designer</div>
               </div>
             </div>
-            <p class="timeline__desc">Cross-functional UX/UI designer across retail, membership and trades. Created wireframes, prototypes, user journeys and conducted qualitative user testing. Active in the Hackathon committee — won first place twice.</p>
+            <p class="timeline__desc">Cross-functional UX/UI designer across retail, membership and trades. Created wireframes, prototypes, user journeys and conducted qualitative user testing. Active in the Hackathon committee and won first place twice.</p>
           </div>
         </div>
 
         <div class="timeline__item reveal">
           <div class="timeline__meta">
-            <span class="timeline__date">2014 — 2015</span>
+            <span class="timeline__date">2014–2015</span>
           </div>
           <div class="timeline__body">
             <div class="timeline__header">
@@ -437,7 +457,7 @@
 
         <div class="timeline__item reveal">
           <div class="timeline__meta">
-            <span class="timeline__date">2011 — 2014</span>
+            <span class="timeline__date">2011–2014</span>
           </div>
           <div class="timeline__body">
             <div class="timeline__header">
@@ -447,13 +467,13 @@
                 <div class="timeline__role">Digital Designer</div>
               </div>
             </div>
-            <p class="timeline__desc">Mid-senior designer creating microsites, native/web apps, Facebook apps and banners. Art direction and concepting for pitches for clients including Australia Defence Force, Medibank, AFL, Schweppes and Heinz — with multiple international award wins.</p>
+            <p class="timeline__desc">Mid-senior designer creating microsites, native/web apps, Facebook apps and banners. Art direction and concepting for pitches for clients including Australia Defence Force, Medibank, AFL, Schweppes and Heinz, with multiple international award wins.</p>
           </div>
         </div>
 
         <div class="timeline__item reveal">
           <div class="timeline__meta">
-            <span class="timeline__date">2008 — 2011</span>
+            <span class="timeline__date">2008–2011</span>
           </div>
           <div class="timeline__body">
             <div class="timeline__header">
@@ -481,77 +501,77 @@
         <div class="award-item reveal">
           <span class="award-item__year">2024</span>
           <div class="award-item__body">
-            <span class="award-item__name">Australian Financial Review — Customer Champions</span>
+            <span class="award-item__name">Australian Financial Review · Customer Champions</span>
             <span class="award-item__project">Electrify Now</span>
           </div>
         </div>
         <div class="award-item reveal">
           <span class="award-item__year">2021</span>
           <div class="award-item__body">
-            <a class="award-item__name" href="https://drivenxdesign.com/MEL21/project.asp?ID=21591" target="_blank" rel="noopener">DrivenxDesign — Gold, Digital Corporate</a>
+            <a class="award-item__name" href="https://drivenxdesign.com/MEL21/project.asp?ID=21591" target="_blank" rel="noopener">DrivenxDesign · Gold, Digital Corporate</a>
             <span class="award-item__project">AGL App</span>
           </div>
         </div>
         <div class="award-item reveal">
           <span class="award-item__year">2018</span>
           <div class="award-item__body">
-            <span class="award-item__name">AGL Hackathon — 1st Place</span>
+            <span class="award-item__name">AGL Hackathon · 1st Place</span>
             <span class="award-item__project">Community Solar</span>
           </div>
         </div>
         <div class="award-item reveal">
           <span class="award-item__year">2016</span>
           <div class="award-item__body">
-            <span class="award-item__name">Carsales Hackathon — 1st Place</span>
+            <span class="award-item__name">Carsales Hackathon · 1st Place</span>
             <span class="award-item__project">360 Images</span>
           </div>
         </div>
         <div class="award-item reveal">
           <span class="award-item__year">2015</span>
           <div class="award-item__body">
-            <span class="award-item__name">Carsales Hackathon — 1st Place</span>
+            <span class="award-item__name">Carsales Hackathon · 1st Place</span>
             <span class="award-item__project">Carsales Chat Bot</span>
           </div>
         </div>
         <div class="award-item reveal">
           <span class="award-item__year">2014</span>
           <div class="award-item__body">
-            <a class="award-item__name" href="https://www.bestadsontv.com/ad/53598/Air-Force-Anytime-Anywhere" target="_blank" rel="noopener">SXSW Interactive Awards — Finalist</a>
+            <a class="award-item__name" href="https://www.bestadsontv.com/ad/53598/Air-Force-Anytime-Anywhere" target="_blank" rel="noopener">SXSW Interactive Awards · Finalist</a>
             <span class="award-item__project">Air Force: Anytime. Anywhere.</span>
           </div>
         </div>
         <div class="award-item reveal">
           <span class="award-item__year">2014</span>
           <div class="award-item__body">
-            <a class="award-item__name" href="https://www.oneclub.org/awards/theoneshow/-award/21422/fighter-pilot-behind-the-visor" target="_blank" rel="noopener">One Show — Merit, Web Design Craft</a>
+            <a class="award-item__name" href="https://www.oneclub.org/awards/theoneshow/-award/21422/fighter-pilot-behind-the-visor" target="_blank" rel="noopener">One Show · Merit, Web Design Craft</a>
             <span class="award-item__project">Fighter Pilot: Behind the Visor</span>
           </div>
         </div>
         <div class="award-item reveal">
           <span class="award-item__year">2013</span>
           <div class="award-item__body">
-            <a class="award-item__name" href="https://www.adforum.com/creative-work/ad/player/34488548/anytime-anywhere/australian-air-force" target="_blank" rel="noopener">Cannes Lions — Bronze, Cyber Lion</a>
+            <a class="award-item__name" href="https://www.adforum.com/creative-work/ad/player/34488548/anytime-anywhere/australian-air-force" target="_blank" rel="noopener">Cannes Lions · Bronze, Cyber Lion</a>
             <span class="award-item__project">Air Force: Anytime. Anywhere.</span>
           </div>
         </div>
         <div class="award-item reveal">
           <span class="award-item__year">2013</span>
           <div class="award-item__body">
-            <a class="award-item__name" href="https://winners.webbyawards.com/2013/apps-software-immersive/all-devices/best-visual-design/147848/paper-baron" target="_blank" rel="noopener">Webby Awards — Silver, Best Visual Design</a>
+            <a class="award-item__name" href="https://winners.webbyawards.com/2013/apps-software-immersive/all-devices/best-visual-design/147848/paper-baron" target="_blank" rel="noopener">Webby Awards · Nominee, Best Visual Design</a>
             <span class="award-item__project">Air Force Paper Baron</span>
           </div>
         </div>
         <div class="award-item reveal">
           <span class="award-item__year">2013</span>
           <div class="award-item__body">
-            <a class="award-item__name" href="https://www.w3award.com/winners/gallery/?event=28&search=George%20Patterson%20Y" target="_blank" rel="noopener">W3 Awards — Silver, Game &amp; Website Features</a>
+            <a class="award-item__name" href="https://www.w3award.com/winners/gallery/?event=28&search=George%20Patterson%20Y" target="_blank" rel="noopener">W3 Awards · Silver, Game &amp; Website Features</a>
             <span class="award-item__project">Navy Sink'Em / Fighter Pilot</span>
           </div>
         </div>
         <div class="award-item reveal">
           <span class="award-item__year">2012</span>
           <div class="award-item__body">
-            <span class="award-item__name">W3 Awards — Gold, Mobile App Game</span>
+            <span class="award-item__name">W3 Awards · Gold, Mobile App Game</span>
             <span class="award-item__project">Air Force Paper Baron</span>
           </div>
         </div>
@@ -568,6 +588,7 @@
         <p class="contact__sub reveal">Open to Lead and Senior product design roles, contract work, and mentoring opportunities.</p>
         <div class="contact__links reveal">
           <a href="mailto:matsuda.kota@gmail.com" class="btn btn--primary">Email me</a>
+          <a href="files/Kota_Matsuda_Resume2026.pdf" download class="btn btn--resume" aria-label="Download resume (PDF)">Resume ↓</a>
           <a href="https://www.linkedin.com/in/kotamatsuda" target="_blank" rel="noopener" class="btn btn--blue">LinkedIn ↗</a>
           <a href="https://www.behance.net/kmatsuda" target="_blank" rel="noopener" class="btn btn--ghost">Behance ↗</a>
         </div>
@@ -584,7 +605,7 @@
     </div>
   </footer>
 
-  <script src="js/main.js?v=4"></script>
-  <script src="js/lightbox.js?v=4"></script>
+  <script src="js/main.js?v=8"></script>
+  <script src="js/lightbox.js?v=5"></script>
 </body>
 </html>

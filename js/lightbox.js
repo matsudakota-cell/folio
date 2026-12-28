@@ -5,18 +5,18 @@ const PROJECTS = [
   {
     id: 'electrify-now',
     glance: {
-      role: 'Lead designer — design, research and CX strategy',
+      role: 'Lead designer: design, research and CX strategy',
       status: 'Shipped',
       stats: [
-        { value: '140k+', label: 'customers using the tool' },
-        { value: '132%', label: 'better lead conversion than other channels' },
+        { value: '140k+', label: 'people have used the tool' },
+        { value: '132%', label: 'better lead conversion than the public version' },
         { value: 'AFR', label: 'Customer Champions award, 2024' },
       ],
     },
     summary: {
       problem: 'Customers had no accurate way to see what electrifying their home would save them. The mid-2024 pilot had to scale across two platforms, multiple design systems and multiple reporting lines.',
       did: 'Took the pilot from MVP to production: designed the authenticated experience, aligned it to a centralised home-profile data model shared with Energy Insights and Energy Coach, and ran continuous usability research to optimise lead conversion.',
-      outcome: 'Over 140,000 customers have used the tool, the digital channel converts 132% better than other channels, and it won an AFR Customer Champions award in 2024.',
+      outcome: 'Over 140,000 people have used the tool, the digital channel converts leads 132% better than the public version, and it won an AFR Customer Champions award in 2024.',
     },
     alts: [
       "Electrify Now by AGL cover slide with a phone mockup of the product selection screen listing solar panels, home battery, induction cooktop and electric vehicle",
@@ -27,17 +27,17 @@ const PROJECTS = [
       "Solution discovery slide showing research synthesis boards, a centralised home profile diagram unifying Electrify Now, Energy Insights and Energy Coach, and an example data capture model",
       "Concept validation slide with research team photos, participant interview transcripts and a user journey map annotated with findings",
       "Design & development slide showing the Electrify Now flow across mobile screens, from product selection through solar and battery estimates to speaking with an expert",
-      "Results slide with visitor and conversion charts showing 66% success rate and 132% better lead conversion, plus press coverage of an award win and 140,000-customer milestone",
+      "Results slide with visitor and conversion charts showing 66% success rate and 132% better lead conversion, plus press coverage of an award win and the 140,000 milestone",
       "Full mobile flow of the final Electrify Now product, from landing page through product and vehicle selection, personalised savings estimates and installer quote request"
     ],
     title: 'Electrify Now',
     subtitle: 'Design / Research / Optimisation',
     company: 'AGL Energy',
-    year: '2024 — 2025',
+    year: '2024–2025',
     behance: null,
     tools: ['Figma', 'FigJam'],
     tags: ['Electrification', 'Calculator', 'Web', 'Mobile', 'Energy'],
-    description: 'AGL launched Electrify Now as a pilot in mid-2024, helping customers understand accurate bill savings from electrifying their home based on their real energy data. I led the design, research and CX strategy to take the pilot from MVP to a productionised tool — aligning it with a centralised home-profile data model shared across Electrify Now, Energy Insights and Energy Coach, and continuously optimising the experience through usability testing. The digital channel now converts 132% better than other channels, with over 140,000 customers using the tool and an Australian Financial Review Customer Champions award in 2024.',
+    description: 'AGL launched Electrify Now as a pilot in mid-2024, helping customers understand accurate bill savings from electrifying their home based on their real energy data. I led the design, research and CX strategy to take the pilot from MVP to a productionised tool. That meant aligning it with a centralised home-profile data model shared across Electrify Now, Energy Insights and Energy Coach, and refining it through ongoing usability testing. The digital channel now converts leads 132% better than the public version, with over 140,000 people having used the tool and an Australian Financial Review Customer Champions award in 2024.',
     images: [
       'images/electrify-now/01.jpg',
       'images/electrify-now/02.jpg',
@@ -82,7 +82,7 @@ const PROJECTS = [
       "Search and filter designs for locating sites, showing filter list iterations and faceted search concept",
       "Data visualisation screens comparing gas, solar and smart-meter electricity usage charts per site",
       "Final UI slide: research handed to UI team using AGL's design system, pilot MVP launched January 2021",
-      "Closing slide with AGL logo reading 'AGL for Business — Thanks for viewing'"
+      "Closing slide with AGL logo reading 'AGL for Business: Thanks for viewing'"
     ],
     title: 'AGL Business Portal',
     subtitle: 'UX Research & Design',
@@ -91,7 +91,7 @@ const PROJECTS = [
     behance: 'https://www.behance.net/gallery/114298127/AGL-Business-Portal-UX-Research-Design',
     tools: ['Figma'],
     tags: ['B2B', 'Dashboard', 'Energy', 'Portal', 'Billing'],
-    description: 'Research and design for AGL\'s B2B business customer portal. The project focused on billing, dashboard, and energy management functionality for commercial customers — from SME to enterprise — giving them clear visibility over their energy usage and accounts.',
+    description: 'Research and design for AGL\'s B2B business customer portal. The project focused on billing, dashboard, and energy management functionality for commercial customers, from SME to enterprise, so they could clearly see their energy usage and accounts.',
     images: [
       'images/agl-business-portal/01.jpg',
       'images/agl-business-portal/02.png',
@@ -133,7 +133,7 @@ const PROJECTS = [
     behance: 'https://www.behance.net/gallery/90085389/AGL-Energy-Solar-Energy-Usage-Monitoring-UX',
     tools: ['Adobe Illustrator', 'Sketch', 'Axure', 'InVision'],
     tags: ['Solar', 'Data Visualisation', 'Native App', 'Responsive', 'Energy'],
-    description: 'AGL launched revamped iOS and Android apps but the web experience still needed updating. The new native app also omitted solar feed-in viewing — a highly requested feature. This project redesigned the solar usage experience within My Account and the native app, giving customers clear insight into their solar generation and energy trading.',
+    description: 'AGL launched revamped iOS and Android apps but the web experience still needed updating. The new native app also omitted solar feed-in viewing, a highly requested feature. This project redesigned the solar usage experience within My Account and the native app, giving customers clear insight into their solar generation and energy trading.',
     images: [
       'images/agl-solar/01.jpg',
       'images/agl-solar/02.jpg',
@@ -174,7 +174,7 @@ const PROJECTS = [
     behance: 'https://www.behance.net/gallery/79878165/AGL-Peak-Energy-Rewards-Demand-Response-Program',
     tools: ['Sketch', 'Usertesting.com', 'UsabilityHub'],
     tags: ['Demand Response', 'Dashboard', 'Rewards', 'Monitoring', 'Energy'],
-    description: 'AGL, partnering with the Australian government, worked to tweak customer behaviour to reduce energy usage during peak summer days — easing load on the power grid and reducing blackout risk. This project designed the monitoring dashboards and reward mechanics to incentivise reduced consumption, making it meaningful and rewarding for everyday Australians.',
+    description: 'AGL, partnering with the Australian government, worked to tweak customer behaviour to reduce energy usage during peak summer days, which eases load on the power grid and lowers the risk of blackouts. This project designed the monitoring dashboards and reward mechanics to encourage customers to use less.',
     images: [
       'images/agl-peak-energy/01.jpg',
       'images/agl-peak-energy/02.jpg',
@@ -189,9 +189,9 @@ const PROJECTS = [
   {
     id: 'agl-voice',
     glance: {
-      role: 'Sole designer — voice UI (VUI)',
+      role: 'Sole designer, voice UI (VUI)',
       status: 'Shipped',
-      measured: 'Launched on Amazon Alexa and Google Assistant — one of the first utility voice products in Australia.',
+      measured: 'Launched on Amazon Alexa and Google Assistant.',
       stats: [],
     },
     summary: {
@@ -215,7 +215,7 @@ const PROJECTS = [
     behance: 'https://www.behance.net/gallery/72553967/AGL-Voice-Assistant-Amazon-Alexa-Google-Assistant',
     tools: ['Dialogflow', 'Microsoft Visual Studio', 'Sketch'],
     tags: ['VUI', 'Voice Design', 'Alexa', 'Google Assistant', 'Conversational UI'],
-    description: 'AGL is one of Australia\'s leading energy companies. This initiative established brand presence in households through voice technology — moving beyond traditional billing communications into conversational utility management via Amazon Alexa and Google Assistant. One of the first utility voice products launched in Australia.',
+    description: 'AGL is one of Australia\'s leading energy companies. This project took it into people\'s homes through Amazon Alexa and Google Assistant, so customers could ask about bills, payments and energy usage out loud.',
     images: [
       'images/agl-voice/01.jpg',
       'images/agl-voice/02.jpg',
@@ -239,8 +239,8 @@ const PROJECTS = [
     },
     summary: {
       problem: "Customer data was fragmented, and Xero didn't reliably know a person's role in the business (e.g. subscriber vs owner), which limited personalisation.",
-      did: 'Facilitated a three-week remote design sprint with six participants from different pods — understand, define, sketch, decide, prototype, validate — with user interviews and journey mapping to answer where and how to ask customers their role.',
-      outcome: 'The dashboard landing was identified as the best place to ask. It returned ~350,000 structured role responses in under three weeks — Xero\'s most successful Intercom campaign.',
+      did: 'Facilitated a three-week remote design sprint with six participants from different pods (understand, define, sketch, decide, prototype, validate), with user interviews and journey mapping to answer where and how to ask customers their role.',
+      outcome: 'The dashboard landing was identified as the best place to ask. It returned ~350,000 structured role responses in under three weeks, making it Xero\'s most successful Intercom campaign.',
     },
     videos: [
       { after: 10, id: '-5E6L5BNFFE', title: 'Xero design sprint prototype walkthrough' },
@@ -265,7 +265,7 @@ const PROJECTS = [
     behance: 'https://www.behance.net/gallery/168612637/Xero-Uplifting-Role-data-quality-Design-Sprint',
     tools: ['Figma', 'Miro', 'Google Slides'],
     tags: ['Design Sprint', 'Data Quality', 'Personalisation', 'Fintech', 'Research'],
-    description: 'A focused design sprint to improve the quality and completeness of role data in Xero\'s Small Business Profile. Better role data enables more personalised experiences and sharper customer insight at scale — a strategic initiative that required balancing data acquisition with user trust and transparency.',
+    description: 'A focused design sprint to improve the quality and completeness of role data in Xero\'s Small Business Profile. Better role data supports more personalised experiences and clearer customer insight. The work had to balance collecting that data with user trust and transparency.',
     images: [
       'images/xero-design-sprint/01.jpg',
       'images/xero-design-sprint/02.jpg',
@@ -313,7 +313,7 @@ const PROJECTS = [
     behance: 'https://www.behance.net/gallery/22255995/Honda-Australia-Website-Re-Design',
     tools: ['Photoshop', 'Illustrator'],
     tags: ['Automotive', 'Web Redesign', 'UX', 'Adaptive', 'Responsive'],
-    description: 'Standardised, re-architected and redesigned Honda Australia\'s website as they migrated to the new Adobe platform. The process involved wireframing and UX designs that created a clear user journey. The overall approach maintained an adaptive environment — research showed mobile users on-the-go have meaningfully different goals to home desktop users.',
+    description: 'Standardised, re-architected and redesigned Honda Australia\'s website as they migrated to the new Adobe platform. The process involved wireframing and UX designs that created a clear user journey. The overall approach maintained an adaptive environment, because research showed mobile users on-the-go have meaningfully different goals to home desktop users.',
     images: [
       'images/honda/01.png',
       'images/honda/02.png',
@@ -351,14 +351,14 @@ const PROJECTS = [
       "Sequence of desktop PayProtect screens showing the payment journey on an iMac display",
       "Final PayProtect tablet UI with 'What is PayProtect?' explainer video and New Payment action, carsales PayProtect logo"
     ],
-    title: 'One Membership — Payment Gateway',
+    title: 'One Membership: Payment Gateway',
     subtitle: 'UX / Payment Flow',
     company: 'carsales.com.au',
     year: '2018',
     behance: 'https://www.behance.net/gallery/67594139/One-Membership-Carsales-Payment-Gateway-UX-Design',
     tools: ['Adobe Photoshop', 'Adobe Illustrator', 'Sketch', 'Axure'],
     tags: ['Payment', 'Fintech', 'Escrow', 'Private Sales', 'Classifieds'],
-    description: 'Carsales launched a platform for customers to securely make payments when buying and selling cars privately online. Starting as a pilot, the project evolved into a comprehensive reassessment of the entire payment workflow — ensuring a cohesive, trustworthy experience for what is often a person\'s second-largest financial transaction.',
+    description: 'Carsales launched a platform for customers to securely make payments when buying and selling cars privately online. It started as a pilot and grew into a review of the whole payment workflow. A car is often a person\'s second-largest purchase, so people had to be able to trust it.',
     images: [
       'images/carsales-payment-gateway/01.jpg',
       'images/carsales-payment-gateway/02.jpg',
@@ -397,14 +397,14 @@ const PROJECTS = [
       "Vehicle inspection upsell with ad quality tooltip, shown across desktop screens on an iMac",
       "Closing slide: final Manage Ad tablet UI with ad performance stats under the carsales One Membership logo"
     ],
-    title: 'One Membership — Manage Ads',
+    title: 'One Membership: Manage Ads',
     subtitle: 'UX Overhaul',
     company: 'carsales.com.au',
     year: '2017',
     behance: 'https://www.behance.net/gallery/58022077/One-Membership-Manage-Ads-UX-Design-overhaul',
     tools: ['Sketch', 'Axure', 'UserTesting.com', 'InVision'],
     tags: ['Membership', 'Dashboard', 'Automotive', 'Classifieds', 'Research'],
-    description: 'The Carsales membership area was in desperate need of an overhaul. The team tackled it incrementally, prioritising the most-used feature — ad management. This strategic approach served dual purposes: identifying active sellers and enabling more targeted, relevant messaging to the right customers at the right time.',
+    description: 'The Carsales membership area was in desperate need of an overhaul. The team tackled it in stages, starting with the most-used feature, ad management. This helped identify active sellers and allowed for more targeted, relevant messaging.',
     images: [
       'images/carsales-manage-ads/01.jpg',
       'images/carsales-manage-ads/02.jpg',
@@ -446,7 +446,7 @@ const PROJECTS = [
     behance: 'https://www.behance.net/gallery/57596069/RedBook-Mechanic-Inspection-Application',
     tools: ['Adobe Illustrator', 'Adobe Photoshop', 'Sketch', 'Axure', 'InVision'],
     tags: ['iPad', 'Automotive', 'Inspection', 'Pre-purchase', 'Mobile App'],
-    description: 'Car buyers want to inspect before purchase — often their second-largest financial commitment. An iPad Mini application was designed to streamline the mechanic inspection process, saving time and money while providing transparency for both the customer and the wider business. The app digitised a traditionally paper-based workflow.',
+    description: 'Car buyers want an inspection before they commit. This iPad Mini app replaced a paper-based process for mechanics, saving time and money and making inspections more transparent for the customer and the business.',
     images: [
       'images/redbook/01.jpg',
       'images/redbook/02.jpg',
@@ -472,7 +472,7 @@ const PROJECTS = [
     behance: 'https://www.behance.net/gallery/54167209/Great-Barrier-Reef-Foundation-Website-Concept',
     tools: ['Adobe Photoshop'],
     tags: ['Pro Bono', 'Charity', 'Website Concept', 'Conservation', 'Branding'],
-    description: 'GBRF underwent a significant rebrand in mid-2015. This concept reimagined the website around their new logo — which featured interchangeable icons representing the many lifeforms of the reef. The main challenge was simplifying a complicated site architecture while retaining all existing content, and creating UI that floated seamlessly over immersive imagery. Also featured a customisable donation mechanic.',
+    description: 'GBRF underwent a significant rebrand in mid-2015. This concept reimagined the website around their new logo, which featured interchangeable icons representing the many lifeforms of the reef. The main challenge was simplifying a complicated site architecture while retaining all existing content, and creating UI that floated seamlessly over immersive imagery. Also featured a customisable donation mechanic.',
     images: [
       'images/great-barrier-reef/01.jpg',
     ]
@@ -493,14 +493,14 @@ const PROJECTS = [
       "After5 applicant reply screens shown on a tablet inbox and a phone on a marble surface",
       "Closing slide on black: After5 conceptual design exercise, thanks for viewing"
     ],
-    title: 'After5 — Creative Partner Platform',
+    title: 'After5: Creative Partner Platform',
     subtitle: 'Concept / Product',
     company: 'Personal Project',
     year: '2018',
     behance: 'https://www.behance.net/gallery/67593101/After5-Parter-with-creative-folks-Concept',
     tools: ['Adobe Photoshop', 'Adobe Illustrator', 'Sketch'],
     tags: ['Side Project', 'Startup Concept', 'Collaboration', 'Networking', 'Creatives'],
-    description: 'Born from frustration — "We could have been rich if only we worked on that million dollar idea we had." Three agency professionals built a concept platform to help creative practitioners collaborate on side projects without fear of failure. An inclusive community for action-oriented doers who want to turn great ideas into reality.',
+    description: 'Born from frustration: "We could have been rich if only we worked on that million dollar idea we had." Three agency professionals built a concept platform to help creative practitioners collaborate on side projects without fear of failure. An inclusive community for action-oriented doers who want to turn great ideas into reality.',
     images: [
       'images/after5/01.jpg',
       'images/after5/02.jpg',
@@ -708,7 +708,7 @@ function navigateProject(dir) {
 }
 
 /* ============================================================
-   IMAGE ZOOM — native <dialog> handles focus trap, Escape and focus return
+   IMAGE ZOOM: native <dialog> handles focus trap, Escape and focus return
    ============================================================ */
 function openZoom(img) {
   const zoom = document.getElementById('lbZoom');
@@ -786,7 +786,7 @@ function renderProject(idx) {
     const dimensions = layout?.dimensions[i];
     const size = dimensions ? ` width="${dimensions[0]}" height="${dimensions[1]}"` : '';
     const style = dimensions ? ` style="width: ${dimensions[0] / layout.width * 100}%"` : '';
-    const picture = `<img src="${src}"${size} alt="${(p.alts && p.alts[i]) || `${p.title} — image ${i + 1}`}" loading="${i === 0 ? 'eager' : 'lazy'}" />`;
+    const picture = `<img src="${src}"${size} alt="${(p.alts && p.alts[i]) || `${p.title}, image ${i + 1}`}" loading="${i === 0 ? 'eager' : 'lazy'}" />`;
     // Layered artwork is transparent and unreadable away from its background, so it doesn't enlarge.
     const img = `
     <div class="lb__img-wrap"${style}>
@@ -831,7 +831,7 @@ document.addEventListener('keydown', e => {
   if (e.key === 'ArrowRight') navigateProject(1);
   if (e.key === 'ArrowLeft') navigateProject(-1);
 
-  // Focus trap — keep Tab cycling within the dialog
+  // Focus trap: keep Tab cycling within the dialog
   if (e.key === 'Tab') {
     const focusables = [...lb.querySelectorAll('button, a[href]')].filter(el => !el.hidden);
     if (!focusables.length) return;
@@ -848,7 +848,7 @@ document.addEventListener('keydown', e => {
 });
 
 /* ============================================================
-   INIT — wire up project cards
+   INIT: wire up project cards
    ============================================================ */
 document.addEventListener('DOMContentLoaded', () => {
   buildLightbox();

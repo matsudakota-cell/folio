@@ -57,7 +57,7 @@ const sectionObserver = new IntersectionObserver((entries) => {
 
 sections.forEach(s => sectionObserver.observe(s));
 
-// The last section may be too short to reach the band — highlight it at page bottom
+// The last section may be too short to reach the band: highlight it at page bottom
 window.addEventListener('scroll', () => {
   if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
     setActiveNav(sections[sections.length - 1].id);
@@ -88,14 +88,132 @@ const revealObserver = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-// "Hi!" sticker — hover shows the avatar on mouse devices (CSS);
-// tap / Enter toggles it so touch and keyboard users get it too.
+// "Hi!" sticker: hover shows the avatar on mouse devices (CSS). Each click tries
+// his patience a little more, until he walks off and the shih tzu covers for him.
 const hiSticker = document.getElementById('hiSticker');
 if (hiSticker) {
-  hiSticker.addEventListener('click', (e) => {
-    // Mouse users already get it on hover; a click there shouldn't latch it on.
-    if (e.pointerType === 'mouse' && window.matchMedia('(hover: hover)').matches) return;
-    const on = hiSticker.classList.toggle('is-on');
-    hiSticker.setAttribute('aria-pressed', on);
+  const say = document.getElementById('hiSay');
+  const avatar = hiSticker.querySelector('.hero__sticker-avatar');
+  const dog = hiSticker.querySelector('.hero__sticker-dog');
+  const LINES = ['', 'Hi!', 'Hi again', 'Yes?', 'Ok, stop', 'STOP', '...', "He's busy"];
+  const FACES = { 2: 'images/avatar-2.svg', 3: 'images/avatar-3.svg', 4: 'images/avatar-4.svg', 5: 'images/avatar-5.svg' };
+  const DOG = 'images/dog-hair.svg';
+  const DOG_BLINK = 'images/dog-hair-blink.svg';
+  const pause = ms => new Promise(resolve => setTimeout(resolve, ms));
+  let step = 0;
+  let busy = false;
+  let calmDown;
+
+  // Fetch the other faces the first time someone shows interest
+  const preload = () => [...Object.values(FACES), DOG_BLINK].forEach(src => { new Image().src = src; });
+  ['pointerenter', 'focus', 'click'].forEach(type => hiSticker.addEventListener(type, preload, { once: true }));
+
+  const show = (n) => {
+    step = n;
+    clearTimeout(calmDown);
+    say.textContent = LINES[n] || '';
+    if (n) hiSticker.dataset.step = n;
+    else delete hiSticker.dataset.step;
+    // While he is out of the circle (6 onwards) his face doesn't need changing
+    if (n < 6) avatar.src = FACES[n] || 'images/avatar.svg';
+    if (n) calmDown = setTimeout(() => show(0), n === 7 ? 6000 : 4000);
+  };
+
+  hiSticker.addEventListener('click', async () => {
+    if (busy) return;
+    if (step < 7) {
+      show(step + 1);
+      // Let the empty circle land, and let her finish rising
+      const hold = { 6: 1000, 7: 1500 }[step];
+      if (hold) {
+        busy = true;
+        await pause(hold);
+        busy = false;
+      }
+      return;
+    }
+    // One blink, then she sinks and he comes back as if nothing happened
+    busy = true;
+    show(8);
+    dog.src = DOG_BLINK;
+    await pause(220);
+    dog.src = DOG;
+    await pause(450);
+    show(9);
+    await pause(500);
+    avatar.src = 'images/avatar.svg';
+    show(1);
+    busy = false;
+  });
+}
+
+// Profile window: yellow minimises, green wobbles, and red closes it on a dog
+// who would have liked some privacy. The window always comes back by itself.
+const profileCard = document.getElementById('profileCard');
+if (profileCard) {
+  const oops = document.getElementById('oops');
+  const oopsStatus = document.getElementById('oopsStatus');
+  const body = document.getElementById('profileBody');
+  const minimise = profileCard.querySelector('[data-win="minimise"]');
+  const closeBtn = profileCard.querySelector('[data-win="close"]');
+  const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+  const setMinimised = (on) => {
+    profileCard.classList.toggle('is-min', on);
+    minimise.setAttribute('aria-expanded', !on);
+    minimise.setAttribute('aria-label', on ? 'Restore profile window' : 'Minimise profile window');
+    body.inert = on;
+  };
+
+  const closeWindow = async () => {
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const hadFocus = profileCard.contains(document.activeElement);
+    setMinimised(false);
+    profileCard.classList.remove('is-wobbling');
+    profileCard.inert = true;
+    if (!calm) {
+      profileCard.classList.add('is-closing');
+      await wait(280);
+    }
+    profileCard.classList.remove('is-closing');
+    profileCard.classList.add('is-closed');
+    if (!calm) {
+      oops.dataset.phase = 'busy';
+      await wait(1300);
+      oops.dataset.phase = 'drop';
+      await wait(650);
+    }
+    oops.dataset.phase = 'shock';
+    oopsStatus.textContent = 'Behind the window, a pixel shih tzu is caught mid-poop and looks shocked. The window is coming back.';
+    await wait(calm ? 2200 : 3000); // long enough for the jump and a few shaky breaths
+    if (!calm) {
+      oops.dataset.phase = 'pop';
+      await wait(400);
+      // The window grows back out of the poop
+      const card = profileCard.getBoundingClientRect();
+      const poop = oops.querySelector('.oops__poop').getBoundingClientRect();
+      profileCard.style.transformOrigin =
+        `${poop.left + poop.width / 2 - card.left}px ${poop.top + poop.height / 2 - card.top}px`;
+      profileCard.classList.replace('is-closed', 'is-opening');
+      await wait(550);
+    }
+    delete oops.dataset.phase;
+    profileCard.classList.remove('is-closed', 'is-opening');
+    profileCard.style.transformOrigin = '';
+    profileCard.inert = false;
+    oopsStatus.textContent = '';
+    // Hand focus back unless the visitor has moved on
+    if (hadFocus && document.activeElement === document.body) closeBtn.focus({ preventScroll: true });
+  };
+
+  closeBtn.addEventListener('click', closeWindow);
+  minimise.addEventListener('click', () => setMinimised(!profileCard.classList.contains('is-min')));
+  profileCard.querySelector('[data-win="wobble"]').addEventListener('click', () => {
+    profileCard.classList.remove('is-wobbling');
+    void profileCard.offsetWidth; // restart the animation on repeat clicks
+    profileCard.classList.add('is-wobbling');
+  });
+  profileCard.addEventListener('animationend', (e) => {
+    if (e.animationName === 'win-wobble') profileCard.classList.remove('is-wobbling');
   });
 }
