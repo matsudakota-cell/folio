@@ -818,6 +818,12 @@ a.award-item__name::after { content: ' ↗'; }
 .lb__images { display: flex; flex-direction: column; }
 .lb__img-wrap { width: 100%; background: #111; border-bottom: var(--border); }
 .lb__img-wrap img { width: 100%; height: auto; display: block; }
+/* Scale legacy background and foreground artwork together, preserving alignment. */
+.lb__images--layered {
+  width: 100%; margin-inline: auto; flex-shrink: 0; align-items: center;
+  background-position: top center; background-repeat: no-repeat;
+}
+.lb__images--layered .lb__img-wrap { background: transparent; border-bottom: 0; flex-shrink: 0; }
 .lb__zoom-btn { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .lb__zoom-hint {
   position: absolute; right: 0.75rem; bottom: 0.75rem;
