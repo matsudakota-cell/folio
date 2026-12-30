@@ -252,11 +252,10 @@ const PROJECTS = [
       "Three themes behind the work: Trusted (Respect me), Insightful (Know me) and Platform (Remember me), and how each applied in this sprint",
       "The approach: the sprint question on the best place and way to ask customers their role, six phases from Understand to Validate, and screenshots of an expert session and a customer test",
       "Journey map from visiting Xero.com to using Xero, with landing on the dashboard marked as the target moment, seen by ~1.6M unique users each month",
-      "What we shipped: an Intercom prompt asking customers to confirm their role, with four rules: ask only once, skip advisor-supported users, ask globally, and reword it for existing users",
+      "What we shipped: an Intercom prompt asking customers to confirm their role, which reached a 97% completion rate. Testing gave four rules: ask only once, skip advisor-supported users, ask globally, and reword it for existing users",
       "The results: ~350,000 unique responses in about three weeks, conversion more than 152% higher than past Intercom campaigns, and five roles that held up in testing",
       "Beyond Role in Business: an industry finder linked to ANZSIC codes, combining keyword search with a list. On average the list took 53 seconds and the search 83",
       "Three related projects: onboarding flow strategy, the SB Profile to Xero Profile vision, and a modernised Business Details page",
-      "My role: product design lead for SB Profiles, covering customer interviews, sprint facilitation, prompt design and the customer attribute strategy",
       "What we learned: be careful how often you ask, show people what they get back, and it was a temporary solution"
     ],
     title: 'Who’s behind the business?',
@@ -274,12 +273,11 @@ const PROJECTS = [
       'images/xero-design-sprint/04.jpg?v=2',
       'images/xero-design-sprint/05.jpg?v=2',
       'images/xero-design-sprint/06.jpg?v=2',
-      'images/xero-design-sprint/07.jpg?v=2',
+      'images/xero-design-sprint/07.jpg?v=3',
       'images/xero-design-sprint/08.jpg?v=2',
       'images/xero-design-sprint/09.jpg?v=2',
       'images/xero-design-sprint/10.jpg?v=2',
-      'images/xero-design-sprint/11.jpg?v=2',
-      'images/xero-design-sprint/12.jpg?v=2',
+      'images/xero-design-sprint/11.jpg?v=3',
     ]
   },
   {
