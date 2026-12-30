@@ -26,15 +26,15 @@
     },
     {
       "id": "xero-design-sprint",
-      "title": "Xero — Uplifting Role Data Quality / Design Sprint",
+      "title": "Xero — Who’s behind the business? / Design Sprint",
       "company": "Xero",
       "url": "https://www.behance.net/gallery/168612637/Xero-Uplifting-Role-data-quality-Design-Sprint",
       "published": "April 18, 2023",
       "tag": "Design Sprint",
       "tools": ["Figma", "Miro", "Google Slides"],
       "tags": ["accounting", "data", "design sprint", "experimental", "finance", "product", "product design", "research", "strategy", "xero"],
-      "description": "A focused design sprint to improve the quality and completeness of role data in Xero's Small Business Profile, enabling better personalisation and customer insight at scale.",
-      "images": 11
+      "description": "Xero knew who had subscribed, but not who was behind each business. A three-week design sprint worked out where and how to ask, and the prompt collected ~350,000 roles in about three weeks.",
+      "images": 12
     },
     {
       "id": "agl-peak-energy",
