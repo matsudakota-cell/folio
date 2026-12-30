@@ -49,6 +49,11 @@ async function unlock(rawKey, meta) {
   try { sessionStorage.setItem(STORE, JSON.stringify([meta.salt, btoa(String.fromCharCode(...new Uint8Array(rawKey)))])); } catch {}
 
   page.innerHTML = content.html;
+  // Without a src, browsers lay an image out as its alt text. Hold its real size until it is decrypted.
+  page.querySelectorAll('img[data-src]').forEach(img => {
+    const [w, h] = [img.getAttribute('width'), img.getAttribute('height')];
+    img.src = `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"/>`)}`;
+  });
   page.hidden = false;
   lock.remove();
 
