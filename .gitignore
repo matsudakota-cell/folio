@@ -3,3 +3,6 @@ __pycache__/
 
 # Local Claude Code config and skills — not part of the site
 .claude/
+
+# Unencrypted source and password for protected case studies. The repo is public: never commit this.
+private/

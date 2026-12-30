@@ -527,6 +527,15 @@ button, .btn, .nav__toggle { min-height: 44px; min-width: 44px; }
 .projects__grid:not(.projects__grid--more) { grid-template-columns: repeat(2, 1fr); }
 .projects__grid[hidden] { display: none; }
 
+/* Newest case study: full-width card, picture beside the words */
+@media (min-width: 769px) {
+  .project-card.project-card--lead { grid-column: 1 / -1; flex-direction: row; }
+  .project-card.project-card--lead .project-card__img { flex: 0 0 58%; border-bottom: 0; border-right: var(--border); }
+  .project-card.project-card--lead .project-card__body { justify-content: center; padding: 2rem; }
+  .project-card.project-card--lead .project-card__title { font-size: clamp(1.6rem, 2.6vw, 2.2rem); }
+  .project-card.project-card--lead .project-card__link { margin-top: 0; }
+}
+
 .project-card {
   --card: var(--yellow);
   display: flex; flex-direction: column;
