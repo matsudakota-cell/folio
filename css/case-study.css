@@ -14,6 +14,7 @@
   --c-slate:  #3c4a60;
   --c-amber:  #fa9100;
   --c-orange: #e3710a;
+  --c-orange-text: #9d5b00; /* orange text on light backgrounds: the design system's text/brand */
   --c-on-dark: #b9c1ce;
   --gut: clamp(20px, 5vw, 48px);
 }
@@ -46,10 +47,10 @@
 .cs-head > p:last-child { font-size: clamp(17px, 1.35vw, 19px); line-height: 1.55; }
 .cs-dark .cs-head > p:last-child { color: var(--c-on-dark); }
 
-.cs-eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-size: 15px; font-weight: 700; line-height: 1.4; letter-spacing: 0.14em; text-transform: uppercase; color: var(--c-orange); }
+.cs-eyebrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-size: 15px; font-weight: 700; line-height: 1.4; letter-spacing: 0.14em; text-transform: uppercase; color: var(--c-orange-text); }
 .cs-dark .cs-eyebrow { color: var(--c-amber); }
 .cs-label { font-size: 13px; font-weight: 700; line-height: 1.4; letter-spacing: 0.12em; text-transform: uppercase; color: var(--c-soft); }
-.cs-label--orange { color: var(--c-orange); }
+.cs-label--orange { color: var(--c-orange-text); }
 .cs-label--amber { color: var(--c-amber); }
 .cs-label--red { color: #b42318; }
 
@@ -63,7 +64,7 @@
 .cs-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .cs-card { display: flex; flex-direction: column; gap: 10px; padding: 28px; border-radius: 24px; background: #fff; font-size: 15px; line-height: 1.55; }
 .cs-card h3 { font-size: 22px; line-height: 1.25; }
-.cs-num { font-size: 16px; font-weight: 700; line-height: 1.4; color: var(--c-orange); }
+.cs-num { font-size: 16px; font-weight: 700; line-height: 1.4; color: var(--c-orange-text); }
 .cs-num--lg { font-size: 36px; line-height: 1; margin-bottom: 4px; color: var(--c-amber); }
 .cs-num--xl { font-size: 44px; line-height: 1; margin-bottom: 4px; }
 .cs-num--xxl { font-size: 56px; line-height: 1; color: var(--c-amber); }
@@ -116,13 +117,16 @@
 .cs-research .cs-chip { padding: 6px 10px; background: #fff; color: var(--c-ink); font-size: 13px; }
 .cs-research .cs-chip--red { background: #fdecea; color: #b42318; }
 .cs-led { margin-top: auto; padding-top: 14px; border-top: 1px solid #dedad3; line-height: 1.35; font-weight: 700; color: var(--c-ink); }
-.cs-led span { display: block; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--c-orange); line-height: 1.6; }
+.cs-led span { display: block; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--c-orange-text); line-height: 1.6; }
 
 /* ---------- 03 Approach ---------- */
 .cs-moves .cs-card { background: var(--c-panel); color: var(--c-on-dark); }
 .cs-moves h3 { font-size: 20px; }
-.cs-moves .is-next { background: var(--c-orange); color: #fff1e4; }
-.cs-moves .is-next .cs-num { color: #fff; }
+.cs-moves .cs-card { position: relative; }
+.cs-moves__icon { position: absolute; top: 30px; right: 28px; fill: none; stroke: var(--c-amber); stroke-width: 2.667; stroke-linecap: square; }
+.cs-moves .is-next { background: var(--c-orange); color: var(--c-ink); }
+.cs-moves .is-next :is(h3, .cs-num) { color: var(--c-ink); }
+.cs-moves .is-next .cs-moves__icon { stroke: var(--c-ink); }
 
 /* ---------- 04 De-anthropomorphise ---------- */
 .cs-bars figure { display: grid; gap: 8px; align-content: start; }
@@ -159,16 +163,16 @@
 .cs-found__col li { padding: 14px 16px; border-radius: 14px; background: var(--c-panel); color: #fff; font-size: 15px; font-weight: 700; line-height: 1.3; }
 .cs-found__col li.is-out { background: #2a1f1f; border: 1px dashed #7a2e2e; color: #f4a4a0; }
 .cs-found__core { display: grid; gap: 12px; padding: 28px; border-radius: 24px; background: linear-gradient(90deg, var(--c-amber), var(--c-orange)); }
-.cs-found__core .cs-label { color: #fff1e4; }
+.cs-found__core :is(.cs-label, h3, b) { color: var(--c-ink); }
 .cs-found__core h3 { font-size: 22px; line-height: 1.25; }
-.cs-found__core li { padding: 14px 16px; border-radius: 14px; background: rgba(255, 255, 255, .16); color: #fff1e4; font-size: 13px; line-height: 1.45; }
+.cs-found__core li { padding: 14px 16px; border-radius: 14px; background: rgba(255, 255, 255, .16); color: var(--c-ink); font-size: 13px; line-height: 1.45; }
 .cs-found__core ul { display: grid; gap: 12px; }
-.cs-found__core b { display: block; margin-bottom: 4px; color: #fff; font-size: 15px; line-height: 1.3; }
+.cs-found__core b { display: block; margin-bottom: 4px; font-size: 15px; line-height: 1.3; }
 .cs-source { display: grid; grid-template-columns: minmax(0, 800fr) minmax(0, 344fr); gap: 56px; align-items: center; }
 .cs-notes { display: grid; gap: 28px; }
 .cs-notes ol { display: grid; gap: 28px; list-style: none; counter-reset: n; }
 .cs-notes li { position: relative; padding-left: 42px; font-size: 15px; line-height: 1.5; counter-increment: n; }
-.cs-notes li::before { content: counter(n); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--c-orange); color: #fff; font-size: 13px; font-weight: 700; line-height: 1; }
+.cs-notes li::before { content: counter(n); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--c-orange-text); color: #fff; font-size: 13px; font-weight: 700; line-height: 1; }
 .cs-notes b { display: block; margin-bottom: 4px; font-size: 17px; line-height: 1.3; }
 
 /* ---------- 07 Journey ---------- */
