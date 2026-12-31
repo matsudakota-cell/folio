@@ -23,7 +23,7 @@
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg?v=4" />
   <link rel="stylesheet" href="css/style.css?v=19" />
   <link rel="stylesheet" href="css/case-study.css?v=3" />
-  <link rel="stylesheet" href="css/agl-solar.css?v=1" />
+  <link rel="stylesheet" href="css/agl-solar.css?v=2" />
 </head>
 <body>
 
@@ -35,8 +35,9 @@
   </nav>
 
   <main id="main" tabindex="-1">
-    <article class="sol">
-
+    <article class="case">
+    <div class="case__part">
+    <div class="sol">
       <header class="sol-cover">
         <div class="sol-cover__stage">
           <span class="sol-sun" aria-hidden="true"></span>
@@ -55,6 +56,33 @@
           </div>
         </div>
       </header>
+    </div>
+    </div>
+
+    <!-- Sidebar: same parts as the older projects' panel -->
+    <aside class="case__info" aria-label="Energy Usage Monitoring at a glance" tabindex="0">
+      <p class="lb__company">AGL Energy</p>
+      <p class="lb__title">Solar Energy Usage Monitoring</p>
+      <p class="lb__subtitle">UX research &amp; design</p>
+      <div class="lb__glance">
+        <p class="lb__section-label">At a glance</p>
+        <div class="lb__glance-row"><span class="lb__section-label">My role</span><span>Lead UX designer</span></div>
+        <div class="lb__glance-row"><span class="lb__section-label">Status</span><span class="lb__status" data-status="shipped">Shipped</span></div>
+        <dl class="lb__stats">
+          <div class="lb__stat"><dt>280k+</dt><dd>solar customers supported</dd></div>
+          <div class="lb__stat"><dt>22%</dt><dd>increase in usage engagement</dd></div>
+        </dl>
+      </div>
+      <dl class="lb__summary">
+        <dt>Problem</dt><dd>AGL’s new app launched without solar. Customers could no longer see their feed-in, or whether their system was working.</dd>
+        <dt>What I did</dt><dd>Designed solar back into the app and brought the web up to match. I later designed battery monitoring, including the Virtual Power Plant.</dd>
+        <dt>Outcome</dt><dd>Solar shipped in My Account and the app in 2020. Battery monitoring followed in the app in 2021.</dd>
+      </dl>
+      <ul class="lb__tags"><li class="lb__tag">User research</li><li class="lb__tag">Solar</li><li class="lb__tag">Battery</li><li class="lb__tag">Web</li><li class="lb__tag">App</li></ul>
+    </aside>
+
+    <div class="case__part">
+    <div class="sol">
 
       <section class="sol-sec">
         <div class="cs-wrap sol-glance">
@@ -265,6 +293,8 @@
         </div>
       </section>
 
+    </div>
+    </div>
     </article>
   </main>
 

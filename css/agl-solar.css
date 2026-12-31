@@ -2,7 +2,8 @@
    CASE STUDY PAGE: AGL Energy Usage Monitoring
    Built from the "AGL Solar Energy Usage Monitoring" Figma file.
    Loads after style.css (reset, nav, buttons, footer) and
-   case-study.css (page frame, phone, video dialog).
+   case-study.css (page frame, sidebar, phone, video dialog).
+   Sizes follow the column beside the sidebar (cqw, @container), not the window.
    ============================================================ */
 .sol {
   --navy: #0b1fb5;
@@ -25,23 +26,23 @@
   --focus: var(--navy);
 }
 .sol ul, .sol ol { list-style: none; }
-.sol h2 { font-size: clamp(32px, 3.1vw, 44px); font-weight: 300; line-height: 1.18; color: var(--navy); text-wrap: balance; }
+.sol h2 { font-size: clamp(32px, 3.1cqw, 44px); font-weight: 300; line-height: 1.18; color: var(--navy); text-wrap: balance; }
 .sol h3 { font-size: 21px; font-weight: 600; line-height: 1.3; color: var(--navy); }
 .sol .sol-eyebrow { margin-bottom: 12px; font-size: 13px; font-weight: 600; line-height: 1.3; letter-spacing: .12em; text-transform: uppercase; color: var(--sky-text); }
 
-.sol-sec { padding: clamp(72px, 8.4vw, 120px) 0; }
+.sol-sec { padding: clamp(72px, 8.4cqw, 120px) 0; }
 .sol-sec--mist { background: var(--mist); }
 .sol-dark { background: var(--night); color: #fff; --focus: #fff; }
 .sol-dark :is(h2, h3), .sol-outcome h2 { color: #fff; }
 .sol-dark .sol-eyebrow, .sol-outcome .sol-eyebrow { color: var(--cyan); }
 
-.sol-head { max-width: 860px; margin: 0 auto clamp(28px, 3vw, 40px); text-align: center; }
-.sol-head > p:not(.sol-eyebrow) { max-width: 780px; margin: 24px auto 0; font-size: clamp(17px, 1.35vw, 19px); text-wrap: pretty; }
+.sol-head { max-width: 860px; margin: 0 auto clamp(28px, 3cqw, 40px); text-align: center; }
+.sol-head > p:not(.sol-eyebrow) { max-width: 780px; margin: 24px auto 0; font-size: clamp(17px, 1.35cqw, 19px); text-wrap: pretty; }
 .sol-head > p + p:not(.sol-eyebrow) { margin-top: 16px; }
 
 /* ---------- Cover: laid out on the 1440 x 900 Figma frame, in units of --u ---------- */
 .sol-cover { position: relative; overflow: hidden; color: #fff; background: linear-gradient(#0a9eed, #4dc2f7 81.1%, #d1e5b8 81.1%); --focus: #fff; }
-.sol-cover__stage { --u: min(100vw / 1440, 1px); position: relative; width: calc(1440 * var(--u)); height: calc(900 * var(--u)); margin: 0 auto; }
+.sol-cover__stage { --u: min(100cqw / 1440, 1px); position: relative; width: calc(1440 * var(--u)); height: calc(900 * var(--u)); margin: 0 auto; }
 .sol-sun { position: absolute; left: calc(-90 * var(--u)); top: calc(40 * var(--u)); width: calc(320 * var(--u)); aspect-ratio: 1; border-radius: 50%; background: var(--sun); }
 .sol-cloud { position: absolute; }
 .sol-cloud--1 { left: calc(-40 * var(--u)); top: calc(60 * var(--u)); width: calc(234 * var(--u)); }
@@ -67,14 +68,14 @@
 
 /* ---------- 1 Overview ---------- */
 .sol-glance { display: grid; grid-template-columns: minmax(0, 640fr) minmax(0, 440fr); gap: 48px 120px; }
-.sol-lede { font-size: clamp(23px, 2.1vw, 30px); font-weight: 300; line-height: 1.4; color: var(--navy); }
+.sol-lede { font-size: clamp(23px, 2.1cqw, 30px); font-weight: 300; line-height: 1.4; color: var(--navy); }
 .sol-meta > div { display: grid; grid-template-columns: 90px 1fr; gap: 16px; align-items: center; padding: 14px 0; border-top: 1px solid #e0e3eb; font-size: 15px; line-height: 1.55; }
 .sol-meta dt { font-size: 14px; font-weight: 600; color: var(--grey); }
 
 /* ---------- 2 Problem ---------- */
-.sol-problem { display: grid; grid-template-columns: 202px minmax(0, 868px) 202px; justify-content: center; align-items: center; gap: 44px; padding: 0 24px; }
-.sol-problem__card { padding: 64px 60px; border-radius: 16px; background: #fff; box-shadow: 0 10px 40px rgba(0, 0, 51, .08); }
-.sol-problem__card > p:not(.sol-eyebrow) { margin-top: 24px; font-size: clamp(17px, 1.35vw, 19px); }
+.sol-problem { --phone: clamp(150px, 14cqw, 202px); display: grid; grid-template-columns: var(--phone) minmax(0, 868px) var(--phone); justify-content: center; align-items: center; gap: clamp(24px, 3cqw, 44px); padding: 0 24px; }
+.sol-problem__card { padding: clamp(40px, 4.4cqw, 64px) clamp(36px, 4.2cqw, 60px); border-radius: 16px; background: #fff; box-shadow: 0 10px 40px rgba(0, 0, 51, .08); }
+.sol-problem__card > p:not(.sol-eyebrow) { margin-top: 24px; font-size: clamp(17px, 1.35cqw, 19px); }
 .sol-problem__card h2 + p:not(.sol-eyebrow) { margin-top: 20px; }
 .sol-problem__card p + h2 { margin-top: 28px; }
 .sol-problem__card .sol-eyebrow + h2 { margin-top: 0; }
@@ -92,12 +93,12 @@
 .sol-methods { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
 .sol-method { padding: 28px 20px; border-radius: 12px; background: var(--mist); text-align: center; font-size: 15px; line-height: 1.5; color: var(--grey); }
 .sol-method svg { color: var(--navy); }
-.sol-method h3 { margin: 10px -14px 12px; font-size: 20px; }
+.sol-method h3 { margin: 10px -14px 12px; font-size: clamp(18px, 1.4cqw, 20px); }
 .sol-method__found { margin-top: 12px; font-weight: 600; color: var(--navy); }
 .sol-method__found::before { content: ''; display: block; width: 40px; height: 2px; margin: 0 auto 12px; background: var(--sky); }
 .sol-voices { display: grid; grid-template-columns: 352fr 352fr 320fr; align-items: baseline; gap: 40px 64px; margin-top: 64px; padding: 0 24px; }
 .sol-voices--battery { grid-template-columns: 800fr 320fr; gap: 40px 80px; margin: 48px 0 56px; padding: 0; }
-.sol-quote blockquote { font-size: clamp(23px, 1.95vw, 28px); font-weight: 300; line-height: 1.36; color: var(--navy); }
+.sol-quote blockquote { font-size: clamp(23px, 1.95cqw, 28px); font-weight: 300; line-height: 1.36; color: var(--navy); }
 .sol-quote figcaption { margin-top: 12px; color: var(--grey); }
 .sol-stat__n { font-size: 52px; font-weight: 600; line-height: 1.2; color: var(--navy); }
 .sol-stat__l { margin-top: 8px; font-size: 16px; line-height: 1.5; color: var(--grey); }
@@ -110,7 +111,7 @@
 .sol-define::before { content: ''; position: absolute; inset: 0 0 auto; z-index: -1; height: min(830px, 90%); background: linear-gradient(rgba(243, 245, 250, .78), rgba(243, 245, 250, .84) 55%, var(--mist) 95%), url('../images/agl-solar/case/workshop.webp') center top / cover; }
 .sol-define h3.sol-define__label { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-blue); }
 .sol-define__text { max-width: 720px; margin: 20px auto 0; }
-.sol-hmw { max-width: 860px; margin: 56px auto 28px; font-size: clamp(27px, 2.5vw, 36px); font-weight: 300; line-height: 1.3; color: var(--navy); text-wrap: balance; }
+.sol-hmw { max-width: 860px; margin: 56px auto 28px; font-size: clamp(27px, 2.5cqw, 36px); font-weight: 300; line-height: 1.3; color: var(--navy); text-wrap: balance; }
 .sol-sketches { width: 884px; margin: 0 auto; border-radius: 8px; }
 .sol-themes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; max-width: 1000px; margin: 28px auto 0; }
 .sol-themes li { padding: 9px 18px; border: 1px solid var(--navy); border-radius: 24px; background: #fff; font-size: 15px; line-height: 1.55; color: var(--navy); }
@@ -129,7 +130,7 @@
 .sol-row { display: grid; justify-content: center; align-items: start; }
 .sol-row--wire { grid-template-columns: 446fr 302fr 146fr; gap: 44px; max-width: 982px; margin: 0 auto; }
 .sol-row--visual { grid-template-columns: 444fr 283fr 177fr; gap: 44px; max-width: 992px; margin: 0 auto; }
-.sol-row--final { grid-template-columns: 668fr 401fr 197fr; gap: 28px; margin: 0 calc((min(1322px, 100vw - var(--gut) * 2) - 100%) / 2); }
+.sol-row--final { grid-template-columns: 668fr 401fr 197fr; gap: 28px; margin: 0 calc((min(1322px, 100cqw - var(--gut) * 2) - 100%) / 2); }
 .sol-app { padding-top: 0; }
 .sol-row--app { grid-template-columns: repeat(3, 313px); gap: 47px; }
 .sol-battery { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px; }
@@ -156,7 +157,7 @@
 
 /* ---------- 9 Accessibility ---------- */
 .sol-access { display: grid; grid-template-columns: 320px minmax(0, 520px); justify-content: center; align-items: center; gap: 80px; }
-.sol-access__text { margin: 20px 0; font-size: clamp(17px, 1.35vw, 19px); color: var(--grey); }
+.sol-access__text { margin: 20px 0; font-size: clamp(17px, 1.35cqw, 19px); color: var(--grey); }
 .sol-script { display: grid; gap: 8px; padding: 24px; border-radius: 12px; background: var(--mist); }
 .sol-script h3 { font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
 .sol-script i { font-size: 14px; color: var(--grey); }
@@ -169,15 +170,16 @@
 /* ============================================================
    RESPONSIVE
    ============================================================ */
-@media (max-width: 1240px) {
-  .sol-problem { grid-template-columns: repeat(2, minmax(0, 202px)); gap: 40px 56px; }
-  .sol-problem__card { grid-column: 1 / -1; grid-row: 1; width: min(868px, 100vw - 48px); justify-self: center; }
+@container page (max-width: 1240px) {
+  .sol-deco { display: none; } /* only slivers would show */
   .sol-row--app { grid-template-columns: repeat(3, minmax(0, 313px)); gap: 32px; }
   .sol-battery { gap: 28px; }
 }
 
-@media (max-width: 1000px) {
+@container page (max-width: 1000px) {
   .sol-glance { grid-template-columns: 1fr; }
+  .sol-problem { grid-template-columns: repeat(2, minmax(0, 202px)); gap: 40px 56px; }
+  .sol-problem__card { grid-column: 1 / -1; grid-row: 1; width: min(868px, 100cqw - 48px); justify-self: center; }
   .sol-methods { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sol-voices, .sol-voices--battery { grid-template-columns: 1fr; padding: 0; }
   .sol-concepts { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; }
@@ -185,10 +187,10 @@
   .sol-access { grid-template-columns: minmax(0, 280px) minmax(0, 520px); gap: 48px; }
 }
 
-@media (max-width: 760px) {
+@container page (max-width: 760px) {
   /* Cover: title first, then the phone and house on a 390-wide stage */
   .sol-cover { background: linear-gradient(#0a9eed, #4dc2f7 calc(100% - 90px), #d1e5b8 calc(100% - 90px)); }
-  .sol-cover__stage { --u: min(100vw / 390, 1.4px); width: calc(390 * var(--u)); height: auto; }
+  .sol-cover__stage { --u: min(100cqw / 390, 1.4px); width: calc(390 * var(--u)); height: auto; }
   .sol-sun { left: calc(280 * var(--u)); top: calc(-50 * var(--u)); width: calc(160 * var(--u)); }
   .sol-cloud--1 { left: calc(262 * var(--u)); top: calc(34 * var(--u)); width: calc(100 * var(--u)); }
   .sol-cloud--2 { left: calc(262 * var(--u)); top: calc(350 * var(--u)); width: calc(80 * var(--u)); }
