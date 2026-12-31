@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Energy Usage Monitoring, AGL · Kota Matsuda</title>
+  <meta name="description" content="How solar feed-in came back to AGL's app and web, and how battery and Virtual Power Plant monitoring followed. A case study by Kota Matsuda." />
+  <link rel="canonical" href="https://matsuda-kota.site/agl-solar.html" />
+  <meta property="og:url" content="https://matsuda-kota.site/agl-solar.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Energy Usage Monitoring, AGL · Kota Matsuda" />
+  <meta property="og:description" content="How solar feed-in came back to AGL's app and web, and how battery and Virtual Power Plant monitoring followed. A case study by Kota Matsuda." />
+  <meta property="og:image" content="https://matsuda-kota.site/images/agl-solar/cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:image:alt" content="Energy Usage Monitoring: the AGL usage page on a laptop and a phone, beside an illustrated house with solar panels and a battery" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,500;9..40,700;9..40,800&family=Space+Mono:wght@700&family=Titillium+Web:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg?v=4" />
+  <link rel="stylesheet" href="css/style.css?v=19" />
+  <link rel="stylesheet" href="css/case-study.css?v=3" />
+  <link rel="stylesheet" href="css/agl-solar.css?v=1" />
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html" class="nav__logo" aria-label="Kota Matsuda, home"><svg viewBox="0 0 34 17" aria-hidden="true" focusable="false"><path d="M6.69588 0H0.119884L6.04788 6.792L-0.000118256 16.512H6.26388L9.69588 10.464L12.5759 12.816V16.512H17.8799V0H12.5759V7.056L6.69588 0Z"/><path d="M28.52 16.512V10.56C28.52 9.824 28.544 9.072 28.592 8.304C28.656 7.52 28.72 6.864 28.784 6.336C28.848 5.808 28.888 5.472 28.904 5.328H28.808L25.76 16.512H21.608L18.536 5.352H18.44C18.456 5.496 18.496 5.832 18.56 6.36C18.64 6.872 18.712 7.52 18.776 8.304C18.84 9.072 18.872 9.824 18.872 10.56V16.512H14V0H21.488L23.984 9.528H24.08L26.552 0H33.776V16.512H28.52Z"/></svg></a>
+    <a href="index.html#projects" class="btn btn--primary nav__back">← All projects</a>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <article class="sol">
+
+      <header class="sol-cover">
+        <div class="sol-cover__stage">
+          <span class="sol-sun" aria-hidden="true"></span>
+          <svg class="sol-cloud sol-cloud--1" viewBox="0 0 234 117" aria-hidden="true" focusable="false"><g fill="#fff"><ellipse cx="54" cy="81" rx="54" ry="36"/><circle cx="108" cy="63" r="54"/><ellipse cx="180" cy="76.5" rx="54" ry="40.5"/><rect x="18" y="72" width="198" height="45"/></g></svg><svg class="sol-cloud sol-cloud--2" viewBox="0 0 234 117" aria-hidden="true" focusable="false"><g fill="#fff"><ellipse cx="54" cy="81" rx="54" ry="36"/><circle cx="108" cy="63" r="54"/><ellipse cx="180" cy="76.5" rx="54" ry="40.5"/><rect x="18" y="72" width="198" height="45"/></g></svg><svg class="sol-cloud sol-cloud--3" viewBox="0 0 234 117" aria-hidden="true" focusable="false"><g fill="#fff"><ellipse cx="54" cy="81" rx="54" ry="36"/><circle cx="108" cy="63" r="54"/><ellipse cx="180" cy="76.5" rx="54" ry="40.5"/><rect x="18" y="72" width="198" height="45"/></g></svg>
+          <div class="sol-cover__text">
+            <svg class="sol-cover__logo" aria-hidden="true" focusable="false" width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M32 6.4V23.4667" stroke-width="5.54667" stroke-linecap="round" stroke="white"/><path d="M45.8666 10.6667L38.3999 25.6" stroke-width="5.54667" stroke-linecap="round" stroke="white"/><path d="M18.1333 10.6667L25.6 25.6" stroke-width="5.54667" stroke-linecap="round" stroke="white"/><path d="M7.46655 22.4L23.4666 29.8667" stroke-width="5.54667" stroke-linecap="round" stroke="white"/><path d="M56.5332 22.4L40.5332 29.8667" stroke-width="5.54667" stroke-linecap="round" stroke="white"/></svg>
+            <p class="sol-cover__kicker">User Experience Research &amp; Design</p>
+            <p class="sol-cover__fuel">Solar / Electricity / Gas</p>
+            <h1>Energy Usage Monitoring</h1>
+            <p class="sol-cover__by">AGL Energy &nbsp;·&nbsp; <span><span class="sol-ios">iOS</span>, Android &amp; responsive web</span></p>
+          </div>
+          <div class="sol-cover__art">
+            <div class="sol-laptop"><div class="sol-browser"><img src="images/agl-solar/case/cover-web.webp" alt="The My Account usage page on desktop: electricity bought from the grid above the line, solar sold to the grid below it" width="1280" height="910" /></div></div>
+            <div class="cs-phone"><img src="images/agl-solar/case/app-usage.webp" alt="The AGL app Usage screen, showing that solar is working properly and a mirrored chart of solar and electricity" width="702" height="1521" /></div>
+            <img class="sol-house" src="images/agl-solar/case/house.svg" alt="" width="584" height="408" />
+          </div>
+        </div>
+      </header>
+
+      <section class="sol-sec">
+        <div class="cs-wrap sol-glance">
+          <div>
+            <h2 class="sol-eyebrow">1. Overview</h2>
+            <p class="sol-lede">AGL's new app launched without solar feed-in. I designed it back in, and brought the web experience up to match the app. I later designed battery monitoring too, including how customers see AGL's Virtual Power Plant.</p>
+          </div>
+          <dl class="sol-meta">
+            <div><dt>Role</dt><dd>Lead UX designer</dd></div>
+            <div><dt>Team</dt><dd>Me and a researcher</dd></div>
+            <div><dt>Timeline</dt><dd>3 to 6 months<br/>Solar shipped in 2020, battery in 2021</dd></div>
+            <div><dt>Platforms</dt><dd>iOS, Android, responsive web (My Account)</dd></div>
+            <div><dt>Tools</dt><dd>Figma, Axure, InVision, Illustrator</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="sol-sec sol-sec--mist">
+        <div class="sol-problem">
+          <figure class="sol-compare">
+            <img src="images/agl-solar/case/old-app.webp" alt="AGL’s old Solar Command app: a day of energy produced and consumed, with a green System Health icon" width="404" height="834" loading="lazy" />
+            <figcaption><b>The old app, 2016</b>Solar usage and system health were both there.</figcaption>
+          </figure>
+          <div class="sol-problem__card">
+            <p class="sol-eyebrow">2. The problem</p>
+          <h2>The new app launched without solar</h2>
+            <p>AGL's new iOS and Android app had changed the way customers interacted with their energy usage. Meanwhile, the web experience was lagging behind.</p>
+            <p>The old app also had something solar customers needed, and the new one left it out for its MVP. They could no longer see their solar feed-in, or whether their system was working. Solar feed-in became a highly requested feature.</p>
+            <h2>What I was brought on to do</h2>
+            <p>Research, shape and design usage monitoring for mobile web and desktop, covering electricity, solar and gas. Adding solar to the smartphone app was in scope too.</p>
+            <ul class="sol-tasks">
+              <li><svg class="sol-icon" aria-hidden="true" focusable="false" width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M29 18C29 21.866 25.866 25 22 25C18.134 25 15 21.866 15 18C15 14.134 18.134 11 22 11C25.866 11 29 14.134 29 18Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M22 4V8M10 18H6M12 8L15 11M32 8L29 11" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M20 30H54L60 48H14L20 30Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M37 30V48M17 39H57M34 48V58M28 58H40" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg>Research what customers find most important in their solar data</li>
+              <li><svg class="sol-icon" aria-hidden="true" focusable="false" width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 6H42V46H12V6Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M19 16H35M19 24H35M19 32H29" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M38 34V28C38 27.2044 38.316 26.4413 38.8786 25.8787C39.4413 25.3161 40.2043 25 41 25C41.7956 25 42.5587 25.3161 43.1213 25.8787C43.6839 26.4413 44 27.2044 44 28V40L50 38C50.6211 37.9802 51.2382 38.1054 51.8026 38.3656C52.3669 38.6258 52.8628 39.0139 53.251 39.4992C53.6392 39.9844 53.909 40.5535 54.039 41.1611C54.169 41.7688 54.1556 42.3984 54 43L50 55H36L30 45C29.7996 44.3579 29.8208 43.667 30.0603 43.0384C30.2997 42.4098 30.7435 41.8799 31.3203 41.5339C31.8971 41.1878 32.5735 41.0456 33.2408 41.1301C33.9081 41.2147 34.5277 41.521 35 42L38 34Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg>Adapt the visual style of the new native app to the web experience</li>
+              <li><svg class="sol-icon" aria-hidden="true" focusable="false" width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M32 6C36.7739 6 41.3523 7.89642 44.7279 11.2721C48.1036 14.6477 50 19.2261 50 24C50 32 44 38 40 42V50H24V42C20 38 14 32 14 24C14 19.2261 15.8964 14.6477 19.2721 11.2721C22.6477 7.89642 27.2261 6 32 6Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M22 20C22 17.3478 23.0536 14.8043 24.9289 12.9289C26.8043 11.0536 29.3478 10 32 10C34.6522 10 37.1957 11.0536 39.0711 12.9289C40.9464 14.8043 42 17.3478 42 20H22Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M35 32C35 33.6569 33.6569 35 32 35C30.3431 35 29 33.6569 29 32C29 30.3431 30.3431 29 32 29C33.6569 29 35 30.3431 35 32Z" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M32 50V58" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg>Cater for the various use cases, including basic and smart metering</li>
+            </ul>
+          </div>
+          <figure class="sol-compare">
+            <img src="images/agl-solar/case/relaunch-app.webp" alt="The relaunched AGL app: a Usage screen with electricity and gas tabs, but no solar" width="404" height="834" loading="lazy" />
+            <figcaption><b>The relaunch, 2018</b>The MVP left out solar and its status.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="sol-sec sol-research">
+        <div class="cs-wrap">
+          <div class="sol-head"><p class="sol-eyebrow">3. Research</p>
+          <h2>How we researched it</h2></div>
+          <div class="sol-research__row">
+          <img src="images/agl-solar/case/competitors.webp" alt="" width="210" height="630" class="sol-deco sol-deco--l" loading="lazy" />
+          <img src="images/agl-solar/case/home-visits.webp" alt="" width="212" height="640" class="sol-deco sol-deco--r" loading="lazy" />
+          <ul class="sol-methods">
+          <li class="sol-method"><svg class="sol-icon" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 8H26C27.0609 8 28.0783 8.42143 28.8284 9.17157C29.5786 9.92172 30 10.9391 30 12V20C30 22.6522 28.9464 25.1957 27.0711 27.0711C25.1957 28.9464 22.6522 30 20 30H16C14.4087 30 12.8826 29.3679 11.7574 28.2426C10.6321 27.1174 10 25.5913 10 24V10C10 9.46957 10.2107 8.96086 10.5858 8.58579C10.9609 8.21071 11.4696 8 12 8Z" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M14 30V34H26V30" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg><h3>Competitor analysis</h3><p>We analysed direct and indirect competitors, in particular how they visualise data.</p><p class="sol-method__found">Found simple best practices for displaying solar data.</p></li>
+          <li class="sol-method"><svg class="sol-icon" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24 17C24 20.866 20.866 24 17 24C13.134 24 10 20.866 10 17C10 13.134 13.134 10 17 10C20.866 10 24 13.134 24 17Z" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M17 4V7M4 17H7M8 8L10 10M26 8L24 10M8 26L10 24" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M28 20L22 29H27L24 36L32 26H27L30 20H28Z" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg><h3>Understand solar technology</h3><p>Spoke with subject matter experts to understand the technology and energy climate.</p><p class="sol-method__found">Learned how to degrade the design for basic meter customers, who saw estimated usage in place of the daily or hourly chart.</p></li>
+          <li class="sol-method"><svg class="sol-icon" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 12H28C29.1046 12 30 12.8954 30 14V28C30 29.1046 29.1046 30 28 30H10C8.89543 30 8 29.1046 8 28V14C8 12.8954 8.89543 12 10 12Z" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M14 6.00006C15.8751 5.1106 17.9246 4.64917 20 4.64917C22.0754 4.64917 24.1249 5.1106 26 6.00006M17 9.00006C18.9243 8.22166 21.0757 8.22166 23 9.00006" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M22 24L26 34L28 30L32 29L22 24Z" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg><h3>Remote user testing</h3><p>Remote testing gave us quick, cheap insights and validation.</p><p class="sol-method__found">We tested terminology and comprehension with solar users.</p></li>
+          <li class="sol-method"><svg class="sol-icon" aria-hidden="true" focusable="false" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M19 12C19 14.7614 16.7614 17 14 17C11.2386 17 9 14.7614 9 12C9 9.23858 11.2386 7 14 7C16.7614 7 19 9.23858 19 12Z" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M32 14C32 16.2091 30.2091 18 28 18C25.7909 18 24 16.2091 24 14C24 11.7909 25.7909 10 28 10C30.2091 10 32 11.7909 32 14Z" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/><path d="M5 32C5 26 9 22 14 22C19 22 23 26 23 32M22 24C24 22 26 21 28 21C32 21 35 24 35 29" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"/></svg><h3>Contextual inquiry</h3><p>We interviewed several solar customers to understand their pain points and what’s important to them.</p><p class="sol-method__found">One of them was solar status: customers found out about faults too late.</p></li>
+          </ul>
+          </div>
+          <div class="sol-voices">
+            <figure class="sol-quote"><blockquote>“I had no idea my solar wasn't working until I received my first bill 3 months later!”</blockquote><figcaption>Solar customer, on finding a fault</figcaption></figure>
+            <figure class="sol-quote"><blockquote>“Sold to grid makes sense.”</blockquote><figcaption>Solar customer, on the wording</figcaption></figure>
+            <div class="sol-stat"><p class="sol-stat__n">74%</p><p class="sol-stat__l">wanted to understand the financial benefit of their solar investment, not just their energy usage.</p><p class="sol-stat__s">Customer survey</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sol-sec sol-sec--mist sol-define">
+        <div class="cs-wrap">
+          <div class="sol-head">
+            <p class="sol-eyebrow">4. Define</p>
+          <h2>Co-designing with the wider team</h2>
+            <p>We shared design updates every week, and left room for new insights and iterations.</p>
+          </div>
+          <h3 class="sol-define__label">Co-design sessions</h3>
+          <p class="sol-define__text">We ran co-design sessions so ideas from the wider team could surface. They helped us agree on the vision and goals, and gave quieter folks space to voice concerns or ideas.</p>
+          <p class="sol-hmw">How might we create an insightful experience for our solar customers to monitor their usage?</p>
+          <img src="images/agl-solar/case/sketches.webp" alt="Hand-drawn chart ideas from the co-design sessions, with sticky notes and coloured tape on them" width="1768" height="578" class="sol-sketches" loading="lazy" />
+          <ul class="sol-themes"><li>Usage disaggregation</li><li>Comparisons vs similar households</li><li>Timeline comparisons</li><li>View tariff and plans</li><li>Weather information</li><li>Tips and insights</li><li>Environmental impact</li><li>Status and panel performance</li></ul>
+        </div>
+      </section>
+
+      <section class="sol-sec">
+        <div class="cs-wrap">
+          <div class="sol-head">
+            <p class="sol-eyebrow">5. Concept testing</p>
+          <h2>Testing three ways to show solar</h2>
+            <p>The mirrored chart outperformed the other two, which backed up what we'd found on the web platform.</p>
+          </div>
+          <ul class="sol-concepts">
+          <li class="sol-concept is-best"><p class="sol-concept__label">Concept A <span>Best performer</span></p><svg class="sol-chart" viewBox="0 0 335 180" aria-hidden="true" focusable="false"><rect x="149" y="15" width="2" height="150" fill="#fff"/><rect x="111" y="18.0" width="33" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="18.0" width="30" height="5" rx="2.5" fill="#2cd3f5"/><rect x="106" y="28.5" width="38" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="28.5" width="61" height="5" rx="2.5" fill="#2cd3f5"/><rect x="121" y="39.1" width="23" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="39.1" width="58" height="5" rx="2.5" fill="#2cd3f5"/><rect x="129" y="49.6" width="15" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="49.6" width="56" height="5" rx="2.5" fill="#2cd3f5"/><rect x="126" y="60.2" width="18" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="60.2" width="40" height="5" rx="2.5" fill="#2cd3f5"/><rect x="116" y="70.7" width="28" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="70.7" width="71" height="5" rx="2.5" fill="#2cd3f5"/><rect x="102" y="81.2" width="42" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="81.2" width="35" height="5" rx="2.5" fill="#2cd3f5"/><rect x="98" y="91.8" width="46" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="91.8" width="73" height="5" rx="2.5" fill="#2cd3f5"/><rect x="112" y="102.3" width="32" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="102.3" width="75" height="5" rx="2.5" fill="#2cd3f5"/><rect x="98" y="112.9" width="46" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="112.9" width="59" height="5" rx="2.5" fill="#2cd3f5"/><rect x="128" y="123.4" width="16" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="123.4" width="43" height="5" rx="2.5" fill="#2cd3f5"/><rect x="94" y="133.9" width="50" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="133.9" width="24" height="5" rx="2.5" fill="#2cd3f5"/><rect x="103" y="144.5" width="41" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="144.5" width="83" height="5" rx="2.5" fill="#2cd3f5"/><rect x="123" y="155.0" width="21" height="5" rx="2.5" fill="#f7d24a"/><rect x="156" y="155.0" width="44" height="5" rx="2.5" fill="#2cd3f5"/></svg><h3>Mirrored bars</h3><p>Solar on the left, electricity on the right, with one timeline between them.</p></li>
+          <li class="sol-concept"><p class="sol-concept__label">Concept B</p><svg class="sol-chart" viewBox="0 0 335 180" aria-hidden="true" focusable="false"><rect x="40" y="15" width="2" height="150" fill="#fff"/><rect x="50" y="17.0" width="72" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="23.0" width="15" height="3" rx="1.5" fill="#f7d24a"/><rect x="50" y="30.4" width="116" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="36.4" width="16" height="3" rx="1.5" fill="#f7d24a"/><rect x="50" y="43.8" width="72" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="49.8" width="12" height="3" rx="1.5" fill="#f7d24a"/><rect x="50" y="57.2" width="30" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="63.2" width="8" height="3" rx="1.5" fill="#f7d24a"/><rect x="50" y="70.6" width="44" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="76.6" width="13" height="3" rx="1.5" fill="#f7d24a"/><rect x="50" y="84.0" width="30" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="90.0" width="6" height="3" rx="1.5" fill="#f7d24a"/><rect x="50" y="97.4" width="72" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="103.4" width="15" height="3" rx="1.5" fill="#f7d24a"/><rect x="50" y="110.8" width="96" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="116.8" width="14" height="3" rx="1.5" fill="#f7d24a"/><rect x="50" y="124.2" width="72" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="130.2" width="18" height="3" rx="1.5" fill="#f7d24a"/><rect x="50" y="137.6" width="116" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="143.6" width="20" height="3" rx="1.5" fill="#f7d24a"/><rect x="50" y="151.0" width="44" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="157.0" width="11" height="3" rx="1.5" fill="#f7d24a"/><text x="200" y="40" fill="#fff" font-size="18" font-weight="600">$5.23 CR</text></svg><h3>Paired bars, for offsite solar</h3><p>A thin solar bar sits with each electricity bar, and the credit from the offsite panel is shown as a total.</p></li>
+          <li class="sol-concept"><p class="sol-concept__label">Concept C</p><svg class="sol-chart" viewBox="0 0 335 180" aria-hidden="true" focusable="false"><rect x="40" y="15" width="2" height="150" fill="#fff"/><rect x="50" y="17.0" width="28" height="5" rx="2.5" fill="#f7d24a"/><rect x="82" y="17.0" width="72" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="27.5" width="8" height="5" rx="2.5" fill="#f7d24a"/><rect x="62" y="27.5" width="96" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="38.1" width="6" height="5" rx="2.5" fill="#f7d24a"/><rect x="60" y="38.1" width="72" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="48.6" width="10" height="5" rx="2.5" fill="#f7d24a"/><rect x="64" y="48.6" width="30" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="59.2" width="14" height="5" rx="2.5" fill="#f7d24a"/><rect x="68" y="59.2" width="44" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="69.7" width="4" height="5" rx="2.5" fill="#f7d24a"/><rect x="58" y="69.7" width="30" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="80.2" width="24" height="5" rx="2.5" fill="#f7d24a"/><rect x="78" y="80.2" width="44" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="90.8" width="22" height="5" rx="2.5" fill="#f7d24a"/><rect x="76" y="90.8" width="72" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="101.3" width="24" height="5" rx="2.5" fill="#f7d24a"/><rect x="78" y="101.3" width="96" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="111.9" width="38" height="5" rx="2.5" fill="#f7d24a"/><rect x="92" y="111.9" width="118" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="122.4" width="6" height="5" rx="2.5" fill="#f7d24a"/><rect x="60" y="122.4" width="72" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="132.9" width="20" height="5" rx="2.5" fill="#f7d24a"/><rect x="74" y="132.9" width="30" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="143.5" width="14" height="5" rx="2.5" fill="#f7d24a"/><rect x="68" y="143.5" width="44" height="5" rx="2.5" fill="#2cd3f5"/><rect x="50" y="154.0" width="24" height="5" rx="2.5" fill="#f7d24a"/><rect x="78" y="154.0" width="72" height="5" rx="2.5" fill="#2cd3f5"/></svg><h3>End to end</h3><p>Each row starts with solar and continues into electricity.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sol-sec sol-dark">
+        <div class="cs-wrap">
+          <div class="sol-head">
+            <p class="sol-eyebrow">6. Web</p>
+          <h2>One responsive usage page</h2>
+            <p>On desktop, we combined several components to reduce the cognitive load on the page. Mobile web started from the smartphone app's patterns, and tablet from the mobile layout. We then updated both significantly to suit touch devices and reuse more of the existing responsive components.</p>
+          </div>
+          <h3 class="sol-step" id="wire">Wireframes</h3>
+          <div class="sol-row sol-row--wire" role="group" aria-labelledby="wire">
+            <img src="images/agl-solar/case/wire-desktop.webp" alt="Desktop wireframe: a year of monthly electricity bars with solar credits below the line and temperature on top" width="892" height="968" loading="lazy" />
+            <img src="images/agl-solar/case/wire-tablet.webp" alt="Tablet wireframe: daily usage and solar for one billing period, with last and current period totals" width="604" height="968" loading="lazy" />
+            <img src="images/agl-solar/case/wire-mobile.webp" alt="Mobile wireframe: solar and electricity mirrored either side of a vertical timeline" width="292" height="968" loading="lazy" />
+          </div>
+          <h3 class="sol-step" id="visual">Transition to UI &amp; visual design</h3>
+          <div class="sol-row sol-row--visual" role="group" aria-labelledby="visual">
+            <img src="images/agl-solar/case/visual-desktop.webp" alt="First desktop visual design: hourly usage and solar feed-in on a deep blue background, with the previous day below" width="888" height="926" loading="lazy" />
+            <img src="images/agl-solar/case/visual-tablet.webp" alt="First tablet visual design: one row per day, solar on the left and electricity on the right" width="566" height="926" loading="lazy" />
+            <img src="images/agl-solar/case/visual-mobile.webp" alt="First mobile visual design: a mirrored solar and electricity card, with last and current bill periods" width="354" height="926" loading="lazy" />
+          </div>
+          <h3 class="sol-step" id="final">Final design</h3>
+          <div class="sol-row sol-row--final" role="group" aria-labelledby="final">
+            <div class="sol-browser"><img src="images/agl-solar/case/web-desktop.webp" alt="Final desktop page: hourly electricity above the line and solar below it, a tooltip at 4 PM, and energy insights underneath" width="1332" height="1254" loading="lazy" /></div>
+            <div class="sol-browser"><img src="images/agl-solar/case/web-tablet.webp" alt="Final tablet page: a contract switcher is open over daily usage, with projected days shown as dotted bars" width="799" height="894" loading="lazy" /></div>
+            <div class="sol-browser"><img src="images/agl-solar/case/web-mobile.webp" alt="Final mobile page: hourly usage and solar with a temperature line, and a scrubber for moving through the week" width="585" height="1467" loading="lazy" /></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sol-sec sol-dark sol-app">
+        <div class="cs-wrap">
+          <div class="sol-head">
+            <p class="sol-eyebrow">7. App</p>
+          <h2>Solar, back in the app</h2>
+            <p>The foundations of the AGL app were already there. My task was to add solar to its various use cases, including customers with offsite solar. I also tried toggles that layered peak periods and temperature over the usage data, and a fullscreen landscape view.</p>
+          </div>
+          <div class="sol-row sol-row--app" role="group" aria-label="App screens">
+            <div class="cs-phone"><img src="images/agl-solar/case/app-usage.webp" alt="App Usage screen: solar status, then a mirrored chart of solar sold to grid and electricity for January" width="702" height="1521" loading="lazy" /></div>
+            <div class="cs-phone"><img src="images/agl-solar/case/app-daily.webp" alt="App Daily screen: one row per day, each with a solar bar followed by an electricity bar" width="702" height="1521" loading="lazy" /></div>
+            <div class="cs-phone"><img src="images/agl-solar/case/app-hourly.webp" alt="App Hourly screen: one row per hour for Tuesday 7 January, with 4 pm selected" width="702" height="1521" loading="lazy" /></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sol-showcase" aria-label="Final design across devices">
+        <img src="images/agl-solar/case/showcase.webp" alt="The finished usage page on a tablet, laptop and phone, beside the AGL app on a larger phone" width="2160" height="1320" loading="lazy" />
+        <a class="sol-play" href="https://www.youtube.com/watch?v=oEg_EomPxA0" target="_blank" rel="noopener" data-youtube="oEg_EomPxA0"><svg viewBox="0 0 14 16" width="14" height="16" aria-hidden="true" focusable="false"><path d="M0 0l14 8-14 8z" fill="currentColor"/></svg>Watch the video</a>
+      </section>
+
+      <section class="sol-sec sol-sec--mist">
+        <div class="cs-wrap">
+          <div class="sol-head"><p class="sol-eyebrow">8. Design decisions</p>
+          <h2>Key design decisions</h2></div>
+          <div class="sol-decisions">
+            <div class="sol-pinned">
+              <div class="cs-phone"><img src="images/agl-solar/case/app-usage.webp" alt="App Usage screen with four numbered pins: solar status, the credit and cost totals, the mirrored chart, and the link that explains the amounts" width="702" height="1521" loading="lazy" /></div>
+              <span class="sol-pin" style="top:22%" aria-hidden="true">1</span><span class="sol-pin" style="top:28.4%" aria-hidden="true">2</span><span class="sol-pin" style="top:44.5%" aria-hidden="true">3</span><span class="sol-pin" style="top:68.7%" aria-hidden="true">4</span>
+            </div>
+            <ol class="sol-list">
+              <li><h3>Solar status comes first</h3><p>Customers told us they found out about faults too late, so the screen says whether solar is working before it shows any numbers.</p></li>
+              <li><h3>Credits and cost, side by side</h3><p>Solar sold to grid sits next to net cost so far, at the top of the chart.</p></li>
+              <li><h3>One mirrored timeline</h3><p>Solar and electricity share one axis. On desktop the same chart turns on its side, with electricity above the line and solar below.</p></li>
+              <li><h3>Explain the maths</h3><p>A “How are these amounts calculated?” link sits directly under the chart.</p></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="sol-sec">
+        <div class="cs-wrap sol-access">
+          <div class="cs-phone"><img src="images/agl-solar/case/app-accessibility.webp" alt="Usage screen in accessibility mode: larger type, a shorter chart and a full-width View daily usage button" width="720" height="1560" loading="lazy" /></div>
+          <div>
+            <p class="sol-eyebrow">9. Accessibility</p>
+          <h2>Accessibility mode</h2>
+            <p class="sol-access__text">We considered how Android and iOS handle accessibility and catered for their individual patterns. That included large-type layouts and a voiceover script for the interval data.</p>
+            <div class="sol-script">
+              <h3>Sample voiceover script</h3>
+              <p><i>Scenario: interval data complete (solar and usage)</i></p>
+              <p>“[Day of the week] [Date]. Electricity sold to grid [kWh value] kilowatt hours, and cost is [cost value]. Bought from grid [kWh value] kilowatt hours, and cost is [cost value].”</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="sol-sec sol-dark">
+        <div class="cs-wrap">
+          <div class="sol-head">
+            <p class="sol-eyebrow">10. Battery</p>
+          <h2>Showing customers what their battery is doing</h2>
+            <p>Battery usage came next. A direct connection to the customer's battery system gave us more specific data and richer insights to show them. It also allowed AGL to offer a Virtual Power Plant (VPP), where customers' batteries share energy to the grid in return for bill credits.</p>
+            <p>We ran moderated interviews with 10 customers, and they wanted transparency to build trust with the VPP. They weren't sure when or how AGL would use their battery, and they worried about not having enough charge for their own home. That's why monitoring became a prime focus for battery usage.</p>
+          </div>
+          <div class="sol-voices sol-voices--battery">
+            <figure class="sol-quote"><blockquote>“I know what I paid for my battery. I just don't know how much it's earned me.”</blockquote><figcaption>Battery customer</figcaption></figure>
+            <div class="sol-stat"><p class="sol-stat__n">57%</p><p class="sol-stat__l">were unsure whether their battery was reducing their reliance on the grid.</p><p class="sol-stat__s">Customer survey</p></div>
+          </div>
+          <ul class="sol-row sol-battery" aria-label="Battery screens">
+          <li><div class="cs-phone"><img src="images/agl-solar/case/battery-overview.webp" alt="Battery overview: $27 saved this month, a Powerwall at 48%, home 94% self-powered, and an energy system chart" width="607" height="1314" loading="lazy" /></div><h3>The whole system on one page</h3><p>Savings this month, battery charge, the last VPP activity and how much of the home is self-powered.</p></li>
+          <li><div class="cs-phone"><img src="images/agl-solar/case/battery-vpp-list.webp" alt="Virtual Power Plant tab: the battery has taken part 6 times out of a maximum of 30, with each event listed by date" width="607" height="1314" loading="lazy" /></div><h3>Every VPP event is listed</h3><p>Customers can see how many times their battery has taken part this contract year, and the maximum.</p></li>
+          <li><div class="cs-phone"><img src="images/agl-solar/case/battery-vpp-event.webp" alt="One VPP event on 11 August 2020: home, solar, battery and grid totals above a chart with the shared energy in bright green" width="607" height="1314" loading="lazy" /></div><h3>What happened during an event</h3><p>The highlighted area shows when the battery shared energy to the grid.</p></li>
+          <li><div class="cs-phone"><img src="images/agl-solar/case/battery-charge.webp" alt="State of Charge tab: the battery rises to 100% during the day and is now at 48%" width="607" height="1314" loading="lazy" /></div><h3>How much charge the battery has</h3><p>Customers can see the level now and over the last 24 hours.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sol-sec sol-outcome">
+        <div class="cs-wrap">
+          <div class="sol-head">
+            <p class="sol-eyebrow">11. Outcome</p>
+          <h2>Where it ended up</h2>
+            <p>Solar feed-in shipped in both My Account and the native app in 2020. Battery monitoring followed in the app in 2021, with savings, battery charge and VPP events.</p>
+          </div>
+          <div class="sol-outcome__stats"><div class="sol-stat"><p class="sol-stat__n">280k+</p><p class="sol-stat__l">solar customers supported</p></div><div class="sol-stat"><p class="sol-stat__n">22%</p><p class="sol-stat__l">increase in usage engagement</p></div></div>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <nav class="cs-next" aria-label="More projects">
+    <div class="cs-wrap">
+      <a href="index.html#projects" class="btn btn--ghost">← All projects</a>
+      <a href="bubbleflow.html" class="btn btn--primary">Next: BubbleFlow →</a>
+    </div>
+  </nav>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Kota Matsuda</p>
+      <a href="#main" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="cs-video" id="solVideo" aria-labelledby="solVideoTitle">
+    <div class="cs-video__bar"><span id="solVideoTitle">Solar usage monitoring: final design demo</span><button type="button">✕ Close</button></div>
+    <div class="sol-video"></div>
+  </dialog>
+
+  <script src="js/agl-solar.js?v=1"></script>
+</body>
+</html>
