@@ -108,47 +108,6 @@ const PROJECTS = [
     ]
   },
   {
-    id: 'agl-solar',
-    videos: [
-      { after: 5, id: '1GjQq0ji530', title: 'Solar usage monitoring concept walkthrough' },
-      { after: 11, id: 'oEg_EomPxA0', title: 'Solar usage monitoring final design demo' },
-    ],
-    alts: [
-      "Energy Usage Monitoring cover with phone and laptop showing solar and electricity usage dashboards",
-      "Background slide comparing 2016 solar app with 2018 app that lost solar feed-in, plus project tasks",
-      "Research approach diagram: competitor analysis, solar technology, remote user testing and contextual inquiry",
-      "Co-design session outputs and sketched chart concepts answering how solar customers monitor usage",
-      "Concept exploration intro: leveraging the AGL smartphone app's established patterns for aesthetics",
-      "Wireframe evolution of the web usage page across desktop, tablet and mobile with solar credit charts",
-      "High-fidelity blue usage dashboards for desktop, tablet web and mobile web showing solar feed-in charts",
-      "Final Electricity Usage & Solar Feed-In screens with mirrored bar charts across three screen sizes",
-      "Three app concepts for solar usage charts, with the mirrored solar-versus-electricity graph outperforming",
-      "Hourly and monthly chart explorations with toggles layering cost, peak periods and temperature data",
-      "App visual designs over wireframes, including accessibility mode and a sample voiceover script"
-    ],
-    title: 'Solar Energy Usage Monitoring',
-    subtitle: 'UX / Native App',
-    company: 'AGL Energy',
-    year: '2020',
-    behance: 'https://www.behance.net/gallery/90085389/AGL-Energy-Solar-Energy-Usage-Monitoring-UX',
-    tools: ['Adobe Illustrator', 'Sketch', 'Axure', 'InVision'],
-    tags: ['Solar', 'Data Visualisation', 'Native App', 'Responsive', 'Energy'],
-    description: 'AGL launched revamped iOS and Android apps but the web experience still needed updating. The new native app also omitted solar feed-in viewing, a highly requested feature. This project redesigned the solar usage experience within My Account and the native app, giving customers clear insight into their solar generation and energy trading.',
-    images: [
-      'images/agl-solar/01.jpg',
-      'images/agl-solar/02.jpg',
-      'images/agl-solar/03.jpg',
-      'images/agl-solar/04.jpg',
-      'images/agl-solar/05.jpg',
-      'images/agl-solar/06.jpg',
-      'images/agl-solar/07.jpg',
-      'images/agl-solar/08.jpg',
-      'images/agl-solar/09.jpg',
-      'images/agl-solar/10.jpg',
-      'images/agl-solar/11.jpg',
-    ]
-  },
-  {
     id: 'agl-peak-energy',
     glance: {
       stats: [
@@ -689,7 +648,9 @@ window.addEventListener('popstate', () => {
   const lb = document.getElementById('lightbox');
   if (!lb) return;
   const match = location.hash.match(/^#project\/(.+)$/);
-  if (match && PROJECTS.some(p => p.id === match[1])) {
+  if (match && MOVED[match[1]]) {
+    location.replace(MOVED[match[1]]);
+  } else if (match && PROJECTS.some(p => p.id === match[1])) {
     openLightbox(match[1], false);
   } else if (!lb.hasAttribute('hidden')) {
     hideLightbox();
@@ -847,6 +808,9 @@ document.addEventListener('keydown', e => {
   }
 });
 
+// Projects that now have their own page: old #project/ links still get there
+const MOVED = { 'agl-solar': 'agl-solar.html' };
+
 /* ============================================================
    INIT: wire up project cards
    ============================================================ */
@@ -879,7 +843,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Open lightbox on page load if URL contains a #project/ hash (e.g. shared link)
   const match = location.hash.match(/^#project\/(.+)$/);
-  if (match) {
+  if (match && MOVED[match[1]]) {
+    location.replace(MOVED[match[1]]);
+  } else if (match) {
     openLightbox(match[1], false); // don't double-push history
   }
 });
