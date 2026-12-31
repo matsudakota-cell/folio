@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>BubbleFlow: a comic reader that reads the pictures too · Kota Matsuda</title>
+  <meta name="description" content="BubbleFlow takes you through a comic one panel at a time. It describes the picture, then gives each character a voice." />
+  <link rel="canonical" href="https://matsuda-kota.site/bubbleflow.html" />
+  <meta property="og:url" content="https://matsuda-kota.site/bubbleflow.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="A comic reader that reads the pictures too · Kota Matsuda" />
+  <meta property="og:description" content="BubbleFlow takes you through a comic one panel at a time. It describes the picture, then gives each character a voice." />
+  <meta property="og:image" content="https://matsuda-kota.site/images/bubbleflow/cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:image:alt" content="Two phones showing BubbleFlow: a whole comic page, and one panel with the line being read. Behind them, a woman in a yellow raincoat holds a lantern on a ferry." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible+Mono:wght@400;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,600;0,700;0,800;1,400&family=DM+Sans:opsz,wght@9..40,500;9..40,700;9..40,800&family=Space+Mono:wght@700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg?v=4" />
+  <link rel="stylesheet" href="css/style.css?v=19" />
+  <link rel="stylesheet" href="css/case-study.css?v=3" />
+  <link rel="stylesheet" href="css/bubbleflow.css?v=4" />
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html" class="nav__logo" aria-label="Kota Matsuda, home"><svg viewBox="0 0 34 17" aria-hidden="true" focusable="false"><path d="M6.69588 0H0.119884L6.04788 6.792L-0.000118256 16.512H6.26388L9.69588 10.464L12.5759 12.816V16.512H17.8799V0H12.5759V7.056L6.69588 0Z"/><path d="M28.52 16.512V10.56C28.52 9.824 28.544 9.072 28.592 8.304C28.656 7.52 28.72 6.864 28.784 6.336C28.848 5.808 28.888 5.472 28.904 5.328H28.808L25.76 16.512H21.608L18.536 5.352H18.44C18.456 5.496 18.496 5.832 18.56 6.36C18.64 6.872 18.712 7.52 18.776 8.304C18.84 9.072 18.872 9.824 18.872 10.56V16.512H14V0H21.488L23.984 9.528H24.08L26.552 0H33.776V16.512H28.52Z"/></svg></a>
+    <a href="index.html#projects" class="btn btn--primary nav__back">← All projects</a>
+  </nav>
+
+  <main id="main" class="bf" tabindex="-1">
+
+    <div class="case">
+    <div class="case__part">
+    <!-- 01 Hero -->
+    <section class="bf-hero bf-dark" aria-labelledby="t1">
+      <div class="bf-hero__art"><img src="images/bubbleflow/hero.webp" alt="" width="1024" height="1536" fetchpriority="high" /></div>
+      <div class="bf-wrap bf-hero__in">
+        <div class="bf-hero__text">
+          <p class="bf-tag">Product design case study</p>
+          <h1 id="t1">A comic reader that reads the pictures too</h1>
+          <p class="bf-lede">BubbleFlow takes you through a comic one panel at a time. It describes the picture, then gives each character a voice.</p>
+          <p class="bf-by"><b>Kota Matsuda · Designer</b> Self-initiated iPhone app · Working prototype</p>
+        </div>
+        <div class="bf-hero__phone">
+          <div class="ph" id="heroPhone" data-step="welcome" role="img" aria-label="BubbleFlow on an iPhone. Setting it up, choosing larger text, opening Low Tide from the library, then moving through page four: the narrator describes the ferry, Juno speaks, and Juno has a thought.">
+            <div class="ph__in" aria-hidden="true">
+              <div class="ph__screen ph__library"><img class="ph__at" src="images/bubbleflow/hero/library.webp" alt="" width="786" height="1704" style="--x:0;--y:0;--w:393" /><i class="ph__gap"></i><i class="ph__patch"></i><img class="ph__at ph__btn" src="images/bubbleflow/hero/btn-read.webp" alt="" width="426" height="100" style="--x:150;--y:285.5;--w:213" /></div>
+              <div class="ph__screen ph__welcome"><img class="ph__at" src="images/bubbleflow/hero/welcome.webp" alt="" width="786" height="1048" style="--x:0;--y:0;--w:393" /><img class="ph__at" src="images/bubbleflow/hero/brand.webp" alt="" width="548" height="96" style="--x:24;--y:590;--w:274" /><img class="ph__at" src="images/bubbleflow/hero/tagline.webp" alt="" width="654" height="40" style="--x:24;--y:656;--w:327" /><img class="ph__at ph__btn" src="images/bubbleflow/hero/btn-start.webp" alt="" width="690" height="100" style="--x:24;--y:694;--w:345" /><img class="ph__at" src="images/bubbleflow/hero/btn-before.webp" alt="" width="690" height="100" style="--x:24;--y:758;--w:345" /></div>
+              <div class="ph__screen ph__setup"><img class="ph__at" src="images/bubbleflow/hero/setup.webp" alt="" width="786" height="938" style="--x:0;--y:86;--w:393" /><img class="ph__at ph__tick" src="images/bubbleflow/hero/tick.webp" alt="" width="48" height="48" style="--x:334;--y:242;--w:24" /><img class="ph__at ph__tick" src="images/bubbleflow/hero/tick.webp" alt="" width="48" height="48" style="--x:334;--y:309;--w:24" /><img class="ph__at ph__btn" src="images/bubbleflow/hero/btn-continue.webp" alt="" width="690" height="100" style="--x:24;--y:758;--w:345" /></div>
+              <div class="ph__screen ph__text"><img class="ph__at" src="images/bubbleflow/hero/text.webp" alt="" width="786" height="1102" style="--x:0;--y:86;--w:393" /><p>Pike? The harbour<br />light’s out.</p><i class="ph__track"><i></i></i><i class="ph__knob"></i><img class="ph__at ph__btn" src="images/bubbleflow/hero/btn-good.webp" alt="" width="690" height="100" style="--x:24;--y:758;--w:345" /></div>
+              <div class="ph__reader">
+                <i class="ph__dark"></i>
+                <div class="ph__page"><img src="images/bubbleflow/hero/page.webp" alt="" width="1400" height="2098" /><img src="images/bubbleflow/hero/cover.webp" alt="" width="312" height="468" /></div>
+                <div class="ph__say"><img src="images/bubbleflow/hero/say-scene.webp" alt="" width="786" height="450" data-say="scene" /><img src="images/bubbleflow/hero/say-speech.webp" alt="" width="786" height="318" data-say="speech" /><img src="images/bubbleflow/hero/say-thought.webp" alt="" width="786" height="318" data-say="thought" /><img class="ph__at ph__tail" src="images/bubbleflow/hero/tail.webp" alt="" width="80" height="48" style="--x:26;--y:-20;--w:40" /><img class="ph__at ph__circles" src="images/bubbleflow/hero/circles.webp" alt="" width="88" height="68" style="--x:26;--y:-30;--w:44" /></div>
+              </div>
+              <i class="ph__island"></i><img class="ph__at ph__status" src="images/bubbleflow/hero/status.webp" alt="" width="786" height="124" style="--x:0;--y:0;--w:393" /><i class="ph__home"></i>
+            </div>
+          </div>
+          <button type="button" class="bf-loop" id="heroLoop" data-what="the phone animation"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span class=visually-hidden>Pause</span></button>
+        </div>
+        <p class="bf-alt"><span class="bf-pill bf-pill--blue">Scene description</span> <i>Juno holds up a lantern at the bow of a ferry at night. Far off in the fog, one green light.</i></p>
+      </div>
+    </section>
+    </div>
+
+    <!-- Sidebar: same parts as the older projects' panel -->
+    <aside class="case__info" aria-label="BubbleFlow at a glance" tabindex="0">
+      <p class="lb__company">Self-initiated</p>
+      <p class="lb__title">BubbleFlow</p>
+      <p class="lb__subtitle">Accessibility / iPhone app</p>
+      <div class="lb__glance">
+        <p class="lb__section-label">At a glance</p>
+        <div class="lb__glance-row"><span class="lb__section-label">My role</span><span>Designer</span></div>
+        <div class="lb__glance-row"><span class="lb__section-label">Status</span><span class="lb__status">Working prototype</span></div>
+        <dl class="lb__stats">
+          <div class="lb__stat"><dt>28</dt><dd>voices for characters</dd></div>
+          <div class="lb__stat"><dt>192</dt><dd>of 192 simple test layouts found correctly</dd></div>
+        </dl>
+      </div>
+      <dl class="lb__summary">
+        <dt>Problem</dt><dd>To a screen reader, a comic is a folder of numbered images with nothing to speak.</dd>
+        <dt>What I did</dt><dd>Designed and prototyped an iPhone app that goes panel by panel, describes the picture and gives each character a voice.</dd>
+        <dt>Outcome</dt><dd>It runs on my iPhone and works best with straight panels and clear speech bubbles. Picture descriptions are often wrong, and I haven’t tested it with blind readers yet.</dd>
+      </dl>
+      <ul class="lb__tags"><li class="lb__tag">Accessibility</li><li class="lb__tag">iPhone</li><li class="lb__tag">VoiceOver</li><li class="lb__tag">AI</li><li class="lb__tag">Comics</li></ul>
+    </aside>
+
+    <div class="case__part">
+
+    <!-- 02 The problem -->
+    <section class="bf-sec bf-grey" aria-labelledby="t2"><div class="bf-wrap">
+      <header class="bf-head">
+        <p class="bf-tag"><span>02</span> The problem</p>
+        <h2 id="t2">What the page doesn’t tell us</h2>
+        <p class="bf-lede">I’m short-sighted, and graphic novels became hard to read, especially with age. I started this project as a challenge, and to see if I could utilise AI for something beneficial.</p>
+      </header>
+      <div class="bf-file">
+        <div class="bf-cbz"><h3>What the file holds</h3><p>low-tide.cbz</p><ul><li>page-001.jpg</li><li>page-002.jpg</li><li>page-003.jpg</li><li><b>page-004.jpg</b></li><li>page-005.jpg</li><li>page-006.jpg</li><li><span aria-label="and so on">…</span></li><li>page-012.jpg</li></ul></div>
+        <img src="images/bubbleflow/page-four.webp" alt="Page four of Low Tide. Five panels: a ferry at a foggy pier, Juno with a lantern, the old captain Pike, a close-up of Juno’s eyes, and the two of them at the bow." width="1024" height="1536" loading="lazy" />
+        <div class="bf-where"><h3 class="bf-label">Where the story is</h3>
+          <dl><div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v5a5 5 0 0 1-5 5H8zM8 8.500h8M8 12.500h5"/></svg>In the words</dt><dd>Dialogue, captions and thoughts.</dd></div><div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 16l-5-5L6 20"/></svg>In the pictures</dt><dd>Faces, places and clues nobody mentions.</dd></div><div><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6h11M10 12h11M10 18h11M4 4l1.5-1v5M3.5 8h4M3.6 14.6c.5-1.8 3.6-1.6 3.4.2-.1 1.300-3.400 2.300-3.400 4.200h3.600"/></svg>In the order</dt><dd>Which panel comes next, and how long to stay.</dd></div></dl>
+          <p>To a screen reader, all of it is a folder of numbered images with nothing to speak.</p></div>
+      </div>
+      <div class="bf-card bf-split"><img src="images/bubbleflow/eyes.webp" alt="Close-up of Juno’s wide eyes. A tiny green light is reflected in both of them." width="1101" height="720" loading="lazy" />
+        <div><h3>The green light is only in the drawing</h3><p>Panel four is where the story turns: someone out there is signalling. The light is a reflection in Juno’s eyes, and the lettering never mentions its colour or where it is. An app that only reads speech bubbles would leave it out.</p></div></div>
+    </div></section>
+
+    <!-- 03 Research -->
+    <section class="bf-sec" aria-labelledby="t3"><div class="bf-wrap">
+      <header class="bf-head">
+        <p class="bf-tag"><span>03</span> Research</p>
+        <h2 id="t3">What a comic narrator should say</h2>
+        <p class="bf-lede">I haven’t run my own study with blind readers yet, so I looked at what other people have published. Three findings line up with choices in BubbleFlow.</p>
+      </header>
+      <div class="bf-3 bf-finds">
+        <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v5a5 5 0 0 1-5 5H8zM8 8.500h8M8 12.500h5"/></svg><h3>Who’s speaking</h3><p>The tail on a speech bubble is a key clue. When a bubble has no tail, researchers at Oxford suggest leaving the name off and letting the reader work it out.</p><a href="https://arxiv.org/abs/2408.00298">Sachdeva et al., Tails Tell Tales (2024)</a><p class="bf-in"><span class="bf-label">In BubbleFlow</span> A guessed speaker keeps a question mark.</p></article>
+        <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 10v4M6 7v10M10 2.500v19M14 6v12M18 8v8M22 10v4"/></svg><h3>What’s happening</h3><p>Sixteen people, eight blind and eight sighted, tried a comic reader. Picture descriptions helped them follow the story, and sound effects made it feel more real.</p><a href="https://www.dgp.toronto.edu/~suhyeon423/publications/accesscomics2/">Lee et al., AccessComics2 (2023)</a><p class="bf-in"><span class="bf-label">In BubbleFlow</span> “Everything” describes the picture before the dialogue.</p></article>
+        <article><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3.2"/></svg><h3>Only what’s drawn</h3><p>The American Council of the Blind tells describers to say what they see, without interpreting it. Its advice is for stage and screen, so I’m borrowing it for comics.</p><a href="https://adp.acb.org/guidelines.html">ACB, Guidelines for audio describers</a><p class="bf-in"><span class="bf-label">In BubbleFlow</span> The Low Tide script sticks to what’s in the panel.</p></article>
+      </div>
+      <h3 class="bf-sub">Two ways to describe the green light</h3>
+      <div class="bf-2">
+        <div class="bf-card bf-card--tint"><p class="bf-label">Gives it away</p><h4>“Someone is signalling to Juno.”</h4><p>Juno’s next thought is “Then who’s signalling us?” This says it before she does.</p></div>
+        <div class="bf-card bf-card--black"><p class="bf-label">Says what’s drawn</p><h4>“Close on Juno’s wide eyes. A tiny green light is reflected in both of them.”</h4><p>The listener gets the same clue she does, then hears her work it out.</p></div>
+      </div>
+    </div></section>
+
+    <!-- 04 How it works -->
+    <section class="bf-sec bf-grey" aria-labelledby="t4"><div class="bf-wrap">
+      <header class="bf-head">
+        <p class="bf-tag"><span>04</span> How it works</p>
+        <h2 id="t4">Turning pictures into a script</h2>
+        <p class="bf-lede">BubbleFlow finds the panels, reads the lettering and works out who’s talking. Then it describes each picture. This is page four of Low Tide, a comic made for this case study.</p>
+      </header>
+      <div class="bf-script" id="script">
+        <div class="bf-page"><img src="images/bubbleflow/page-four.webp" alt="Page four of Low Tide with its five panels numbered in reading order." width="1024" height="1536" loading="lazy" /><div aria-hidden="true"><span class="bf-box" data-panel="1" style="left:1.76%;top:1.17%;width:96.58%;height:30.47%"><b>1</b></span><span class="bf-box" data-panel="2" style="left:1.76%;top:32.88%;width:47.27%;height:29.62%"><b>2</b></span><span class="bf-box" data-panel="3" style="left:50.68%;top:32.88%;width:47.66%;height:29.62%"><b>3</b></span><span class="bf-box" data-panel="4" style="left:1.76%;top:63.61%;width:36.62%;height:34.83%"><b>4</b></span><span class="bf-box" data-panel="5" style="left:40.04%;top:63.61%;width:58.30%;height:34.83%"><b>5</b></span></div></div>
+        <ol class="bf-lines"><li data-panel="1"><b class="n">1</b><div><p class="s-cap"><b>Caption:</b> Harrow Pier. An hour past dusk.</p><p class="s-nar"><span class="visually-hidden">Narrator: </span>Night. A small ferry waits at a foggy pier with its windows lit. Behind it, the lighthouse is dark.</p></div></li><li data-panel="2"><b class="n">2</b><div><p class="s-nar"><span class="visually-hidden">Narrator: </span>Juno stands on the pier in a yellow raincoat, holding a lantern. She looks over her shoulder, lips parted.</p><p class="s-chr"><b>Juno:</b> Pike? The harbour light’s out.</p></div></li><li data-panel="3"><b class="n">3</b><div><p class="s-nar"><span class="visually-hidden">Narrator: </span>An old captain glances back from the ship’s wheel, frowning.</p><p class="s-chr"><b>Pike:</b> Out since Tuesday.</p></div></li><li data-panel="4"><b class="n">4</b><div><p class="s-nar"><span class="visually-hidden">Narrator: </span>Close on Juno’s wide eyes. A tiny green light is reflected in both of them.</p><p class="s-tho"><b>Juno, thinking:</b> Then who’s signalling us?</p></div></li><li data-panel="5"><b class="n">5</b><div><p class="s-nar"><span class="visually-hidden">Narrator: </span>From behind, Juno and Pike stand at the bow. Far out in the fog, one green light.</p><p class="s-chr"><b>Juno:</b> Do we answer it?</p><p class="s-chr"><b>Pike:</b> Not tonight.</p></div></li></ol>
+      </div>
+      <ul class="bf-legend"><li><i style="background:#fff"></i>Caption printed on the page</li><li><i style="background:#64d2ff"></i>Narrator describes the picture</li><li><i style="background:#ffd60a"></i>Character speaks</li><li><i style="background:#d38bff"></i>Character thinks</li></ul>
+      <div class="bf-2 bf-lists">
+        <div class="bf-card"><span class="bf-pill bf-pill--green">On the phone now</span><ul><li>Finding the panels</li><li>Reading the lettering</li><li>Guessing who’s talking</li><li>28 voices</li><li>Short picture descriptions, which are often wrong</li></ul><p>Free for the reader, works offline, and the comic never leaves the phone.</p></div>
+        <div class="bf-card"><span class="bf-pill">Would need a larger model online</span><ul><li>Descriptions that follow the story</li><li>Character names worked out from context</li><li>Telling a caption from speech</li></ul><p>Each page would cost money and be sent to a server. I haven’t tested how much better it would be.</p></div>
+      </div>
+      <p class="bf-card bf-callout">Accessibility is not just about enabling someone to consume a story. It’s about enabling them to experience it.</p>
+    </div></section>
+
+    <!-- 05 The prototype -->
+    <section class="bf-sec bf-dark" aria-labelledby="t5"><div class="bf-wrap">
+      <header class="bf-head">
+        <p class="bf-tag"><span>05</span> The prototype</p>
+        <h2 id="t5">Real comics broke the first panel finder</h2>
+        <p class="bf-lede">It started as a set of rules. AI drew 192 simple layouts, ran the real code on each and showed me which ones failed. To pass, a page needs the right number of panels, in the right order, with every edge within about 1% of the page width.</p>
+      </header>
+      <div class="bf-2">
+        <div class="bf-panel"><h3><span>August</span> <b>126</b> of 192 layouts found correctly</h3><svg class="bf-matrix" viewBox="0 0 340 216" role="img" aria-label="126 of 192 layouts found. Two of the eight layout types failed every time, and the other six failed three times each."><rect class="k" x="0.0" y="0.0" width="7.8" height="20.0"/><rect class="k" x="9.2" y="0.0" width="7.8" height="20.0"/><rect class="o" x="28.6" y="5.6" width="8.8" height="8.8"/><rect class="o" x="41.6" y="5.6" width="8.8" height="8.8"/><rect class="o" x="54.6" y="5.6" width="8.8" height="8.8"/><rect class="f" x="67" y="5" width="10" height="10"/><rect class="f" x="80" y="5" width="10" height="10"/><rect class="f" x="93" y="5" width="10" height="10"/><rect class="f" x="106" y="5" width="10" height="10"/><rect class="f" x="119" y="5" width="10" height="10"/><rect class="f" x="132" y="5" width="10" height="10"/><rect class="f" x="145" y="5" width="10" height="10"/><rect class="f" x="158" y="5" width="10" height="10"/><rect class="f" x="171" y="5" width="10" height="10"/><rect class="f" x="184" y="5" width="10" height="10"/><rect class="f" x="197" y="5" width="10" height="10"/><rect class="f" x="210" y="5" width="10" height="10"/><rect class="f" x="223" y="5" width="10" height="10"/><rect class="f" x="236" y="5" width="10" height="10"/><rect class="f" x="249" y="5" width="10" height="10"/><rect class="f" x="262" y="5" width="10" height="10"/><rect class="f" x="275" y="5" width="10" height="10"/><rect class="f" x="288" y="5" width="10" height="10"/><rect class="f" x="301" y="5" width="10" height="10"/><rect class="f" x="314" y="5" width="10" height="10"/><rect class="f" x="327" y="5" width="10" height="10"/><rect class="k" x="0.0" y="28.0" width="17.0" height="5.7"/><rect class="k" x="0.0" y="35.2" width="17.0" height="5.7"/><rect class="k" x="0.0" y="42.3" width="17.0" height="5.7"/><rect class="o" x="28.6" y="33.6" width="8.8" height="8.8"/><rect class="o" x="41.6" y="33.6" width="8.8" height="8.8"/><rect class="o" x="54.6" y="33.6" width="8.8" height="8.8"/><rect class="f" x="67" y="33" width="10" height="10"/><rect class="f" x="80" y="33" width="10" height="10"/><rect class="f" x="93" y="33" width="10" height="10"/><rect class="f" x="106" y="33" width="10" height="10"/><rect class="f" x="119" y="33" width="10" height="10"/><rect class="f" x="132" y="33" width="10" height="10"/><rect class="f" x="145" y="33" width="10" height="10"/><rect class="f" x="158" y="33" width="10" height="10"/><rect class="f" x="171" y="33" width="10" height="10"/><rect class="f" x="184" y="33" width="10" height="10"/><rect class="f" x="197" y="33" width="10" height="10"/><rect class="f" x="210" y="33" width="10" height="10"/><rect class="f" x="223" y="33" width="10" height="10"/><rect class="f" x="236" y="33" width="10" height="10"/><rect class="f" x="249" y="33" width="10" height="10"/><rect class="f" x="262" y="33" width="10" height="10"/><rect class="f" x="275" y="33" width="10" height="10"/><rect class="f" x="288" y="33" width="10" height="10"/><rect class="f" x="301" y="33" width="10" height="10"/><rect class="f" x="314" y="33" width="10" height="10"/><rect class="f" x="327" y="33" width="10" height="10"/><rect class="k" x="0.0" y="56.0" width="7.8" height="9.2"/><rect class="k" x="9.2" y="56.0" width="7.8" height="9.2"/><rect class="k" x="0.0" y="66.8" width="7.8" height="9.2"/><rect class="k" x="9.2" y="66.8" width="7.8" height="9.2"/><rect class="o" x="28.6" y="61.6" width="8.8" height="8.8"/><rect class="o" x="41.6" y="61.6" width="8.8" height="8.8"/><rect class="o" x="54.6" y="61.6" width="8.8" height="8.8"/><rect class="f" x="67" y="61" width="10" height="10"/><rect class="f" x="80" y="61" width="10" height="10"/><rect class="f" x="93" y="61" width="10" height="10"/><rect class="f" x="106" y="61" width="10" height="10"/><rect class="f" x="119" y="61" width="10" height="10"/><rect class="f" x="132" y="61" width="10" height="10"/><rect class="f" x="145" y="61" width="10" height="10"/><rect class="f" x="158" y="61" width="10" height="10"/><rect class="f" x="171" y="61" width="10" height="10"/><rect class="f" x="184" y="61" width="10" height="10"/><rect class="f" x="197" y="61" width="10" height="10"/><rect class="f" x="210" y="61" width="10" height="10"/><rect class="f" x="223" y="61" width="10" height="10"/><rect class="f" x="236" y="61" width="10" height="10"/><rect class="f" x="249" y="61" width="10" height="10"/><rect class="f" x="262" y="61" width="10" height="10"/><rect class="f" x="275" y="61" width="10" height="10"/><rect class="f" x="288" y="61" width="10" height="10"/><rect class="f" x="301" y="61" width="10" height="10"/><rect class="f" x="314" y="61" width="10" height="10"/><rect class="f" x="327" y="61" width="10" height="10"/><rect class="k" x="0.0" y="84.0" width="4.7" height="5.7"/><rect class="k" x="6.2" y="84.0" width="4.7" height="5.7"/><rect class="k" x="12.3" y="84.0" width="4.7" height="5.7"/><rect class="k" x="0.0" y="91.2" width="4.7" height="5.7"/><rect class="k" x="6.2" y="91.2" width="4.7" height="5.7"/><rect class="k" x="12.3" y="91.2" width="4.7" height="5.7"/><rect class="k" x="0.0" y="98.3" width="4.7" height="5.7"/><rect class="k" x="6.2" y="98.3" width="4.7" height="5.7"/><rect class="k" x="12.3" y="98.3" width="4.7" height="5.7"/><rect class="o" x="28.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="41.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="54.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="67.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="80.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="93.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="106.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="119.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="132.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="145.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="158.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="171.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="184.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="197.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="210.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="223.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="236.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="249.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="262.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="275.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="288.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="301.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="314.6" y="89.6" width="8.8" height="8.8"/><rect class="o" x="327.6" y="89.6" width="8.8" height="8.8"/><rect class="k" x="0.0" y="112.0" width="17.0" height="5.7"/><rect class="k" x="0.0" y="119.2" width="7.8" height="5.7"/><rect class="k" x="9.2" y="119.2" width="7.8" height="5.7"/><rect class="k" x="0.0" y="126.3" width="17.0" height="5.7"/><rect class="o" x="28.6" y="117.6" width="8.8" height="8.8"/><rect class="o" x="41.6" y="117.6" width="8.8" height="8.8"/><rect class="o" x="54.6" y="117.6" width="8.8" height="8.8"/><rect class="f" x="67" y="117" width="10" height="10"/><rect class="f" x="80" y="117" width="10" height="10"/><rect class="f" x="93" y="117" width="10" height="10"/><rect class="f" x="106" y="117" width="10" height="10"/><rect class="f" x="119" y="117" width="10" height="10"/><rect class="f" x="132" y="117" width="10" height="10"/><rect class="f" x="145" y="117" width="10" height="10"/><rect class="f" x="158" y="117" width="10" height="10"/><rect class="f" x="171" y="117" width="10" height="10"/><rect class="f" x="184" y="117" width="10" height="10"/><rect class="f" x="197" y="117" width="10" height="10"/><rect class="f" x="210" y="117" width="10" height="10"/><rect class="f" x="223" y="117" width="10" height="10"/><rect class="f" x="236" y="117" width="10" height="10"/><rect class="f" x="249" y="117" width="10" height="10"/><rect class="f" x="262" y="117" width="10" height="10"/><rect class="f" x="275" y="117" width="10" height="10"/><rect class="f" x="288" y="117" width="10" height="10"/><rect class="f" x="301" y="117" width="10" height="10"/><rect class="f" x="314" y="117" width="10" height="10"/><rect class="f" x="327" y="117" width="10" height="10"/><rect class="k" x="0.0" y="140.0" width="7.8" height="5.7"/><rect class="k" x="9.2" y="140.0" width="7.8" height="5.7"/><rect class="k" x="0.0" y="147.2" width="4.7" height="5.7"/><rect class="k" x="6.2" y="147.2" width="4.7" height="5.7"/><rect class="k" x="12.3" y="147.2" width="4.7" height="5.7"/><rect class="k" x="0.0" y="154.3" width="17.0" height="5.7"/><rect class="o" x="28.6" y="145.6" width="8.8" height="8.8"/><rect class="o" x="41.6" y="145.6" width="8.8" height="8.8"/><rect class="o" x="54.6" y="145.6" width="8.8" height="8.8"/><rect class="f" x="67" y="145" width="10" height="10"/><rect class="f" x="80" y="145" width="10" height="10"/><rect class="f" x="93" y="145" width="10" height="10"/><rect class="f" x="106" y="145" width="10" height="10"/><rect class="f" x="119" y="145" width="10" height="10"/><rect class="f" x="132" y="145" width="10" height="10"/><rect class="f" x="145" y="145" width="10" height="10"/><rect class="f" x="158" y="145" width="10" height="10"/><rect class="f" x="171" y="145" width="10" height="10"/><rect class="f" x="184" y="145" width="10" height="10"/><rect class="f" x="197" y="145" width="10" height="10"/><rect class="f" x="210" y="145" width="10" height="10"/><rect class="f" x="223" y="145" width="10" height="10"/><rect class="f" x="236" y="145" width="10" height="10"/><rect class="f" x="249" y="145" width="10" height="10"/><rect class="f" x="262" y="145" width="10" height="10"/><rect class="f" x="275" y="145" width="10" height="10"/><rect class="f" x="288" y="145" width="10" height="10"/><rect class="f" x="301" y="145" width="10" height="10"/><rect class="f" x="314" y="145" width="10" height="10"/><rect class="f" x="327" y="145" width="10" height="10"/><rect class="k" x="0.0" y="168.0" width="4.7" height="9.2"/><rect class="k" x="6.2" y="168.0" width="4.7" height="9.2"/><rect class="k" x="12.3" y="168.0" width="4.7" height="9.2"/><rect class="k" x="0.0" y="178.8" width="7.8" height="9.2"/><rect class="k" x="9.2" y="178.8" width="7.8" height="9.2"/><rect class="o" x="28.6" y="173.6" width="8.8" height="8.8"/><rect class="o" x="41.6" y="173.6" width="8.8" height="8.8"/><rect class="o" x="54.6" y="173.6" width="8.8" height="8.8"/><rect class="f" x="67" y="173" width="10" height="10"/><rect class="f" x="80" y="173" width="10" height="10"/><rect class="f" x="93" y="173" width="10" height="10"/><rect class="f" x="106" y="173" width="10" height="10"/><rect class="f" x="119" y="173" width="10" height="10"/><rect class="f" x="132" y="173" width="10" height="10"/><rect class="f" x="145" y="173" width="10" height="10"/><rect class="f" x="158" y="173" width="10" height="10"/><rect class="f" x="171" y="173" width="10" height="10"/><rect class="f" x="184" y="173" width="10" height="10"/><rect class="f" x="197" y="173" width="10" height="10"/><rect class="f" x="210" y="173" width="10" height="10"/><rect class="f" x="223" y="173" width="10" height="10"/><rect class="f" x="236" y="173" width="10" height="10"/><rect class="f" x="249" y="173" width="10" height="10"/><rect class="f" x="262" y="173" width="10" height="10"/><rect class="f" x="275" y="173" width="10" height="10"/><rect class="f" x="288" y="173" width="10" height="10"/><rect class="f" x="301" y="173" width="10" height="10"/><rect class="f" x="314" y="173" width="10" height="10"/><rect class="f" x="327" y="173" width="10" height="10"/><rect class="k" x="0.0" y="196.0" width="4.7" height="3.9"/><rect class="k" x="6.2" y="196.0" width="4.7" height="3.9"/><rect class="k" x="12.3" y="196.0" width="4.7" height="3.9"/><rect class="k" x="0.0" y="201.4" width="4.7" height="3.9"/><rect class="k" x="6.2" y="201.4" width="4.7" height="3.9"/><rect class="k" x="12.3" y="201.4" width="4.7" height="3.9"/><rect class="k" x="0.0" y="206.8" width="4.7" height="3.9"/><rect class="k" x="6.2" y="206.8" width="4.7" height="3.9"/><rect class="k" x="12.3" y="206.8" width="4.7" height="3.9"/><rect class="k" x="0.0" y="212.1" width="4.7" height="3.9"/><rect class="k" x="6.2" y="212.1" width="4.7" height="3.9"/><rect class="k" x="12.3" y="212.1" width="4.7" height="3.9"/><rect class="o" x="28.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="41.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="54.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="67.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="80.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="93.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="106.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="119.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="132.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="145.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="158.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="171.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="184.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="197.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="210.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="223.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="236.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="249.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="262.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="275.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="288.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="301.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="314.6" y="201.6" width="8.8" height="8.8"/><rect class="o" x="327.6" y="201.6" width="8.8" height="8.8"/></svg><ul class="bf-legend"><li><i class="f"></i>Found</li><li><i class="o"></i>Missed</li></ul></div>
+        <div class="bf-panel"><h3><span>Now</span> <b>192</b> of 192 layouts found correctly</h3><svg class="bf-matrix" viewBox="0 0 340 216" role="img" aria-label="All 192 layouts found, across eight layout types."><rect class="k" x="0.0" y="0.0" width="7.8" height="20.0"/><rect class="k" x="9.2" y="0.0" width="7.8" height="20.0"/><rect class="f" x="28" y="5" width="10" height="10"/><rect class="f" x="41" y="5" width="10" height="10"/><rect class="f" x="54" y="5" width="10" height="10"/><rect class="f" x="67" y="5" width="10" height="10"/><rect class="f" x="80" y="5" width="10" height="10"/><rect class="f" x="93" y="5" width="10" height="10"/><rect class="f" x="106" y="5" width="10" height="10"/><rect class="f" x="119" y="5" width="10" height="10"/><rect class="f" x="132" y="5" width="10" height="10"/><rect class="f" x="145" y="5" width="10" height="10"/><rect class="f" x="158" y="5" width="10" height="10"/><rect class="f" x="171" y="5" width="10" height="10"/><rect class="f" x="184" y="5" width="10" height="10"/><rect class="f" x="197" y="5" width="10" height="10"/><rect class="f" x="210" y="5" width="10" height="10"/><rect class="f" x="223" y="5" width="10" height="10"/><rect class="f" x="236" y="5" width="10" height="10"/><rect class="f" x="249" y="5" width="10" height="10"/><rect class="f" x="262" y="5" width="10" height="10"/><rect class="f" x="275" y="5" width="10" height="10"/><rect class="f" x="288" y="5" width="10" height="10"/><rect class="f" x="301" y="5" width="10" height="10"/><rect class="f" x="314" y="5" width="10" height="10"/><rect class="f" x="327" y="5" width="10" height="10"/><rect class="k" x="0.0" y="28.0" width="17.0" height="5.7"/><rect class="k" x="0.0" y="35.2" width="17.0" height="5.7"/><rect class="k" x="0.0" y="42.3" width="17.0" height="5.7"/><rect class="f" x="28" y="33" width="10" height="10"/><rect class="f" x="41" y="33" width="10" height="10"/><rect class="f" x="54" y="33" width="10" height="10"/><rect class="f" x="67" y="33" width="10" height="10"/><rect class="f" x="80" y="33" width="10" height="10"/><rect class="f" x="93" y="33" width="10" height="10"/><rect class="f" x="106" y="33" width="10" height="10"/><rect class="f" x="119" y="33" width="10" height="10"/><rect class="f" x="132" y="33" width="10" height="10"/><rect class="f" x="145" y="33" width="10" height="10"/><rect class="f" x="158" y="33" width="10" height="10"/><rect class="f" x="171" y="33" width="10" height="10"/><rect class="f" x="184" y="33" width="10" height="10"/><rect class="f" x="197" y="33" width="10" height="10"/><rect class="f" x="210" y="33" width="10" height="10"/><rect class="f" x="223" y="33" width="10" height="10"/><rect class="f" x="236" y="33" width="10" height="10"/><rect class="f" x="249" y="33" width="10" height="10"/><rect class="f" x="262" y="33" width="10" height="10"/><rect class="f" x="275" y="33" width="10" height="10"/><rect class="f" x="288" y="33" width="10" height="10"/><rect class="f" x="301" y="33" width="10" height="10"/><rect class="f" x="314" y="33" width="10" height="10"/><rect class="f" x="327" y="33" width="10" height="10"/><rect class="k" x="0.0" y="56.0" width="7.8" height="9.2"/><rect class="k" x="9.2" y="56.0" width="7.8" height="9.2"/><rect class="k" x="0.0" y="66.8" width="7.8" height="9.2"/><rect class="k" x="9.2" y="66.8" width="7.8" height="9.2"/><rect class="f" x="28" y="61" width="10" height="10"/><rect class="f" x="41" y="61" width="10" height="10"/><rect class="f" x="54" y="61" width="10" height="10"/><rect class="f" x="67" y="61" width="10" height="10"/><rect class="f" x="80" y="61" width="10" height="10"/><rect class="f" x="93" y="61" width="10" height="10"/><rect class="f" x="106" y="61" width="10" height="10"/><rect class="f" x="119" y="61" width="10" height="10"/><rect class="f" x="132" y="61" width="10" height="10"/><rect class="f" x="145" y="61" width="10" height="10"/><rect class="f" x="158" y="61" width="10" height="10"/><rect class="f" x="171" y="61" width="10" height="10"/><rect class="f" x="184" y="61" width="10" height="10"/><rect class="f" x="197" y="61" width="10" height="10"/><rect class="f" x="210" y="61" width="10" height="10"/><rect class="f" x="223" y="61" width="10" height="10"/><rect class="f" x="236" y="61" width="10" height="10"/><rect class="f" x="249" y="61" width="10" height="10"/><rect class="f" x="262" y="61" width="10" height="10"/><rect class="f" x="275" y="61" width="10" height="10"/><rect class="f" x="288" y="61" width="10" height="10"/><rect class="f" x="301" y="61" width="10" height="10"/><rect class="f" x="314" y="61" width="10" height="10"/><rect class="f" x="327" y="61" width="10" height="10"/><rect class="k" x="0.0" y="84.0" width="4.7" height="5.7"/><rect class="k" x="6.2" y="84.0" width="4.7" height="5.7"/><rect class="k" x="12.3" y="84.0" width="4.7" height="5.7"/><rect class="k" x="0.0" y="91.2" width="4.7" height="5.7"/><rect class="k" x="6.2" y="91.2" width="4.7" height="5.7"/><rect class="k" x="12.3" y="91.2" width="4.7" height="5.7"/><rect class="k" x="0.0" y="98.3" width="4.7" height="5.7"/><rect class="k" x="6.2" y="98.3" width="4.7" height="5.7"/><rect class="k" x="12.3" y="98.3" width="4.7" height="5.7"/><rect class="f" x="28" y="89" width="10" height="10"/><rect class="f" x="41" y="89" width="10" height="10"/><rect class="f" x="54" y="89" width="10" height="10"/><rect class="f" x="67" y="89" width="10" height="10"/><rect class="f" x="80" y="89" width="10" height="10"/><rect class="f" x="93" y="89" width="10" height="10"/><rect class="f" x="106" y="89" width="10" height="10"/><rect class="f" x="119" y="89" width="10" height="10"/><rect class="f" x="132" y="89" width="10" height="10"/><rect class="f" x="145" y="89" width="10" height="10"/><rect class="f" x="158" y="89" width="10" height="10"/><rect class="f" x="171" y="89" width="10" height="10"/><rect class="f" x="184" y="89" width="10" height="10"/><rect class="f" x="197" y="89" width="10" height="10"/><rect class="f" x="210" y="89" width="10" height="10"/><rect class="f" x="223" y="89" width="10" height="10"/><rect class="f" x="236" y="89" width="10" height="10"/><rect class="f" x="249" y="89" width="10" height="10"/><rect class="f" x="262" y="89" width="10" height="10"/><rect class="f" x="275" y="89" width="10" height="10"/><rect class="f" x="288" y="89" width="10" height="10"/><rect class="f" x="301" y="89" width="10" height="10"/><rect class="f" x="314" y="89" width="10" height="10"/><rect class="f" x="327" y="89" width="10" height="10"/><rect class="k" x="0.0" y="112.0" width="17.0" height="5.7"/><rect class="k" x="0.0" y="119.2" width="7.8" height="5.7"/><rect class="k" x="9.2" y="119.2" width="7.8" height="5.7"/><rect class="k" x="0.0" y="126.3" width="17.0" height="5.7"/><rect class="f" x="28" y="117" width="10" height="10"/><rect class="f" x="41" y="117" width="10" height="10"/><rect class="f" x="54" y="117" width="10" height="10"/><rect class="f" x="67" y="117" width="10" height="10"/><rect class="f" x="80" y="117" width="10" height="10"/><rect class="f" x="93" y="117" width="10" height="10"/><rect class="f" x="106" y="117" width="10" height="10"/><rect class="f" x="119" y="117" width="10" height="10"/><rect class="f" x="132" y="117" width="10" height="10"/><rect class="f" x="145" y="117" width="10" height="10"/><rect class="f" x="158" y="117" width="10" height="10"/><rect class="f" x="171" y="117" width="10" height="10"/><rect class="f" x="184" y="117" width="10" height="10"/><rect class="f" x="197" y="117" width="10" height="10"/><rect class="f" x="210" y="117" width="10" height="10"/><rect class="f" x="223" y="117" width="10" height="10"/><rect class="f" x="236" y="117" width="10" height="10"/><rect class="f" x="249" y="117" width="10" height="10"/><rect class="f" x="262" y="117" width="10" height="10"/><rect class="f" x="275" y="117" width="10" height="10"/><rect class="f" x="288" y="117" width="10" height="10"/><rect class="f" x="301" y="117" width="10" height="10"/><rect class="f" x="314" y="117" width="10" height="10"/><rect class="f" x="327" y="117" width="10" height="10"/><rect class="k" x="0.0" y="140.0" width="7.8" height="5.7"/><rect class="k" x="9.2" y="140.0" width="7.8" height="5.7"/><rect class="k" x="0.0" y="147.2" width="4.7" height="5.7"/><rect class="k" x="6.2" y="147.2" width="4.7" height="5.7"/><rect class="k" x="12.3" y="147.2" width="4.7" height="5.7"/><rect class="k" x="0.0" y="154.3" width="17.0" height="5.7"/><rect class="f" x="28" y="145" width="10" height="10"/><rect class="f" x="41" y="145" width="10" height="10"/><rect class="f" x="54" y="145" width="10" height="10"/><rect class="f" x="67" y="145" width="10" height="10"/><rect class="f" x="80" y="145" width="10" height="10"/><rect class="f" x="93" y="145" width="10" height="10"/><rect class="f" x="106" y="145" width="10" height="10"/><rect class="f" x="119" y="145" width="10" height="10"/><rect class="f" x="132" y="145" width="10" height="10"/><rect class="f" x="145" y="145" width="10" height="10"/><rect class="f" x="158" y="145" width="10" height="10"/><rect class="f" x="171" y="145" width="10" height="10"/><rect class="f" x="184" y="145" width="10" height="10"/><rect class="f" x="197" y="145" width="10" height="10"/><rect class="f" x="210" y="145" width="10" height="10"/><rect class="f" x="223" y="145" width="10" height="10"/><rect class="f" x="236" y="145" width="10" height="10"/><rect class="f" x="249" y="145" width="10" height="10"/><rect class="f" x="262" y="145" width="10" height="10"/><rect class="f" x="275" y="145" width="10" height="10"/><rect class="f" x="288" y="145" width="10" height="10"/><rect class="f" x="301" y="145" width="10" height="10"/><rect class="f" x="314" y="145" width="10" height="10"/><rect class="f" x="327" y="145" width="10" height="10"/><rect class="k" x="0.0" y="168.0" width="4.7" height="9.2"/><rect class="k" x="6.2" y="168.0" width="4.7" height="9.2"/><rect class="k" x="12.3" y="168.0" width="4.7" height="9.2"/><rect class="k" x="0.0" y="178.8" width="7.8" height="9.2"/><rect class="k" x="9.2" y="178.8" width="7.8" height="9.2"/><rect class="f" x="28" y="173" width="10" height="10"/><rect class="f" x="41" y="173" width="10" height="10"/><rect class="f" x="54" y="173" width="10" height="10"/><rect class="f" x="67" y="173" width="10" height="10"/><rect class="f" x="80" y="173" width="10" height="10"/><rect class="f" x="93" y="173" width="10" height="10"/><rect class="f" x="106" y="173" width="10" height="10"/><rect class="f" x="119" y="173" width="10" height="10"/><rect class="f" x="132" y="173" width="10" height="10"/><rect class="f" x="145" y="173" width="10" height="10"/><rect class="f" x="158" y="173" width="10" height="10"/><rect class="f" x="171" y="173" width="10" height="10"/><rect class="f" x="184" y="173" width="10" height="10"/><rect class="f" x="197" y="173" width="10" height="10"/><rect class="f" x="210" y="173" width="10" height="10"/><rect class="f" x="223" y="173" width="10" height="10"/><rect class="f" x="236" y="173" width="10" height="10"/><rect class="f" x="249" y="173" width="10" height="10"/><rect class="f" x="262" y="173" width="10" height="10"/><rect class="f" x="275" y="173" width="10" height="10"/><rect class="f" x="288" y="173" width="10" height="10"/><rect class="f" x="301" y="173" width="10" height="10"/><rect class="f" x="314" y="173" width="10" height="10"/><rect class="f" x="327" y="173" width="10" height="10"/><rect class="k" x="0.0" y="196.0" width="4.7" height="3.9"/><rect class="k" x="6.2" y="196.0" width="4.7" height="3.9"/><rect class="k" x="12.3" y="196.0" width="4.7" height="3.9"/><rect class="k" x="0.0" y="201.4" width="4.7" height="3.9"/><rect class="k" x="6.2" y="201.4" width="4.7" height="3.9"/><rect class="k" x="12.3" y="201.4" width="4.7" height="3.9"/><rect class="k" x="0.0" y="206.8" width="4.7" height="3.9"/><rect class="k" x="6.2" y="206.8" width="4.7" height="3.9"/><rect class="k" x="12.3" y="206.8" width="4.7" height="3.9"/><rect class="k" x="0.0" y="212.1" width="4.7" height="3.9"/><rect class="k" x="6.2" y="212.1" width="4.7" height="3.9"/><rect class="k" x="12.3" y="212.1" width="4.7" height="3.9"/><rect class="f" x="28" y="201" width="10" height="10"/><rect class="f" x="41" y="201" width="10" height="10"/><rect class="f" x="54" y="201" width="10" height="10"/><rect class="f" x="67" y="201" width="10" height="10"/><rect class="f" x="80" y="201" width="10" height="10"/><rect class="f" x="93" y="201" width="10" height="10"/><rect class="f" x="106" y="201" width="10" height="10"/><rect class="f" x="119" y="201" width="10" height="10"/><rect class="f" x="132" y="201" width="10" height="10"/><rect class="f" x="145" y="201" width="10" height="10"/><rect class="f" x="158" y="201" width="10" height="10"/><rect class="f" x="171" y="201" width="10" height="10"/><rect class="f" x="184" y="201" width="10" height="10"/><rect class="f" x="197" y="201" width="10" height="10"/><rect class="f" x="210" y="201" width="10" height="10"/><rect class="f" x="223" y="201" width="10" height="10"/><rect class="f" x="236" y="201" width="10" height="10"/><rect class="f" x="249" y="201" width="10" height="10"/><rect class="f" x="262" y="201" width="10" height="10"/><rect class="f" x="275" y="201" width="10" height="10"/><rect class="f" x="288" y="201" width="10" height="10"/><rect class="f" x="301" y="201" width="10" height="10"/><rect class="f" x="314" y="201" width="10" height="10"/><rect class="f" x="327" y="201" width="10" height="10"/></svg><ul class="bf-legend"><li><i class="f"></i>Found</li></ul></div>
+      </div>
+      <div class="bf-3 bf-notes">
+        <div><h3>Grids of nine or more</h3><p>The rules gave up past eight panels, to protect busy covers. I raised the limit.</p></div>
+        <div><h3>Very thin white gaps</h3><p>At two pixels wide, the edges on each side joined up. The rules now look for the gap itself.</p></div>
+        <div><h3>What 192 out of 192 means</h3><p>These pages are plain boxes, and I used the same ones to fix the rules.</p></div>
+      </div>
+      <h3 class="bf-sub">Training</h3>
+      <div class="bf-4 bf-tests">
+        <figure><img src="images/bubbleflow/test-cover.webp" alt="The Low Tide cover, with one yellow box around the whole page." width="600" height="900" loading="lazy" /><figcaption><b>Cover/Title: one panel</b>A full page was treated as a single picture and headline.</figcaption></figure>
+        <figure><img src="images/bubbleflow/test-now.webp" alt="Page four with a numbered yellow box around each of its five panels." width="600" height="900" loading="lazy" /><figcaption><b>Now: all five</b>Same page, in the right order.</figcaption></figure>
+        <figure><img src="images/bubbleflow/test-angled.webp" alt="Page nine, which has slanted panels. Four square yellow boxes overlap and cut across the slants." width="600" height="900" loading="lazy" /><figcaption><b>Angled: right order, wrong shape</b>Square boxes cut across slanted panels.</figcaption></figure>
+        <figure><img src="images/bubbleflow/test-insets.webp" alt="Page five, a storm scene with two small panels set inside it. One yellow box surrounds the page, and two more surround the small panels." width="600" height="900" loading="lazy" /><figcaption><b>Inset: two panels</b>The frame focuses on the entire page, followed by the inset panels.</figcaption></figure>
+      </div>
+    </div></section>
+
+    <!-- 06 Uncertainty -->
+    <section class="bf-sec bf-grey" aria-labelledby="t6"><div class="bf-wrap">
+      <header class="bf-head">
+        <p class="bf-tag"><span>06</span> Uncertainty</p>
+        <h2 id="t6">A guess has to look like a guess</h2>
+        <p class="bf-lede">Comics rarely say who’s speaking, so the app often has to guess. A sighted reader can check the guess against the drawing. A blind reader can’t, so the app shouldn’t sound sure when it isn’t.</p>
+      </header>
+      <div class="bf-3 bf-phones">
+        <article><span class="bf-pill bf-pill--green">Working</span><div class="bf-phone"><img src="images/bubbleflow/speech.webp" alt="The reader showing Juno’s panel. Her name and portrait sit above the line “Pike? The harbour light’s out.”" width="600" height="1277" loading="lazy" decoding="async" /></div><h3>Named</h3><p>The comic gave her name, or the reader did. No question mark.</p></article>
+        <article><span class="bf-pill">Partly built</span><div class="bf-phone"><img src="images/bubbleflow/guess.webp" alt="The same panel with a question mark and the name Speaker 1. Two buttons read “It’s Juno” and “Someone else”." width="600" height="1277" loading="lazy" decoding="async" /></div><h3>Guessed</h3><p>Matching colours around a bubble get the same voice, and the name keeps its question mark.</p></article>
+        <article><span class="bf-pill">Partly built</span><div class="bf-phone"><img src="images/bubbleflow/correct.webp" alt="A sheet titled “Who says this?” listing Juno, Pike and New character, with a switch to use the choice for the whole comic." width="600" height="1277" loading="lazy" decoding="async" /></div><h3>Corrected</h3><p>Choose a name, and matching guesses can follow it. Reading never stops to ask.</p></article>
+      </div>
+      <div class="bf-panel bf-panel--deep bf-risk">
+        <h3>Picture descriptions are the bigger risk</h3>
+        <p>I gave five models the same 26 panels. For a man pulling a boy away from a table, the one in the app said “a man walking with a dog”. A model almost nine times its size got more of them wrong.</p>
+        <dl><div><dt>The model in the app</dt><dd><svg viewBox="0 0 516 16" role="img" aria-label="Main event 1, partly right 7, too vague 4, misleading 13, dropped by the app 1."><rect class="a" x="0" y="0" width="16" height="16"/><rect class="b" x="20" y="0" width="16" height="16"/><rect class="b" x="40" y="0" width="16" height="16"/><rect class="b" x="60" y="0" width="16" height="16"/><rect class="b" x="80" y="0" width="16" height="16"/><rect class="b" x="100" y="0" width="16" height="16"/><rect class="b" x="120" y="0" width="16" height="16"/><rect class="b" x="140" y="0" width="16" height="16"/><rect class="c" x="160" y="0" width="16" height="16"/><rect class="c" x="180" y="0" width="16" height="16"/><rect class="c" x="200" y="0" width="16" height="16"/><rect class="c" x="220" y="0" width="16" height="16"/><rect class="d" x="241" y="1" width="14" height="14"/><rect class="d" x="261" y="1" width="14" height="14"/><rect class="d" x="281" y="1" width="14" height="14"/><rect class="d" x="301" y="1" width="14" height="14"/><rect class="d" x="321" y="1" width="14" height="14"/><rect class="d" x="341" y="1" width="14" height="14"/><rect class="d" x="361" y="1" width="14" height="14"/><rect class="d" x="381" y="1" width="14" height="14"/><rect class="d" x="401" y="1" width="14" height="14"/><rect class="d" x="421" y="1" width="14" height="14"/><rect class="d" x="441" y="1" width="14" height="14"/><rect class="d" x="461" y="1" width="14" height="14"/><rect class="d" x="481" y="1" width="14" height="14"/><rect class="e" x="501" y="1" width="14" height="14"/></svg></dd></div><div><dt>The largest I tried</dt><dd><svg viewBox="0 0 516 16" role="img" aria-label="Main event 2, partly right 2, too vague 3, misleading 19."><rect class="a" x="0" y="0" width="16" height="16"/><rect class="a" x="20" y="0" width="16" height="16"/><rect class="b" x="40" y="0" width="16" height="16"/><rect class="b" x="60" y="0" width="16" height="16"/><rect class="c" x="80" y="0" width="16" height="16"/><rect class="c" x="100" y="0" width="16" height="16"/><rect class="c" x="120" y="0" width="16" height="16"/><rect class="d" x="141" y="1" width="14" height="14"/><rect class="d" x="161" y="1" width="14" height="14"/><rect class="d" x="181" y="1" width="14" height="14"/><rect class="d" x="201" y="1" width="14" height="14"/><rect class="d" x="221" y="1" width="14" height="14"/><rect class="d" x="241" y="1" width="14" height="14"/><rect class="d" x="261" y="1" width="14" height="14"/><rect class="d" x="281" y="1" width="14" height="14"/><rect class="d" x="301" y="1" width="14" height="14"/><rect class="d" x="321" y="1" width="14" height="14"/><rect class="d" x="341" y="1" width="14" height="14"/><rect class="d" x="361" y="1" width="14" height="14"/><rect class="d" x="381" y="1" width="14" height="14"/><rect class="d" x="401" y="1" width="14" height="14"/><rect class="d" x="421" y="1" width="14" height="14"/><rect class="d" x="441" y="1" width="14" height="14"/><rect class="d" x="461" y="1" width="14" height="14"/><rect class="d" x="481" y="1" width="14" height="14"/><rect class="d" x="501" y="1" width="14" height="14"/></svg></dd></div></dl>
+        <ul class="bf-legend"><li><i class="a"></i>Main event</li><li><i class="b"></i>Partly right</li><li><i class="c"></i>Too vague</li><li><i class="d"></i>Misleading</li><li><i class="e"></i>Dropped by the app</li></ul>
+        <p class="lit">So every description starts “The picture shows”, broken ones are dropped, and Settings says they can be wrong. One reviewer scored these, on one comic.</p>
+      </div>
+    </div></section>
+
+    <!-- 07 Sound -->
+    <section class="bf-sec" aria-labelledby="t7"><div class="bf-wrap">
+      <header class="bf-head">
+        <p class="bf-tag"><span>07</span> Sound</p>
+        <h2 id="t7">Designing how a comic sounds</h2>
+        <p class="bf-lede">An audiobook keeps going. In a comic you can stop on a picture, so the voice waits at the end of each panel until you move on. Auto-play is there if you’d rather it didn’t, and it starts switched off.</p>
+      </header>
+      <div class="bf-demo bf-voices" id="voices">
+        <div class="bf-demo__side">
+          <ul class="bf-topics" aria-label="Kinds of line">
+            <li><button type="button" class="bf-topic" data-voice="caption" aria-pressed="true"><b>The caption</b><span>Words printed in a box on the panel, read first. The double edge copies the box.</span></button></li>
+            <li><button type="button" class="bf-topic" data-voice="scene" aria-pressed="false"><b>The narrator</b><span>Says what’s in the picture. One flat edge, because nobody in the panel is talking.</span></button></li>
+            <li><button type="button" class="bf-topic" data-voice="speech" aria-pressed="false"><b>Someone speaks</b><span>Each character has their own voice. The tail shows it’s speech.</span></button></li>
+            <li><button type="button" class="bf-topic" data-voice="thought" aria-pressed="false"><b>Someone thinks</b><span>The same voice, a little slower. Circles show it’s a thought.</span></button></li>
+            <li><button type="button" class="bf-topic" data-voice="guess" aria-pressed="false"><b>Someone, probably</b><span>If the app isn’t sure who’s talking, it says so and asks.</span></button></li>
+          </ul>
+          <div class="bf-ctrl"><button type="button" class="bf-loop" id="voiceLoop" data-what="the examples"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span>Pause</span></button><button type="button" class="bf-hear" id="hear">Hear this line</button></div>
+        </div>
+        <div class="bf-phone"><img id="voiceImg" src="images/bubbleflow/caption.webp" alt="" width="600" height="1277" loading="lazy" /></div>
+        <ul class="bf-bubs" aria-hidden="true">
+          <li class="bf-bub bf-bub--caption"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h18v16H3zM7 9h10M7 12h10M7 15h6"/></svg>Caption</b><span>Harrow Pier. An hour past dusk.</span></li>
+          <li class="bf-bub bf-bub--scene"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z"/><circle cx="12" cy="12" r="3.2"/></svg>Narrator</b><span>Night. A small ferry waits at a foggy pier with its windows lit.</span></li>
+          <li class="bf-bub bf-bub--speech"><b><img src="images/bubbleflow/juno.webp" alt="" width="28" height="28" loading="lazy" />Juno</b><span>Pike? The harbour light’s out.</span></li>
+          <li class="bf-bub bf-bub--thought"><b><img src="images/bubbleflow/juno.webp" alt="" width="28" height="28" loading="lazy" />Juno, thinking</b><span>Then who’s signalling us?</span></li>
+          <li class="bf-bub bf-bub--guess"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9 9.500a3 3 0 1 1 4 2.800c-.7.3-1 .8-1 1.700M12 17v.5"/></svg>Speaker 1</b><span>Is this Juno?</span></li>
+        </ul>
+      </div>
+      <div class="bf-3 bf-notes">
+        <div><h3>Shape as well as colour</h3><p>A tail means speech and circles mean a thought. A flat edge means nobody in the panel is talking. Every line is named in words too.</p></div>
+        <div><h3>A voice each</h3><p>Characters keep their voice from page to page. The narrator has one nobody else uses.</p></div>
+        <div><h3>What’s built</h3><p>Voices, replay, speed and auto-play work today. The five shapes are designed, and only the speech tail is in the app.</p></div>
+      </div>
+    </div></section>
+
+    <!-- 08 Reading your way -->
+    <section class="bf-sec bf-grey" aria-labelledby="t8"><div class="bf-wrap">
+      <header class="bf-head">
+        <p class="bf-tag"><span>08</span> Reading your way</p>
+        <h2 id="t8">One comic, many ways to read</h2>
+        <p class="bf-lede">Setup asks “What would help you read?” and never asks about a condition. Any answer can change later. Setup, reading fonts and the four-button layout are still designs. The other settings here are in the app.</p>
+      </header>
+      <div class="bf-demo bf-settings" id="settings">
+        <div class="bf-demo__side">
+          <ul class="bf-topics" aria-label="Settings">
+            <li><button type="button" class="bf-topic" data-topic="size" aria-pressed="true"><b>Text size</b><span>For anyone who finds the lettering too small.</span></button></li>
+            <li><button type="button" class="bf-topic" data-topic="font" aria-pressed="false"><b>Reading font</b><span>For anyone who mixes up similar letters.</span></button></li>
+            <li><button type="button" class="bf-topic" data-topic="colours" aria-pressed="false"><b>Colours</b><span>For less glare, or much stronger contrast.</span></button></li>
+            <li><button type="button" class="bf-topic" data-topic="aloud" aria-pressed="false"><b>Read aloud</b><span>For hearing everything, only the words, or nothing.</span></button></li>
+            <li><button type="button" class="bf-topic" data-topic="buttons" aria-pressed="false"><b>Buttons</b><span>For shaky hands, or listening without looking.</span></button></li>
+          </ul>
+          <fieldset class="bf-opts" id="opts"><legend class="bf-label">Text size</legend><div></div></fieldset>
+          <div class="bf-ctrl"><button type="button" class="bf-loop" id="setLoop" data-what="the settings"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span>Pause</span></button></div>
+        </div>
+        <figure><figcaption class="bf-label">Settings</figcaption><div class="bf-phone bf-phone--bare"><img id="setImg" src="images/bubbleflow/size-1.webp" alt="" width="600" height="1277" loading="lazy" /></div></figure>
+        <figure><figcaption class="bf-label">The comic</figcaption><div class="bf-phone bf-phone--bare"><img id="readImg" src="images/bubbleflow/r-size-1.webp" alt="" width="600" height="1277" loading="lazy" /></div></figure>
+      </div>
+
+      <div class="bf-cant"><span class="bf-pill bf-pill--green">Working</span><h3 class="bf-sub">What a screenshot can’t show</h3>
+      <div class="bf-4 bf-notes">
+        <div><h4>VoiceOver speaks first</h4><p>The app waits for Play, so two voices don’t talk at once. It also says which page and panel you’re on.</p></div>
+        <div><h4>The controls stay put</h4><p>They hide after four seconds to show the art. With VoiceOver on, they stay.</p></div>
+        <div><h4>Less movement</h4><p>With Reduce Motion on, panels change without sliding or zooming.</p></div>
+        <div><h4>Tested by software so far</h4><p>Apple’s automated check found no issues on six screens in its last run. It still needs testing with VoiceOver on a real phone.</p></div>
+      </div></div>
+
+      <section class="bf-panel bf-panel--deep bf-vo" id="vo" aria-labelledby="voT">
+        <div class="bf-vo__phone" aria-hidden="true"><div class="vp" id="vp" data-focus="art">
+          <div class="vp__in">
+            <div class="vp__bar"><span>9:41</span><i></i></div>
+            <div class="vp__nav"><span>‹ Library</span><span>Page 4 / 12</span></div>
+            <div class="vp__art" data-f="art"><img id="vpArt" src="images/bubbleflow/panel-1.webp" alt="" loading="lazy" /></div>
+            <div class="vp__say">
+              <p class="vp__who"><span class="vp__ic" id="vpIc"></span><b id="vpWho">Caption</b></p>
+              <p class="vp__line" id="vpLine">Harrow Pier. An hour past dusk.</p>
+              <div class="vp__btns"><span><svg viewBox="0 0 24 24"><path d="M5 5h3v14H5zM20 5v14L9 12z"/></svg>Back</span><span><svg viewBox="0 0 24 24"><path d="M12 5V1L6 6l6 5V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg>Replay</span><span class="y" data-f="play"><svg viewBox="0 0 24 24" id="vpPlay"><path d="M7 4v16l13-8z"/></svg><em id="vpPlayT">Play</em></span><span data-f="next"><svg viewBox="0 0 24 24"><path d="M16 5h3v14h-3zM4 5v14l11-7z"/></svg>Next</span></div>
+            </div>
+          </div>
+          <div class="vp__off"></div>
+        </div></div>
+        <div class="bf-vo__text">
+          <span class="bf-pill bf-pill--plain">Simulation</span>
+          <h3 id="voT">Hear page four with VoiceOver on</h3>
+          <p>Turn the screen off and follow the story by ear. The picture descriptions were written by hand for this demo. The app’s own are often wrong. The other voices are the app’s, and the VoiceOver voice is a stand-in.</p>
+          <div class="bf-vo__btns"><button type="button" class="bf-btn bf-btn--y" id="voPlay"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span>Play page four</span></button><button type="button" class="bf-btn" id="voScreen">Turn screen off</button></div>
+          <p class="bf-vo__status" id="voStatus" role="status"></p>
+          <h4 class="bf-label" id="voL">Transcript. Choose a line to play from there.</h4>
+          <ol class="bf-tr" id="voLines" aria-labelledby="voL">
+          <li><button type="button" data-clip="vo-1" data-panel="1" data-kind="vo" data-who="VoiceOver" data-focus="art"><b>VoiceOver</b> <span>Page 4 of 12. Panel 1 of 5.</span></button></li>
+          <li><button type="button" data-clip="vo-play" data-panel="1" data-kind="vo" data-who="VoiceOver" data-focus="play"><b>VoiceOver</b> <span>Play, button.</span></button></li>
+          <li><button type="button" data-clip="p1-a" data-panel="1" data-kind="cap" data-who="Caption" data-focus="play"><b>Caption</b> <span>Harrow Pier. An hour past dusk.</span></button></li>
+          <li><button type="button" data-clip="p1-b" data-panel="1" data-kind="nar" data-who="Narrator" data-focus="play"><b>Narrator</b> <span>Night. A small ferry waits at a foggy pier with its windows lit. Behind it, the lighthouse is dark.</span></button></li>
+          <li><button type="button" data-clip="vo-next" data-panel="1" data-kind="vo" data-who="VoiceOver" data-focus="next"><b>VoiceOver</b> <span>Next, button.</span></button></li>
+          <li><button type="button" data-clip="vo-2" data-panel="2" data-kind="vo" data-who="VoiceOver" data-focus="art"><b>VoiceOver</b> <span>Panel 2 of 5.</span></button></li>
+          <li><button type="button" data-clip="p2-a" data-panel="2" data-kind="nar" data-who="Narrator" data-focus="play"><b>Narrator</b> <span>Juno stands on the pier in a yellow raincoat, holding a lantern. She looks over her shoulder, lips parted.</span></button></li>
+          <li><button type="button" data-clip="p2-b" data-panel="2" data-kind="chr" data-who="Juno" data-focus="play"><b>Juno</b> <span>Pike? The harbour light’s out.</span></button></li>
+          <li><button type="button" data-clip="vo-3" data-panel="3" data-kind="vo" data-who="VoiceOver" data-focus="art"><b>VoiceOver</b> <span>Panel 3 of 5.</span></button></li>
+          <li><button type="button" data-clip="p3-a" data-panel="3" data-kind="nar" data-who="Narrator" data-focus="play"><b>Narrator</b> <span>An old captain glances back from the ship’s wheel, frowning.</span></button></li>
+          <li><button type="button" data-clip="p3-b" data-panel="3" data-kind="chr" data-who="Pike" data-focus="play"><b>Pike</b> <span>Out since Tuesday.</span></button></li>
+          <li><button type="button" data-clip="vo-4" data-panel="4" data-kind="vo" data-who="VoiceOver" data-focus="art"><b>VoiceOver</b> <span>Panel 4 of 5.</span></button></li>
+          <li><button type="button" data-clip="p4-a" data-panel="4" data-kind="nar" data-who="Narrator" data-focus="play"><b>Narrator</b> <span>Close on Juno’s wide eyes. A tiny green light is reflected in both of them.</span></button></li>
+          <li><button type="button" data-clip="p4-b" data-panel="4" data-kind="tho" data-who="Juno, thinking" data-focus="play"><b>Juno, thinking</b> <span>Then who’s signalling us?</span></button></li>
+          <li><button type="button" data-clip="vo-5" data-panel="5" data-kind="vo" data-who="VoiceOver" data-focus="art"><b>VoiceOver</b> <span>Panel 5 of 5.</span></button></li>
+          <li><button type="button" data-clip="p5-a" data-panel="5" data-kind="nar" data-who="Narrator" data-focus="play"><b>Narrator</b> <span>From behind, Juno and Pike stand at the bow. Far out in the fog, one green light.</span></button></li>
+          <li><button type="button" data-clip="p5-b" data-panel="5" data-kind="chr" data-who="Juno" data-focus="play"><b>Juno</b> <span>Do we answer it?</span></button></li>
+          <li><button type="button" data-clip="p5-c" data-panel="5" data-kind="chr" data-who="Pike" data-focus="play"><b>Pike</b> <span>Not tonight.</span></button></li>
+          </ol>
+        </div>
+      </section>
+
+      <h3 class="bf-label bf-meas">Measured in the app’s Night theme. Text needs at least 4.5:1</h3>
+      <dl class="bf-stats"><div><dt>The line being read</dt><dd>16.2:1</dd></div><div class="y"><dt>A character</dt><dd>11.5:1</dd></div><div class="b"><dt>The narrator</dt><dd>9.4:1</dd></div><div><dt>Height of the main buttons</dt><dd>76 pt</dd></div></dl>
+    </div></section>
+
+    <!-- 09 The phone -->
+    <section class="bf-sec" aria-labelledby="t9"><div class="bf-wrap">
+      <header class="bf-head">
+        <p class="bf-tag"><span>09</span> The phone</p>
+        <h2 id="t9">Making it feel at home on a phone</h2>
+        <p class="bf-lede">I drew my own switches, sliders and lists first. Each would have needed its own work for VoiceOver and larger text, so I redesigned the menus around Apple’s controls. The reader stayed custom, because phones have no standard way to read a comic panel aloud.</p>
+      </header>
+      <div class="bf-4 bf-phones bf-compare">
+        <article><span class="bf-pill bf-pill--plain">Explored</span><div class="bf-phone bf-phone--bare"><img src="images/bubbleflow/quick-explored.webp" alt="The first quick settings: custom buttons for reading aloud, text size, speed and colours." width="600" height="1261" loading="lazy" decoding="async" /></div><h3>Quick settings</h3><p>Separate buttons for each option.</p></article>
+        <article><span class="bf-pill bf-pill--plain">Explored</span><div class="bf-phone bf-phone--bare"><img src="images/bubbleflow/settings-explored.webp" alt="The first Settings screen: a dark list with custom icons and a tab bar with Library, Add and Settings." width="600" height="1261" loading="lazy" decoding="async" /></div><h3>Settings</h3><p>My own list, icons and tab bar.</p></article>
+        <article><span class="bf-pill bf-pill--green">Chosen</span><div class="bf-phone bf-phone--bare"><img src="images/bubbleflow/quick-chosen.webp" alt="Quick settings in Apple’s style: a sheet with a segmented control, sliders for text and speed, and four theme circles." width="600" height="1261" loading="lazy" decoding="async" /></div><h3>Quick settings</h3><p>Apple’s segmented control, sliders and sheet.</p></article>
+        <article><span class="bf-pill bf-pill--green">Chosen</span><div class="bf-phone bf-phone--bare"><img src="images/bubbleflow/settings-chosen.webp" alt="The Settings screen in Apple’s style: three grouped lists, and a floating tab bar with Library and Settings." width="600" height="1261" loading="lazy" decoding="async" /></div><h3>Settings</h3><p>Apple’s grouped list. Adding a comic moved out of the tab bar.</p></article>
+      </div>
+      <div class="bf-turnhead"><span class="bf-pill bf-pill--plain">Designed</span><h3 class="bf-sub">Turn the phone and the panel fills it</h3><p>Two of the three rows on this page are almost the shape of a phone on its side. In the app today, landscape puts the words beside the art.</p></div>
+      <div class="bf-turn" id="turn"><div class="bf-turn__stage"><div class="tp" role="img" aria-label="A phone on its side. The first panel of page four fills the screen, with the narrator’s line along the bottom.">
+        <img src="images/bubbleflow/panel-1.webp" alt="" loading="lazy" /><p>Night. A small ferry waits at a foggy pier with its windows lit. Behind it, the lighthouse is dark.</p></div></div>
+        <button type="button" class="bf-hear" id="turnBtn">Turn it upright</button></div>
+    </div></section>
+
+    <!-- 10 Setup -->
+    <section class="bf-sec bf-dark" aria-labelledby="t10"><div class="bf-wrap">
+      <header class="bf-head">
+        <p class="bf-tag"><span>10</span> Setup</p>
+        <h2 id="t10">Setup asks one question: what would help?</h2>
+        <p class="bf-lede">It never asks about a condition. The answers set the text, colours, voices and controls, and everything can be changed later. Here’s one panel, set up three ways.</p>
+      </header>
+      <div class="bf-4 bf-phones bf-compare">
+        <article><div class="bf-phone bf-phone--bare"><img src="images/bubbleflow/setup-question.webp" alt="A screen asking “What would help you read?” with five choices. Bigger, clearer words and Describe the pictures are ticked." width="600" height="1261" loading="lazy" decoding="async" /></div><h3>The question</h3><p>Pick any. Nothing is locked in.</p></article>
+        <article><div class="bf-phone bf-phone--bare"><img src="images/bubbleflow/setup-low-vision.webp" alt="Juno’s panel on black, with her line in very large white text and outlined buttons." width="600" height="1261" loading="lazy" decoding="async" /></div><h3>Low vision</h3><p>Largest text, high contrast, bigger buttons.</p></article>
+        <article><div class="bf-phone bf-phone--bare"><img src="images/bubbleflow/setup-softer.webp" alt="Juno’s panel on a cream background, with her line in dark brown Lexend." width="600" height="1261" loading="lazy" decoding="async" /></div><h3>Softer page</h3><p>Cream background and Lexend, a plainer font.</p></article>
+        <article><div class="bf-phone bf-phone--bare"><img src="images/bubbleflow/setup-listening.webp" alt="Four large buttons fill the screen: Pause, Replay, Back and Next. A fifth reads “Tell me more about the picture”." width="600" height="1261" loading="lazy" decoding="async" /></div><h3>Listening</h3><p>Four big buttons that never move.</p></article>
+      </div>
+    </div></section>
+
+    <!-- 11 Where it's up to -->
+    <section class="bf-sec bf-grey" aria-labelledby="t11"><div class="bf-wrap">
+      <header class="bf-head">
+        <p class="bf-tag"><span>11</span> Where it’s up to</p>
+        <h2 id="t11">What works, what doesn’t and what’s next</h2>
+        <p class="bf-lede">The reader runs on my iPhone. It’s most reliable with straight panels and clear speech bubbles, and least reliable when it describes a picture.</p>
+      </header>
+      <div class="bf-cant"><span class="bf-pill bf-pill--plain">Ideas</span>
+      <div class="bf-4 bf-phones bf-compare">
+        <article><div class="bf-phone"><img src="images/bubbleflow/sound.webp" alt="A steamship blowing its horn, with BWOOOOM drawn across the sky. The reader says “A ship’s horn, loud and close.”" width="600" height="1301" loading="lazy" decoding="async" /></div><h3>Sound effects</h3><p>The app says what the sound is, or plays it. A “BWOOOOM” becomes “a ship’s horn, loud and close”.</p></article>
+        <article><div class="bf-phone"><img src="images/bubbleflow/manga.webp" alt="A sheet titled “Read right to left?” showing a manga page with its panels numbered from the right." width="600" height="1301" loading="lazy" decoding="async" /></div><h3>Manga mode</h3><p>It spots a right-to-left comic, shows the order it would read, and asks once.</p></article>
+        <article><div class="bf-phone"><img src="images/bubbleflow/angled.webp" alt="A slanted panel of Juno running with her lantern, at its own angle. The rest of the page is dimmed." width="600" height="1301" loading="lazy" decoding="async" /></div><h3>Dynamic panels</h3><p>An angled panel keeps its shape, and the rest of the page dims around it.</p></article>
+        <article><div class="bf-phone bf-phone--bare"><img src="images/bubbleflow/android-library.webp" alt="The library on an Android phone: Low Tide ready to continue, then a grid of comics, with an Add comic button in the corner." width="600" height="1310" loading="lazy" decoding="async" /></div><h3>Android support</h3><p>The menus would follow Android, and the reader would keep its layout.</p></article>
+      </div></div>
+    </div></section>
+
+    <!-- 12 Close -->
+    <section class="bf-close bf-dark" aria-labelledby="t12"><img src="images/bubbleflow/close.webp" alt="" width="1472" height="1318" loading="lazy" />
+      <div class="bf-wrap"><div><h2 id="t12">Nobody should miss the green light</h2>
+        <p>Reading the words aloud turned out to be the easy part. I’m still working on the picture, and on being honest when the app isn’t sure what it’s looking at. If I started again, VoiceOver would be on from the first day.</p>
+        <p>Someone who can’t see page four should still get the moment Juno does.</p></div></div></section>
+    </div>
+    </div>
+  </main>
+
+  <nav class="cs-next" aria-label="More projects">
+    <div class="cs-wrap">
+      <a href="index.html#projects" class="btn btn--ghost">← All projects</a>
+      <a href="index.html#project/electrify-now" class="btn btn--primary">Next: Electrify Now →</a>
+    </div>
+  </nav>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Kota Matsuda</p>
+      <a href="#main" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/bubbleflow.js?v=2"></script>
+</body>
+</html>
