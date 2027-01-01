@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>One person, many relationships with government · Kota Matsuda</title>
+  <meta name="description" content="A Service Victoria case study by Kota Matsuda. Password protected." />
+  <meta name="robots" content="noindex" />
+  <link rel="canonical" href="https://matsuda-kota.site/accounts-visioning.html" />
+  <meta property="og:url" content="https://matsuda-kota.site/accounts-visioning.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="One person, many relationships with government · Kota Matsuda" />
+  <meta property="og:description" content="A Service Victoria case study by Kota Matsuda. Password protected." />
+  <meta property="og:image" content="https://matsuda-kota.site/images/accounts-visioning/cover.jpg?v=1" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="675" />
+  <meta property="og:image:alt" content="Two phones showing Service Victoria’s signed-in account: the Account Overview and Your services with the Business hub" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,500;9..40,700;9..40,800&family=Inter:wght@400;700&family=Space+Mono:wght@700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg?v=4" />
+  <link rel="stylesheet" href="css/style.css?v=19" />
+  <link rel="stylesheet" href="css/case-study.css?v=3" />
+  <link rel="stylesheet" href="css/accounts-visioning.css?v=1" />
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="index.html" class="nav__logo" aria-label="Kota Matsuda, home"><svg viewBox="0 0 34 17" aria-hidden="true" focusable="false"><path d="M6.69588 0H0.119884L6.04788 6.792L-0.000118256 16.512H6.26388L9.69588 10.464L12.5759 12.816V16.512H17.8799V0H12.5759V7.056L6.69588 0Z"/><path d="M28.52 16.512V10.56C28.52 9.824 28.544 9.072 28.592 8.304C28.656 7.52 28.72 6.864 28.784 6.336C28.848 5.808 28.888 5.472 28.904 5.328H28.808L25.76 16.512H21.608L18.536 5.352H18.44C18.456 5.496 18.496 5.832 18.56 6.36C18.64 6.872 18.712 7.52 18.776 8.304C18.84 9.072 18.872 9.824 18.872 10.56V16.512H14V0H21.488L23.984 9.528H24.08L26.552 0H33.776V16.512H28.52Z"/></svg></a>
+    <a href="index.html#projects" class="btn btn--primary nav__back">← All projects</a>
+  </nav>
+
+  <main id="main" tabindex="-1" data-case="accounts-visioning">
+    <!-- The case study is encrypted in protected/. Edit private/, then run: node tools/protect.mjs -->
+    <section class="lock" id="lock" aria-labelledby="lockTitle">
+      <form class="lock__card" id="lockForm">
+        <p class="lock__tag">Password protected</p>
+        <h1 id="lockTitle">One person, many relationships with government</h1>
+        <p>This Service Victoria case study is private. Enter the password to read it, or <a href="index.html#contact">get in touch</a> and I’ll share it.</p>
+        <label for="lockInput">Password</label>
+        <div class="lock__row">
+          <input id="lockInput" type="password" autocomplete="current-password" required aria-describedby="lockStatus" />
+          <button type="submit" class="btn btn--primary">Unlock</button>
+        </div>
+        <p class="lock__status" id="lockStatus" role="status"></p>
+        <noscript><p>This page needs JavaScript to unlock.</p></noscript>
+      </form>
+    </section>
+    <div class="cs" id="case" hidden></div>
+  </main>
+
+  <nav class="cs-next" aria-label="More projects">
+    <div class="cs-wrap">
+      <a href="index.html#projects" class="btn btn--ghost">← All projects</a>
+      <a href="bubbleflow.html" class="btn btn--primary">Next: BubbleFlow →</a>
+    </div>
+  </nav>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Kota Matsuda</p>
+      <a href="#main" class="footer__top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="cs-video" id="csVideo" aria-labelledby="csVideoTitle" aria-describedby="csVideoDesc">
+    <div class="cs-video__bar"><span id="csVideoTitle"></span><button type="button">✕ Close</button></div>
+    <p class="visually-hidden" id="csVideoDesc"></p>
+    <video controls muted playsinline preload="none"></video>
+  </dialog>
+
+  <script src="js/accounts-visioning.js?v=1"></script>
+  <script src="js/case-study.js?v=4"></script>
+</body>
+</html>

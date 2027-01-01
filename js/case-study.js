@@ -8,8 +8,9 @@ window.addEventListener('scroll', () => {
    UNLOCK: the page, images and videos are AES-encrypted files.
    The password never leaves the browser; it only derives the key.
    ============================================================ */
-const BASE = 'protected/ask-service-victoria/';
-const STORE = 'case-key';
+const SLUG = document.getElementById('main').dataset.case || 'ask-service-victoria';
+const BASE = `protected/${SLUG}/`;
+const STORE = SLUG === 'ask-service-victoria' ? 'case-key' : `case-key-${SLUG}`;
 const lock = document.getElementById('lock');
 const form = document.getElementById('lockForm');
 const input = document.getElementById('lockInput');
@@ -57,13 +58,17 @@ async function unlock(rawKey, meta) {
   page.hidden = false;
   lock.remove();
 
+  // Images inside [data-together] load as a set: an animation moves them, so they can't be relied on to come into view
+  const show = img => getUrl(img.dataset.src).then(url => { img.src = url; }).catch(() => {});
   const seen = new IntersectionObserver(entries => entries.forEach(({ isIntersecting, target }) => {
     if (!isIntersecting) return;
     seen.unobserve(target);
-    getUrl(target.dataset.src).then(url => { target.src = url; }).catch(() => {});
+    if (target.dataset.src) show(target);
+    else target.querySelectorAll('img[data-src]').forEach(show);
   }), { rootMargin: '1500px' });
-  page.querySelectorAll('img[data-src]').forEach(img => seen.observe(img));
+  page.querySelectorAll('img[data-src]').forEach(img => seen.observe(img.closest('[data-together]') || img));
   setUpVideos(getUrl);
+  document.dispatchEvent(new Event('case-unlocked')); // page scripts start here
   return true;
 }
 

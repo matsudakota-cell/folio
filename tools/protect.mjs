@@ -1,14 +1,14 @@
 // Encrypts private/<slug>/ into protected/<slug>/ so it can sit in a public repo.
-// Usage: node tools/protect.mjs   (change private/<slug>/password.txt first to set a new password)
+// Usage: node tools/protect.mjs [slug]   (default ask-service-victoria; change private/<slug>/password.txt first to set a new password)
 import { createCipheriv, pbkdf2Sync, randomBytes } from 'node:crypto';
 import { mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs';
 
-const slug = 'ask-service-victoria';
+const slug = process.argv[2] || 'ask-service-victoria';
 const root = new URL('../', import.meta.url);
 const src = new URL(`private/${slug}/`, root);
 const out = new URL(`protected/${slug}/`, root);
 const ITERATIONS = 600000;
-const TYPES = { webp: 'image/webp', svg: 'image/svg+xml', mp4: 'video/mp4' };
+const TYPES = { webp: 'image/webp', svg: 'image/svg+xml', mp4: 'video/mp4', png: 'image/png', jpg: 'image/jpeg' };
 
 const password = readFileSync(new URL('password.txt', src), 'utf8').trim().normalize('NFKC');
 if (password.length < 12) throw new Error('Use a password of at least 12 characters: anyone can download the encrypted files and guess offline.');
