@@ -55,6 +55,12 @@ async function unlock(rawKey, meta) {
     const [w, h] = [img.getAttribute('width'), img.getAttribute('height')];
     img.src = `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"/>`)}`;
   });
+  // Licensed fonts are encrypted too. Wait for them, so the page doesn't shift once it is showing, but not for long.
+  const fonts = [...page.querySelectorAll('[data-font]')].map(async el => {
+    const face = new FontFace(el.dataset.family, `url(${await getUrl(el.dataset.font)})`, { weight: el.dataset.weight });
+    document.fonts.add(await face.load());
+  });
+  await Promise.race([Promise.allSettled(fonts), new Promise(done => setTimeout(done, 3000))]);
   page.hidden = false;
   lock.remove();
 

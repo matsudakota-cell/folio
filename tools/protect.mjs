@@ -8,7 +8,7 @@ const root = new URL('../', import.meta.url);
 const src = new URL(`private/${slug}/`, root);
 const out = new URL(`protected/${slug}/`, root);
 const ITERATIONS = 600000;
-const TYPES = { webp: 'image/webp', svg: 'image/svg+xml', mp4: 'video/mp4', png: 'image/png', jpg: 'image/jpeg' };
+const TYPES = { webp: 'image/webp', svg: 'image/svg+xml', mp4: 'video/mp4', png: 'image/png', jpg: 'image/jpeg', otf: 'font/otf' };
 
 const password = readFileSync(new URL('password.txt', src), 'utf8').trim().normalize('NFKC');
 if (password.length < 12) throw new Error('Use a password of at least 12 characters: anyone can download the encrypted files and guess offline.');
@@ -26,7 +26,7 @@ readdirSync(out).filter(f => f.endsWith('.bin')).forEach(f => unlinkSync(new URL
 
 const files = [];
 const html = readFileSync(new URL('content.html', src), 'utf8')
-  .replace(/(src|data-video)="((?:images|videos)\/[^"]+)"/g, (_, attr, path) => {
+  .replace(/(src|data-video|data-font)="((?:images|videos|fonts)\/[^"]+)"/g, (_, attr, path) => {
     let i = files.findIndex(f => f.path === path);
     if (i < 0) i = files.push({ path, type: TYPES[path.split('.').pop()] }) - 1;
     return `${attr === 'src' ? 'data-src' : attr}="${i}"`;
