@@ -16,6 +16,7 @@ document.querySelectorAll('.en-demo').forEach(demo => {
   const video = demo.querySelector('video');
   const toggle = demo.querySelector('.en-play');
   const steps = [...demo.querySelectorAll('.en-steps button')];
+  const cards = [...demo.querySelectorAll('.en-live-card')]; // floating cards beside the phone
   const starts = steps.map(s => Number(s.dataset.t));
   let wanted = !reduced.matches; // whether the visitor wants it playing
   let visible = false;
@@ -46,6 +47,7 @@ document.querySelectorAll('.en-demo').forEach(demo => {
         step.style.removeProperty('--p');
       }
     });
+    cards.forEach(card => card.classList.toggle('is-off', t < card.dataset.in || t > card.dataset.out));
     if (!video.paused) requestAnimationFrame(follow);
   }
 
