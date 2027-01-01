@@ -312,7 +312,6 @@
 .cs-close { position: relative; overflow: hidden; background: linear-gradient(150deg, var(--c-amber), var(--c-orange) 72%); }
 .cs-close::before { content: ''; position: absolute; inset: 0 0 0 calc(50% - 80px); background: rgba(255, 255, 255, .08); clip-path: polygon(260px 0, 100% 0, 100% 100%, 0 100%); }
 .cs-close .cs-wrap { position: relative; min-height: 640px; display: flex; flex-direction: column; justify-content: flex-end; }
-.cs-close .cs-label { font-size: 14px; color: #fff1e4; }
 .cs-close h2 { max-width: min(720px, 100% - 350px); margin: 24px 0 150px; font-size: clamp(44px, 5cqw, 72px); line-height: 1.02; letter-spacing: -0.03em; }
 .cs-close__foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; max-width: 840px; padding-bottom: 72px; font-size: 14px; line-height: 1.4; color: #fff1e4; }
 .cs-close__foot b { color: #fff; }

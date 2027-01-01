@@ -20,7 +20,6 @@
 .cs--av .cs-sec.cs-dark { background: var(--av-navy); }
 .cs--av .cs-dark .cs-head > p:last-child,
 .cs--av .cs-dark .cs-head > p { color: #ccd9eb; }
-.cs--av .cs-card { background: var(--av-paper); }
 
 /* Intro row: heading on the left, one of Kota's illustrations on the right */
 .av-intro { display: grid; grid-template-columns: minmax(0, 780px) minmax(0, 340px); justify-content: space-between; align-items: end; gap: 40px; }
@@ -48,7 +47,6 @@
 .cs--av .cs-hero h1 { font-size: 64px; line-height: 1.02; }
 .cs--av .cs-hero__sub { color: #e4eefb; }
 .cs--av .cs-hero__sub + .cs-hero__sub { color: #c7dbf5; font-size: 18px; }
-.cs--av .cs-hero__by { color: #c7dbf5; }
 .av-hero__stage { position: absolute; left: calc(50% + 20px); top: 100px; width: 580px; aspect-ratio: 580 / 680; border-radius: 32px; background: linear-gradient(160deg, #eef5fe, #bcd8f7); }
 .av-hero__stage figure { position: absolute; width: 41.5%; display: grid; gap: 14px; justify-items: center; }
 .av-hero__stage figure:nth-child(1) { left: 8%; top: 13%; }
@@ -105,7 +103,6 @@
 .av-pair__arrow::after { content: ''; position: absolute; right: 0; top: 50%; width: 12px; height: 12px; border: solid var(--av-blue); border-width: 2px 2px 0 0; transform: translateY(-50%) rotate(45deg); }
 .av-note { display: flex; gap: 24px; padding: 20px 28px; border-radius: 16px; background: var(--av-panel); color: #fff; font-size: 15px; line-height: 1.5; }
 .av-note .cs-label { color: var(--av-sky); flex: none; }
-.cs-dark .av-cap { font-size: 14px; color: #ccd9eb; }
 
 .av-split { display: grid; grid-template-columns: 380px minmax(0, 1fr); gap: 48px; align-items: center; }
 .av-split__text { display: grid; gap: 12px; font-size: 17px; line-height: 1.55; }
@@ -218,13 +215,10 @@
 .av-found { display: grid; gap: 8px; padding: 28px 36px; border-radius: 24px; background: var(--av-tint); font-size: 17px; line-height: 1.55; }
 
 /* ---------- Reflection and close ---------- */
-.cs--av .cs-close { background: var(--av-blue); }
-.cs--av .cs-close::before { background: rgba(255, 255, 255, .07); }
-.cs--av .cs-close .av-phone { position: absolute; right: calc(var(--gut) + 26px); top: 120px; width: 270px; transform: rotate(8deg); }
 
 /* ---------- Loops: run on screen only, with a pause button ---------- */
 .av-loop { display: grid; gap: 14px; min-width: 0; }
-.av-loop__btn { justify-self: start; padding: 8px 16px; border: 1.5px solid currentColor; border-radius: 999px; background: none; color: var(--av-navy); font: 600 14px/1.3 'Inter', system-ui, sans-serif; cursor: pointer; }
+.av-loop__btn { justify-self: start; padding: 8px 16px; border: 1.5px solid currentColor; border-radius: 999px; background: none; color: var(--av-navy); font: 600 14px/1.3 'VIC Case', 'Inter', system-ui, sans-serif; cursor: pointer; }
 .av-loop__btn:hover { background: var(--av-navy); color: #fff; }
 .av-loop__btn:focus-visible { outline: 3px solid var(--av-blue); outline-offset: 2px; }
 [data-loop="walk"] .av-loop__btn { justify-self: center; }
@@ -269,7 +263,6 @@
   .av-choose .av-pair__arrow { margin: 0; width: 2px; height: 40px; justify-self: center; }
   .av-choose .av-pair__arrow::after { right: auto; left: 50%; top: auto; bottom: 0; transform: translateX(-50%) rotate(135deg); }
   .av-two, .av-figure--pair figcaption, .av-eco { grid-template-columns: minmax(0, 1fr); }
-  .cs--av .cs-close .av-phone { display: none; }
 }
 @container page (max-width: 680px) {
   .av-hero__stage figcaption { padding: 5px 9px; font-size: 11px; white-space: nowrap; }
