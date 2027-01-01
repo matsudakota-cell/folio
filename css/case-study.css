@@ -279,6 +279,10 @@
 .cs-demo__after .cs-phone:nth-of-type(3) { left: 65%; top: 56px; transform: rotate(-6deg); }
 .cs-demo__after .cs-phone:nth-of-type(2) { left: 34.7%; top: 40px; }
 .cs-play { display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; border: 0; border-radius: 30px; background: var(--c-ink); color: #fff; font: 700 15px/1.2 'Inter', system-ui, sans-serif; transition: background .15s; }
+
+/* Service Victoria pages: 'VIC Case' is the Victorian Government's typeface. It is encrypted with the
+   page and added by case-study.js once unlocked, so the files are never public. Inter is the fallback. */
+.cs--vic, .cs--vic .cs-play { font-family: 'VIC Case', 'Inter', system-ui, sans-serif; }
 .cs-play:hover { background: #000; }
 .cs-play::before { content: ''; border: solid transparent; border-width: 8px 0 8px 14px; border-left-color: var(--c-amber); }
 .cs-demo > div { --focus: #fff; }

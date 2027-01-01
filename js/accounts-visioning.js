@@ -10,11 +10,11 @@ document.addEventListener('case-unlocked', () => {
   const OUT = 'ease-out', IN_OUT = 'ease-in-out';
 
   // steps: [second, styles, easing to the next step]
-  function timeline(el, steps) {
-    const frames = steps.map(([t, css, easing = 'linear']) => ({ offset: t / LOOP, easing, ...css }));
+  function timeline(el, steps, loop = LOOP) {
+    const frames = steps.map(([t, css, easing = 'linear']) => ({ offset: t / loop, easing, ...css }));
     if (steps[0][0] > 0) frames.unshift({ ...frames[0], offset: 0 });
-    if (steps.at(-1)[0] < LOOP) frames.push({ ...frames.at(-1), offset: 1 });
-    return el.animate(frames, { duration: LOOP * 1000, iterations: Infinity });
+    if (steps.at(-1)[0] < loop) frames.push({ ...frames.at(-1), offset: 1 });
+    return el.animate(frames, { duration: loop * 1000, iterations: Infinity });
   }
 
   const build = {
@@ -83,6 +83,19 @@ document.addEventListener('case-unlocked', () => {
           [t + 0.4, { transform: 'none' }]])));
       });
       return list;
+    },
+
+    // Things I do (Your services) cross-fades to things I have (Wallet), and back
+    have(root) {
+      const fade = (el, from, to) => timeline(el, [
+        [3.6, { opacity: from }, IN_OUT],
+        [4, { opacity: to }],
+        [7.6, { opacity: to }, IN_OUT],
+        [8, { opacity: from }]], 8);
+      return [
+        fade(root.querySelector('[data-do]'), 1, 0),
+        ...[...root.querySelectorAll('[data-have]')].map(el => fade(el, 0, 1)),
+      ];
     },
 
     walk: () => [], // all CSS: see the walkthrough timeline in accounts-visioning.css
