@@ -52,8 +52,11 @@ async function unlock(rawKey, meta) {
   page.innerHTML = content.html;
   // Without a src, browsers lay an image out as its alt text. Hold its real size until it is decrypted.
   page.querySelectorAll('img[data-src]').forEach(img => {
-    const [w, h] = [img.getAttribute('width'), img.getAttribute('height')];
-    img.src = `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"/>`)}`;
+    const w = img.getAttribute('width');
+    const h = img.getAttribute('height');
+    if (w && h) {
+      img.src = `data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}"/>`)}`;
+    }
   });
   // Licensed fonts are encrypted too. Wait for them, so the page doesn't shift once it is showing, but not for long.
   const fonts = [...page.querySelectorAll('[data-font]')].map(async el => {

@@ -366,7 +366,7 @@ const PROJECTS = [
       'images/redbook/06.webp',
       'images/redbook/07.webp',
       'images/redbook/08.webp',
-      'images/redbook/09-animation.webp',
+      'videos/redbook/09-animation.mp4',
     ]
   },
   {
@@ -506,15 +506,29 @@ function buildLightbox() {
   zoom.setAttribute('aria-label', 'Enlarged image');
   zoom.innerHTML = `
     <button type="button" class="lb__close lb-zoom__close">&#10005; Close image</button>
-    <div class="lb-zoom__scroll" tabindex="0" role="group" aria-label="Enlarged image, scroll to pan"><img alt="" /></div>
+    <div class="lb-zoom__scroll" tabindex="0" role="group" aria-label="Enlarged image, scroll to pan"><img alt="" /><video controls loop muted playsinline hidden></video></div>
   `;
   document.body.appendChild(zoom);
   zoom.querySelector('.lb-zoom__close').addEventListener('click', () => zoom.close());
+  zoom.addEventListener('close', () => {
+    const video = zoom.querySelector('video');
+    if (zoom.open || !video.hasAttribute('src')) return;
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
+  });
 
   // Events
   lb.querySelector('.lb__images').addEventListener('click', e => {
+    const toggle = e.target.closest('.lb__play');
+    if (toggle) {
+      const video = toggle.parentElement.querySelector('video');
+      if (video.paused) playClip(video);
+      else video.pause();
+      return;
+    }
     const btn = e.target.closest('.lb__zoom-btn');
-    if (btn) openZoom(btn.querySelector('img'));
+    if (btn) openZoom(btn.querySelector('img, video'));
   });
   lb.querySelector('.lb__backdrop').addEventListener('click', () => closeLightbox());
   lb.querySelector('.lb__close').addEventListener('click', () => closeLightbox());
@@ -554,6 +568,7 @@ function openLightbox(projectId, pushState = true) {
   if (card && card.closest('[hidden]') && typeof setMoreWork === 'function') setMoreWork(true);
 
   const lb = document.getElementById('lightbox');
+  setPageInert(true);
   lb.removeAttribute('hidden');
   document.body.style.overflow = 'hidden';
   lb.querySelector('.lb__close').focus();
@@ -571,12 +586,19 @@ function focusActiveCard() {
   if (card) card.focus();
 }
 
+function setPageInert(inert) {
+  document.querySelectorAll('body > :not(#lightbox):not(#lbZoom)').forEach(el => {
+    el.inert = inert;
+  });
+}
+
 function hideLightbox() {
   const zoom = document.getElementById('lbZoom');
   if (zoom.open) zoom.close();
   const lb = document.getElementById('lightbox');
   lb.setAttribute('hidden', '');
   lb.querySelector('.lb__images').innerHTML = ''; // stops any playing video
+  setPageInert(false);
   document.body.style.overflow = '';
 }
 
@@ -622,13 +644,57 @@ function navigateProject(dir) {
 /* ============================================================
    IMAGE ZOOM: native <dialog> handles focus trap, Escape and focus return
    ============================================================ */
-function openZoom(img) {
+function openZoom(media) {
   const zoom = document.getElementById('lbZoom');
-  const target = zoom.querySelector('img');
-  target.src = img.src;
-  target.alt = img.alt;
+  const img = zoom.querySelector('img');
+  const video = zoom.querySelector('video');
+  const isVideo = media.tagName === 'VIDEO';
+  img.hidden = isVideo;
+  video.hidden = !isVideo;
+  if (isVideo) {
+    loadClip(media);
+    const playing = !media.paused;
+    media.pause();
+    video.poster = media.poster;
+    video.src = media.src;
+    video.setAttribute('aria-label', media.getAttribute('aria-label'));
+    if (playing) video.play().catch(() => {});
+    // Carry on behind the dialog only if it was playing before
+    zoom.addEventListener('close', () => { if (playing && media.isConnected) playClip(media); }, { once: true });
+  } else {
+    img.src = media.src;
+    img.alt = media.alt;
+  }
   zoom.showModal();
   zoom.querySelector('.lb-zoom__scroll').scrollTo(0, 0);
+}
+
+/* ============================================================
+   LOOPING CLIPS: load when scrolled near, and wait for Play under reduced motion
+   ============================================================ */
+function loadClip(video) {
+  if (!video.hasAttribute('src')) video.src = video.dataset.src;
+}
+
+function playClip(video) {
+  loadClip(video);
+  video.play().catch(() => {}); // the Play button stays if the browser blocks it
+}
+
+function setUpClips(imagesEl) {
+  imagesEl.querySelectorAll('video[data-src]').forEach(video => {
+    const toggle = video.closest('.lb__img-wrap').querySelector('.lb__play');
+    const update = () => { toggle.textContent = video.paused ? 'Play' : 'Pause'; };
+    video.addEventListener('play', update);
+    video.addEventListener('pause', update);
+    const near = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      near.disconnect();
+      video.poster = video.dataset.poster;
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) playClip(video);
+    });
+    near.observe(video);
+  });
 }
 
 /* ============================================================
@@ -695,10 +761,21 @@ function renderProject(idx) {
     imagesEl.style.aspectRatio = `${layout.width} / ${layout.backgroundHeight}`;
   }
   imagesEl.innerHTML = p.images.map((src, i) => {
+    const alt = (p.alts && p.alts[i]) || `${p.title}, image ${i + 1}`;
+    if (/\.(mp4|webm)$/i.test(src)) {
+      return `
+    <div class="lb__img-wrap">
+      <button type="button" class="lb__zoom-btn" aria-haspopup="dialog">
+        <video data-src="${src}" data-poster="${src.replace(/\.\w+$/, '-poster.webp')}" width="1400" height="1272" preload="none" loop muted playsinline aria-label="${alt}"></video>
+        <span class="lb__zoom-hint">Enlarge</span>
+      </button>
+      <button type="button" class="lb__play">Play</button>
+    </div>`;
+    }
     const dimensions = layout?.dimensions[i];
     const size = dimensions ? ` width="${dimensions[0]}" height="${dimensions[1]}"` : '';
     const style = dimensions ? ` style="width: ${dimensions[0] / layout.width * 100}%"` : '';
-    const picture = `<img src="${src}"${size} alt="${(p.alts && p.alts[i]) || `${p.title}, image ${i + 1}`}" loading="${i === 0 ? 'eager' : 'lazy'}" />`;
+    const picture = `<img src="${src}"${size} alt="${alt}" loading="${i === 0 ? 'eager' : 'lazy'}" />`;
     // Layered artwork is transparent and unreadable away from its background, so it doesn't enlarge.
     const img = `
     <div class="lb__img-wrap"${style}>
@@ -718,6 +795,7 @@ function renderProject(idx) {
       .join('');
     return img + vids;
   }).join('');
+  setUpClips(imagesEl);
 
   // Counter
   lb.querySelector('.lb__counter').textContent = `${idx + 1} / ${PROJECTS.length}`;
